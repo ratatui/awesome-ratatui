@@ -15,7 +15,7 @@ concurrency:
 permissions:
   contents: read
   issues: write
-  pull-requests: read
+  pull-requests: write
 
 # Cargo scripts (`cargo -Zscript`) are still nightly-only. A dated nightly keeps
 # the build from breaking when nightly changes, and keeps the cache valid until
