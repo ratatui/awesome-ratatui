@@ -4,7 +4,12 @@
 
 [<img src="https://github.com/ratatui.png" align="right" width="100">](https://ratatui.rs)
 
-Here you will find a list of TUI crates and applications that are made for or using [`ratatui`](https://crates.io/crates/ratatui) and [`tui`](https://crates.io/crates/tui).
+Here you will find a list of TUI crates and applications that are made for or using [Ratatui](https://github.com/ratatui/ratatui) 🐀
+
+> [!IMPORTANT]  
+> **Adding your project?**  
+> Let it bake first! Projects must be at least 30 days old with commits on 5 different days, or have at least 50 stars.
+> See the [contribution guidelines](contributing.md).
 
 <!--lint disable awesome-toc-->
 
@@ -103,7 +108,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ratatui-toaster](https://crates.io/crates/ratatui-toaster) - An extremely lightweight toast engine.
 - [ratatui-tournament](https://github.com/philipgreat/ratatui-tournament) - A widget for rendering single-elimination tournament brackets in the terminal.
 - [ratatui-widgettable](https://crates.io/crates/ratatui-widgettable) - A table widget whose cells can contain arbitrary widgets.
-- [ratatui-wireframe](https://crates.io/crates/ratatui-wireframe) -  A widget for rendering and rotating 3D wireframe models.
+- [ratatui-wireframe](https://crates.io/crates/ratatui-wireframe) - A widget for rendering and rotating 3D wireframe models.
 - [ratiform](https://crates.io/crates/ratiform) - A stateful form widget with typed field identifiers, so your data model stays your own, not the library's.
 - [term-rustdoc](https://github.com/zjp-CN/term-rustdoc) - A TUI for Rust docs that aims to improve the UX on tree view and generic code.
 - [throbber-widgets-tui](https://crates.io/crates/throbber-widgets-tui) - A widget that displays throbber.
@@ -618,7 +623,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 #### Music and Audio
 
 - [angry-duiker](https://gitlab.com/fizzizist/angry-duiker-2) - A TUI for streaming music from network media servers using DLNA.
-- [almavorn](https://github.com/Molten-Zharr/Almavorn) - A customizable music player for both desktop and terminal - choose GUI or TUI version. Streaming services, local files, statistics, lyrics and more. 
+- [almavorn](https://github.com/Molten-Zharr/Almavorn) - A customizable music player for both desktop and terminal - choose GUI or TUI version. Streaming services, local files, statistics, lyrics and more.
 - [asak](https://github.com/chaosprint/asak) - A cross-platform audio recording/playback CLI tool.
 - [audium](https://github.com/takashialpha/audium) - A keyboard-driven music app for people who live in the terminal.
 - [bytebeat-rs](https://github.com/chaosprint/bytebeat-rs) - A terminal tool for generating music from bytebeat expressions.
@@ -738,4 +743,4 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [termCA](https://github.com/fabiooo4/termCA) - Interactive TUI Cellular Automata simulator.
 - [tgv](https://github.com/zeqianli/tgv) - A terminal genome browser with Vim-style navigation.
 - [tracker](https://github.com/ShenMian/tracker) - A terminal-based real-time satellite tracking and orbit prediction application.
-- [salti](https://github.com/Sam-Sims/salti) - A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal. 
+- [salti](https://github.com/Sam-Sims/salti) - A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal.
