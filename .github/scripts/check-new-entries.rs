@@ -45,6 +45,7 @@ use octocrab::repos::RepoHandler;
 const MIN_AGE_DAYS: i64 = 30;
 const MIN_ACTIVE_DAYS: i64 = 5;
 const MIN_STARS: u32 = 50;
+const PR_COMMENT_MARKER: &str = "<!-- check-new-entries -->";
 
 /// Checks the entries a pull request adds to README.md, writes a table of the
 /// results to the job summary, and exits with an error if any project is too
@@ -59,7 +60,7 @@ async fn main() -> Result<()> {
     let pulls = github.pulls("ratatui", "awesome-ratatui");
     let pr = pulls.get(number.parse()?).await?;
     let opened_at = pr.created_at.context("pull request has no creation date")?;
-    let patch = readme_patch(&pulls, pr.number).await?;
+    let patch = readme_patch(&github, &pulls, pr.number).await?;
 
     let (repos, others) = new_entries(&patch);
     if repos.is_empty() && others.is_empty() {
@@ -73,6 +74,9 @@ async fn main() -> Result<()> {
     }
 
     write_summary(&results, &others)?;
+    if env::var("GITHUB_ACTIONS").as_deref() == Ok("true") {
+        sync_pr_comment(&github, pr.number, &results, &others).await?;
+    }
     for url in &others {
         println!("::warning::{url} is not a GitHub link, so check its age by hand.");
     }
@@ -82,12 +86,29 @@ async fn main() -> Result<()> {
 /// Fetches the pull request's diff of README.md. The workflow only runs when
 /// README.md changes, so a missing file is an error. GitHub leaves the patch out
 /// for very large diffs, which is also an error rather than a silent pass.
-async fn readme_patch(pulls: &PullRequestHandler<'_>, number: u64) -> Result<String> {
-    let files = pulls.list_files(number).await?;
-    let readme = files
-        .items
-        .into_iter()
-        .find(|file| file.filename == "README.md");
+async fn readme_patch(
+    github: &Octocrab,
+    pulls: &PullRequestHandler<'_>,
+    number: u64,
+) -> Result<String> {
+    let mut files = pulls.list_files(number).await?;
+    let readme = loop {
+        let next_page = files.next.clone();
+        if let Some(readme) = files
+            .items
+            .into_iter()
+            .find(|file| file.filename == "README.md")
+        {
+            break Some(readme);
+        }
+        match github
+            .get_page::<octocrab::models::repos::DiffEntry>(&next_page)
+            .await?
+        {
+            Some(page) => files = page,
+            None => break None,
+        }
+    };
     let readme = readme.context("pull request doesn't change README.md")?;
     readme
         .patch
@@ -130,14 +151,17 @@ fn entry_url(line: &str) -> Option<&str> {
 /// ignoring anything after them like `/tree/main` or `#section`.
 fn github_repo(url: &str) -> Option<(&str, &str)> {
     let path = url.strip_prefix("https://github.com/")?;
-    let mut parts = path.split(['/', '#']);
-    Some((parts.next()?, parts.next()?))
+    let path = path.split(['?', '#']).next()?;
+    let mut parts = path.split('/');
+    let owner = parts.next()?;
+    let repo = parts.next()?.trim_end_matches(".git");
+    (!owner.is_empty() && !repo.is_empty()).then_some((owner, repo))
 }
 
 struct RepoResult {
     name: String,
-    age_days: i64,
-    active_days: i64,
+    age_days: Option<i64>,
+    active_days: Option<i64>,
     stars: u32,
     problems: Vec<String>,
 }
@@ -153,11 +177,21 @@ async fn check_repo(
     let repos = github.repos(owner, repo);
     let info = repos.get().await?;
     let name = info.full_name.context("repository has no name")?;
-    let created_at = info.created_at.context("repository has no creation date")?;
     let stars = info
         .stargazers_count
         .context("repository has no star count")?;
 
+    if stars >= MIN_STARS {
+        return Ok(RepoResult {
+            name,
+            age_days: None,
+            active_days: None,
+            stars,
+            problems: Vec::new(),
+        });
+    }
+
+    let created_at = info.created_at.context("repository has no creation date")?;
     let first_commit = first_commit_date(&repos).await?;
     let started_at = first_commit.max(created_at);
     let age_days = (opened_at - started_at).num_days();
@@ -165,8 +199,8 @@ async fn check_repo(
     let problems = list_problems(age_days, active_days, stars);
     Ok(RepoResult {
         name,
-        age_days,
-        active_days,
+        age_days: Some(age_days),
+        active_days: Some(active_days),
         stars,
         problems,
     })
@@ -196,19 +230,26 @@ async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<DateTime<Utc>> {
     commit_date(first_commit)
 }
 
-/// Counts the different days with commits up to `until`, from one page of the
-/// 100 most recent commits. That is plenty to reach `MIN_ACTIVE_DAYS` for any
-/// repository that has been worked on over time.
+/// Counts distinct commit days up to `until`, fetching pages until the project
+/// qualifies or the commit history runs out.
 async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Result<i64> {
-    let page = repos
-        .list_commits()
-        .until(until)
-        .per_page(100)
-        .send()
-        .await?;
     let mut days = HashSet::new();
-    for commit in &page.items {
-        days.insert(commit_date(commit)?.date_naive());
+    let mut page_number = 1u32;
+    loop {
+        let page = repos
+            .list_commits()
+            .until(until)
+            .per_page(100)
+            .page(page_number)
+            .send()
+            .await?;
+        for commit in &page.items {
+            days.insert(commit_date(commit)?.date_naive());
+        }
+        if days.len() >= MIN_ACTIVE_DAYS as usize || page.items.is_empty() {
+            break;
+        }
+        page_number += 1;
     }
     Ok(days.len().try_into()?)
 }
@@ -245,6 +286,12 @@ fn list_problems(age_days: i64, active_days: i64, stars: u32) -> Vec<String> {
 /// on GitHub get a row asking for a manual check. In Actions it goes to the job
 /// summary; locally it is printed.
 fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
+    let has_failures = results.iter().any(|result| !result.problems.is_empty());
+    let status = match (has_failures, others.is_empty()) {
+        (true, _) => "Some projects need more time. Update this pull request once they meet the criteria below; a maintainer can review an exception.",
+        (false, true) => "All checked projects meet the listing criteria. Thanks for contributing!",
+        (false, false) => "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!",
+    };
     let checked = results.iter().map(summary_row);
     let unchecked = others
         .iter()
@@ -252,6 +299,8 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
     let rows: String = checked.chain(unchecked).collect();
     let summary = formatdoc! {"
         ### New entries
+
+        {status}
 
         | Project | Age | Days with commits | Stars | Result |
         | --- | --- | --- | --- | --- |
@@ -268,17 +317,111 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
     Ok(())
 }
 
+/// Posts a friendly rejection comment, or updates the existing one when the
+/// check is rerun. If a previous rejection is now resolved, update it to say so.
+async fn sync_pr_comment(
+    github: &Octocrab,
+    number: u64,
+    results: &[RepoResult],
+    others: &[&str],
+) -> Result<()> {
+    let issues = github.issues("ratatui", "awesome-ratatui");
+    let mut page = issues.list_comments(number).per_page(100).send().await?;
+    let existing = loop {
+        let found = page.items.iter().find(|comment| {
+            comment.user.login == "github-actions[bot]"
+                && comment
+                    .body
+                    .as_deref()
+                    .is_some_and(|body| body.contains(PR_COMMENT_MARKER))
+        });
+        if let Some(comment) = found {
+            break Some(comment.id.clone());
+        }
+        match github
+            .get_page::<octocrab::models::issues::Comment>(&page.next)
+            .await?
+        {
+            Some(next) => page = next,
+            None => break None,
+        }
+    };
+
+    let body = pr_comment_body(results, others);
+    if results.iter().any(|result| !result.problems.is_empty()) {
+        if let Some(comment_id) = existing {
+            issues.update_comment(comment_id, &body).await?;
+        } else {
+            issues.create_comment(number, &body).await?;
+        }
+    } else if let Some(comment_id) = existing {
+        issues.update_comment(comment_id, &body).await?;
+    }
+    Ok(())
+}
+
+/// Builds the comment shown on the pull request for a failed check, or when a
+/// previously failed check now passes.
+fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
+    let failed: Vec<_> = results
+        .iter()
+        .filter(|result| !result.problems.is_empty())
+        .collect();
+    let mut body = format!("{PR_COMMENT_MARKER}\n\n");
+    if failed.is_empty() {
+        body.push_str(
+            "Thanks for sharing these projects! The GitHub projects are fully baked and ready for the list, so this check passes. 🧀\n",
+        );
+    } else {
+        if failed.len() == 1 {
+            body.push_str("Thanks for sharing this project! It's still baking and needs a little more time before it's ready for the list:\n\n");
+        } else {
+            body.push_str("Thanks for sharing these projects! A few are still baking and need a little more time before they're ready for the list:\n\n");
+        }
+        for result in failed {
+            body.push_str(&format!(
+                "- **{}**: {}.\n",
+                result.name,
+                result.problems.join("; ")
+            ));
+        }
+        body.push_str(&format!(
+            "\nA project is ready to list when it's at least {MIN_AGE_DAYS} days old, with commits on {MIN_ACTIVE_DAYS} different days, or has at least {MIN_STARS} stars. We measure age and activity when the pull request opens, so please open one once your project is ready. If you think the check missed something, a maintainer can take a look.\n"
+        ));
+    }
+    if !others.is_empty() {
+        body.push_str("\nWe can't automatically check these non-GitHub links, so a maintainer will review them:\n");
+        for url in others {
+            body.push_str(&format!("- {url}\n"));
+        }
+    }
+    body
+}
+
 /// Formats one result as a Markdown table row.
 fn summary_row(result: &RepoResult) -> String {
     let link = format!("[{0}](https://github.com/{0})", result.name);
-    let age = plural(result.age_days, "day");
+    let age = result
+        .age_days
+        .map(|days| plural(days, "day"))
+        .unwrap_or_else(|| "—".to_string());
+    let active_days = result
+        .active_days
+        .map(|days| {
+            if days >= MIN_ACTIVE_DAYS {
+                format!("{days}+")
+            } else {
+                days.to_string()
+            }
+        })
+        .unwrap_or_else(|| "—".to_string());
     let verdict = match result.problems.as_slice() {
         [] => "✅".to_string(),
         problems => format!("❌ {}", problems.join("; ")),
     };
     format!(
         "| {link} | {age} | {} | {} | {verdict} |\n",
-        result.active_days, result.stars
+        active_days, result.stars
     )
 }
 
@@ -294,7 +437,10 @@ fn fail_if_any_problems(results: &[RepoResult]) -> Result<()> {
     }
     for result in &failed {
         let problems = result.problems.join("; ");
-        println!("::error::{} isn't quite baked yet: {problems}", result.name);
+        println!(
+            "::error::Thanks for suggesting {}! It needs a little more time: {problems}. It will pass once it's at least {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or has at least {MIN_STARS} stars. Age and activity are measured when the pull request opens, so please open one once the project qualifies. Happy cooking! 🐀",
+            result.name
+        );
     }
     let count = plural(failed.len().try_into()?, "project");
     bail!("{count} not quite baked yet");

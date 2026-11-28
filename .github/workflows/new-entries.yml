@@ -1,12 +1,10 @@
 name: New entries
 
-# Checks that projects added to README.md are established enough to list. See
-# .github/scripts/check-new-entries.rs for the rules. A failure shows as a
-# normal check with a table in the job summary; a maintainer can still merge an
-# exception. The job only reads the repository and the public GitHub API, so it
-# runs on plain pull_request with a read-only token, including from forks.
+# Checks projects added to README.md and leaves a friendly PR comment on
+# failure. This uses pull_request_target so it can comment, and checks out only
+# the trusted base commit; the script reads the PR diff through the GitHub API.
 on:
-  pull_request:
+  pull_request_target:
     branches: [main]
     paths: [README.md]
 
@@ -16,6 +14,7 @@ concurrency:
 
 permissions:
   contents: read
+  issues: write
   pull-requests: read
 
 # Cargo scripts (`cargo -Zscript`) are still nightly-only. A dated nightly keeps
@@ -32,6 +31,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
       - name: Install Rust ${{ env.RUST_TOOLCHAIN }}
         uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
