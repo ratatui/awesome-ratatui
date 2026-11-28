@@ -75,7 +75,9 @@ async fn main() -> Result<()> {
 
     write_summary(&results, &others)?;
     if env::var("GITHUB_ACTIONS").as_deref() == Ok("true") {
-        sync_pr_comment(&github, pr.number, &results, &others).await?;
+        if let Err(error) = sync_pr_comment(&github, pr.number, &results, &others).await {
+            println!("::warning::Could not post the pull request comment: {error:#}");
+        }
     }
     for url in &others {
         println!("::warning::{url} is not a GitHub link, so check its age by hand.");
