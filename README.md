@@ -4,7 +4,12 @@
 
 [<img src="https://github.com/ratatui.png" align="right" width="100">](https://ratatui.rs)
 
-Here you will find a list of TUI crates and applications that are made for or using [`ratatui`](https://crates.io/crates/ratatui) and [`tui`](https://crates.io/crates/tui).
+Here you will find a list of TUI crates and applications that are made for or using [Ratatui](https://github.com/ratatui/ratatui) 🐀
+
+> [!IMPORTANT]  
+> **Adding your project?**  
+> Let it bake first! Projects must be at least 30 days old with commits on 5 different days, or have at least 50 stars.
+> See the [contribution guidelines](contributing.md).
 
 <!--lint disable awesome-toc-->
 
@@ -103,7 +108,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ratatui-toaster](https://crates.io/crates/ratatui-toaster) - An extremely lightweight toast engine.
 - [ratatui-tournament](https://github.com/philipgreat/ratatui-tournament) - A widget for rendering single-elimination tournament brackets in the terminal.
 - [ratatui-widgettable](https://crates.io/crates/ratatui-widgettable) - A table widget whose cells can contain arbitrary widgets.
-- [ratatui-wireframe](https://crates.io/crates/ratatui-wireframe) -  A widget for rendering and rotating 3D wireframe models.
+- [ratatui-wireframe](https://crates.io/crates/ratatui-wireframe) - A widget for rendering and rotating 3D wireframe models.
 - [ratiform](https://crates.io/crates/ratiform) - A stateful form widget with typed field identifiers, so your data model stays your own, not the library's.
 - [term-rustdoc](https://github.com/zjp-CN/term-rustdoc) - A TUI for Rust docs that aims to improve the UX on tree view and generic code.
 - [throbber-widgets-tui](https://crates.io/crates/throbber-widgets-tui) - A widget that displays throbber.
@@ -272,6 +277,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [models](https://github.com/reyamira/models) - A TUI for browsing AI models, benchmarks, and coding agents.
 - [nereid](https://github.com/bnomei/nereid) - Create and explore Mermaid diagrams with AI agents through a terminal UI and Model Context Protocol server.
 - [Oatmeal](https://github.com/dustinblackman/oatmeal) - Terminal UI to chat with large language models (LLM) using different model backends, and integrations with your favourite editors!
+- [Open Max](https://github.com/Max17190/open-max) - A minimal, high-performance Rust agent harness that runs in your terminal and can write a tool and call it on its very next step.
 - [opencode stats](https://github.com/Cateds/opencode-stats) - A terminal dashboard for OpenCode usage statistics and cost breakdowns.
 - [opencrabs](https://github.com/opencrabs/opencrabs) - An all-in-one AI agent for the terminal with TUI, CLI, and daemon modes.
 - [orbit-cli](https://github.com/dwaddle/orbit-cli) - An autonomous AI coding agent and Model Context Protocol (MCP) client powered by OpenRouter, featuring a split-pane TUI, Vim modal editing, AST compile guards, and multi-agent DAG workflows.
@@ -445,6 +451,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [kmon](https://github.com/orhun/kmon) - Linux Kernel Manager and Activity Monitor.
 - [logss](https://github.com/todoesverso/logss) - A simple cli for logs splitting.
 - [mobicat](https://github.com/yamamoto7/mobicat) - View one app's Android and iOS simulator logs with the same keys and filters, with crashes grouped with their stack traces.
+- [neboto](https://github.com/neboto/neboto-tui) - A read-only, keyboard-driven browser for AWS resources across services, regions and accounts, with search, jumps between related resources and CloudWatch metrics.
 - [orbit-tui](https://github.com/ziuus/orbit-tui) - Keyboard-driven terminal system dashboard (~3MB, 0.5% CPU) with CPU, memory, disk, network, GPU, processes, and audio visualizer.
 - [rigtop](https://github.com/akivajp/rigtop) - System monitor for workstations, laptops and NAS with storage health, per-process GPU memory and many hosts over SSH.
 - [toptop](https://github.com/ur-grue/toptop) - System monitor with a local-inference view: live tokens/sec, GPU compute-vs-bandwidth, VRAM-spill verdicts.
@@ -476,6 +483,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [lazyrsync](https://github.com/westpoint-io/lazyrsync) - A TUI for rsync: reusable profiles, a dry-run diff preview, and live run progress.
 - [lemurs](https://github.com/coastalwhite/lemurs) - A customizable TUI login manager for Linux and BSD.
 - [linutil](https://github.com/ChrisTitusTech/linutil) - A distro-agnostic toolbox designed to simplify everyday Linux tasks.
+- [linux-boot-analyzer](https://github.com/06ergin06/linux_boot_analyzer_tui) - A TUI that analyses Linux boot time and manages systemd services, autostart entries, profiles and restore points.
 - [mirro-rs](https://github.com/rtkay123/mirro-rs) - An Arch Linux mirrorlist manager with a TUI.
 - [pacman-utils](https://github.com/ankur3-101106/pacman-utils) - A keyboard-driven Arch Linux system manager with pacman, AUR, and reflector tools.
 - [parui](https://github.com/Vonr/parui) - A TUI frontend for Arch User Repository helpers such as paru and yay.
@@ -533,6 +541,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 #### Tasks, Projects, and Calendars
 
+- [atlassian](https://github.com/BiteFoundry/atlassian) - Unified Jira and Confluence TUI, CLI, HTTP API, and MCP server with local SQLite FTS5 search and inline image previews.
 - [aven](https://github.com/raine/aven) - A local-first task manager for power users and agents, with a keyboard-driven TUI and agent-first CLI.
 - [basilk](https://github.com/GabAlpha/basilk) - A TUI to manage your tasks with minimal kanban logic.
 - [Jirust](https://github.com/Code-Militia/jirust) - A Jira TUI.
@@ -601,6 +610,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [leetrs](https://github.com/shadowmkj/leetrs) - A TUI for browsing, testing, and submitting LeetCode problems directly from your terminal.
 - [ostt](https://github.com/kristoferlund/ostt) - Open Speech-to-Text recording tool with real-time volume metering and transcription.
 - [rsstig](https://github.com/indium114/rsstig) - An unconventional terminal RSS/Atom reader.
+- [scribe](https://github.com/programmersd21/scribe) - Offline, CPU-only speech-to-text in the terminal. Transcribe local audio files or URLs, stream transcripts, and export results.
 - [scriptor](https://github.com/giacomopiccinini/scriptor) - A (medieval) local speech-to-text TUI & CLI.
 - [synd](https://github.com/ymgyt/syndicationd) - A TUI feed viewer.
 - [cargo-thesaurust](https://github.com/quietpigeon/cargo-thesaurust) - A terminal-based dictionary app.
@@ -613,7 +623,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 #### Music and Audio
 
 - [angry-duiker](https://gitlab.com/fizzizist/angry-duiker-2) - A TUI for streaming music from network media servers using DLNA.
-- [almavorn](https://github.com/Molten-Zharr/Almavorn) - A customizable music player for both desktop and terminal - choose GUI or TUI version. Streaming services, local files, statistics, lyrics and more. 
+- [almavorn](https://github.com/Molten-Zharr/Almavorn) - A customizable music player for both desktop and terminal - choose GUI or TUI version. Streaming services, local files, statistics, lyrics and more.
 - [asak](https://github.com/chaosprint/asak) - A cross-platform audio recording/playback CLI tool.
 - [audium](https://github.com/takashialpha/audium) - A keyboard-driven music app for people who live in the terminal.
 - [bytebeat-rs](https://github.com/chaosprint/bytebeat-rs) - A terminal tool for generating music from bytebeat expressions.
@@ -631,6 +641,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [oosc-rs](https://github.com/karasikq/oosc-rs) - A terminal synthesizer that builds sounds from layered waveforms.
 - [Oscilla](https://github.com/Noven-Signal/Oscilla) - A lightweight TUI music player for local audio playback, featuring smooth 60 FPS visualizations.
 - [O₂](https://github.com/coignard/o2) - Rust port of the ORCΛ esoteric programming language and terminal livecoding environment.
+- [pova](https://github.com/P0r0ro/pova) - YouTube Music in the terminal with a btop-style layout, a cava-based visualizer, synced lyrics and album art.
 - [roon-tui](https://github.com/TheAppgineer/roon-tui) - Roon Remote for the terminal.
 - [rs-pug](https://github.com/JustRoccat/rs-pug) - A Neovim-inspired asynchronous music player with a reactive audio visualizer.
 - [rustune](https://github.com/dzulfikar08/rustune) - A terminal music player with YouTube search, synced lyrics, Internet radio and Winamp skins.
@@ -733,4 +744,4 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [termCA](https://github.com/fabiooo4/termCA) - Interactive TUI Cellular Automata simulator.
 - [tgv](https://github.com/zeqianli/tgv) - A terminal genome browser with Vim-style navigation.
 - [tracker](https://github.com/ShenMian/tracker) - A terminal-based real-time satellite tracking and orbit prediction application.
-- [salti](https://github.com/Sam-Sims/salti) - A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal. 
+- [salti](https://github.com/Sam-Sims/salti) - A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal.
