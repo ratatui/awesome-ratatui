@@ -495,6 +495,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [slurmer](https://github.com/wjwei-handsome/Slurmer) - A TUI for monitoring and managing SLURM jobs.
 - [sqwatch](https://github.com/fedonman/sqwatch) - A live SLURM queue dashboard.
 - [Yozefu](https://github.com/MAIF/yozefu/) - A TUI for exploring data of a Kafka cluster.
+- [redis-rover](https://github.com/danik-tro/redis-rover) - A keyboard-driven Redis TUI for browsing keys, editing values, and monitoring live server metrics with safety.
 
 ### 🔌 Hardware and Embedded
 
