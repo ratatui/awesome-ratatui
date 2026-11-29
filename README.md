@@ -574,6 +574,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [quick-note](https://github.com/daniel-valencia-ts/quick-note) - A simple note-taking tool.
 - [revw](https://github.com/rlelf/revw) - A vim-like TUI for managing notes and resources.
 - [rucola](https://github.com/Linus-Mussmaecher/rucola) - Terminal-based markdown note manager.
+- [Shoin](https://github.com/nol00p/Shoin) - A distraction-free Markdown editor with Vim keys, live preview, math and Mermaid diagrams.
 - [tmmpr](https://github.com/tanciaku/tmmpr) - (Archived) Terminal mind mapper.
 - [tui-journal](https://github.com/AmmarAbouZor/tui-journal) - Journaling/Notes-taking terminal-based app.
 - [writui](https://github.com/aakashns/writui) - A Markdown writing app with an encrypted local vault, named versions, and mouse and keyboard controls.
