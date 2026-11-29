@@ -45,6 +45,8 @@ use octocrab::repos::RepoHandler;
 const MIN_AGE_DAYS: i64 = 30;
 const MIN_ACTIVE_DAYS: i64 = 5;
 const MIN_STARS: u32 = 50;
+const LET_IT_BAKE_URL: &str =
+    "https://github.com/ratatui/awesome-ratatui/blob/main/contributing.md#let-it-bake";
 const PR_COMMENT_MARKER: &str = "<!-- check-new-entries -->";
 
 /// Checks the entries a pull request adds to README.md, writes a table of the
@@ -309,7 +311,7 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
         {rows}
         Let it bake: projects need to be at least {MIN_AGE_DAYS} days old, with commits on at least
         {MIN_ACTIVE_DAYS} different days, when the pull request is opened, or have at
-        least {MIN_STARS} stars. A maintainer can still merge an exception.
+        least {MIN_STARS} stars. A maintainer can still merge an exception. See [Let it bake]({LET_IT_BAKE_URL}) for why.
     "};
 
     match env::var("GITHUB_STEP_SUMMARY") {
@@ -388,7 +390,7 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
             ));
         }
         body.push_str(&format!(
-            "\nA project is ready to list when it's at least {MIN_AGE_DAYS} days old, with commits on {MIN_ACTIVE_DAYS} different days, or has at least {MIN_STARS} stars. We measure age and activity when the pull request opens, so please open one once your project is ready. If you think the check missed something, a maintainer can take a look.\n"
+            "\nWe list projects that are likely to still be around and working in six months. As a rough signal, that means at least {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or at least {MIN_STARS} stars, which shows other people already find it useful. This isn't a judgment of the project, and how it was built doesn't matter; AI-assisted projects are welcome. More in [Let it bake]({LET_IT_BAKE_URL}).\n\nWhile it bakes, the Ratatui Discord, forum, and r/RatatuiRust are good places to share it and find early users. If it already has real users or another reason to list it now, tell us in a comment and a maintainer will take a look. Otherwise, we measure age and activity when the pull request opens, so please open a new one once it's ready. We'd love to see it.\n"
         ));
     }
     if !others.is_empty() {

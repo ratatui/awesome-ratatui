@@ -3,8 +3,9 @@
 - See [this guide](https://github.com/sindresorhus/awesome/blob/main/contributing.md) for a how-to tutorial for creating a pull request.
 
 - Ensure your pull request adheres to the following guidelines:
-  - Let it bake!
-  - Project should be at least 30 days old after its creation or first-commit date, with commits on 5 different days or has at least 50 stars.
+  - Let it bake! Project should be at least 30 days old after its creation or first-commit date,
+    with commits on 5 different days, or have at least 50 stars. See [Let it bake](#let-it-bake)
+    for why.
   - If your project doesn't qualify yet, open the pull request once it does.
 
 - Use the following format while adding your project to the list:
@@ -33,5 +34,65 @@
 - Make sure your text editor is set to remove trailing whitespace.
 - Make an individual pull request for each suggestion.
 - If you filed an issue, add the issue number with a [GitHub closing phrase](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/using-keywords-in-issues-and-pull-requests#linking-a-pull-request-to-an-issue), so that the issue gets closed automatically (e.g. `closes #123`).
+
+## Let it bake
+
+### Why we're asking
+
+We'd like Awesome Ratatui to be more than a directory: a list where finding a project here means
+it's worth your time, something you can install, depend on, or learn from. It isn't fully that
+yet, but every new entry moves it one way or the other, so we're starting with what gets added.
+
+The question we're asking about each submission is: will this still exist and work in six months?
+
+### What we look for
+
+It has become easy to put together a polished-looking project in an afternoon. That's great, and
+we're not against it. Lots of good software starts that way, AI-assisted or not. But many projects
+shared on day one are never touched again, and a list full of those leaves readers at dead ends.
+
+We can't measure care or real use directly, so we use rough signals. A project is ready to list
+when it is:
+
+- at least 30 days old (from repo creation or first commit, whichever is later) with commits on at
+  least 5 different days, **or**
+- at least 50 stars.
+
+The first shows that someone has stuck with it for a while. The second shows that other people
+already find it useful, which matters more than how long it's existed, so a new project with real
+users doesn't have to wait.
+
+How a project was built doesn't matter. Whether it's handwritten, AI-assisted, or anything in
+between, we care about whether someone is behind it and whether people use it.
+
+### "Not yet" isn't "not good"
+
+If your project doesn't qualify yet, that says nothing about its quality. It just hasn't had time
+to show it'll stick around. Waiting doesn't cost much: the list isn't going anywhere, and a month
+from now you'll probably have a better README, screenshots, and a clearer description, so the
+listing will do more for you.
+
+In the meantime, there are good places to share it and find early users:
+
+- the [Ratatui Discord](https://discord.gg/DkvdWRPJ)
+- the [Ratatui forum](https://forum.ratatui.rs/)
+- [r/RatatuiRust](https://www.reddit.com/r/RatatuiRust/) on Reddit
+- the [Built With Ratatui](https://ratatui.rs/built-with-ratatui/) badge in your README
+
+### Exceptions
+
+The numbers are a guideline, not a hard rule. If your project falls short but there's a good reason
+to list it now, tell us in the pull request. Things that help:
+
+- other people filing issues or sending pull requests
+- published releases on crates.io or package managers
+- being part of a larger, maintained project
+- being a port of an established tool
+- being a useful example of a Ratatui technique others can learn from
+
+A maintainer will take a look.
+
+We'll adjust these thresholds as we learn what works. If you think they're wrong, open an issue;
+we'd like to hear it.
 
 Thank you for your suggestion! 🧀
