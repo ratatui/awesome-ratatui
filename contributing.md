@@ -3,8 +3,8 @@
 - See [this guide](https://github.com/sindresorhus/awesome/blob/main/contributing.md) for a how-to tutorial for creating a pull request.
 
 - Ensure your pull request adheres to the following guidelines:
-  - Let it bake! Project should be at least 30 days old after its creation or first-commit date,
-    with commits on 5 different days, or have at least 50 stars. See [Let it bake](#let-it-bake)
+  - [Let it bake](#let-it-bake)! Project should be at least 30 days old after its creation or first-commit date,
+    with commits on 5 different days, or have at least 50 stars.
     for why.
   - If your project doesn't qualify yet, open the pull request once it does.
 
@@ -75,9 +75,9 @@ listing will do more for you.
 In the meantime, there are good places to share it and find early users:
 
 - the [Ratatui Discord](https://discord.gg/DkvdWRPJ)
-- the [Ratatui forum](https://forum.ratatui.rs/)
+- the [Ratatui Forum](https://forum.ratatui.rs/)
 - [r/RatatuiRust](https://www.reddit.com/r/RatatuiRust/) on Reddit
-- the [Built With Ratatui](https://ratatui.rs/built-with-ratatui/) badge in your README
+- the [Built With Ratatui](https://ratatui.rs/badge/) badge in your README
 
 ### Exceptions
 
