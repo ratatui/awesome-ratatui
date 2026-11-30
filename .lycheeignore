@@ -1,4 +1,5 @@
 # Temporarily excluded: HTTPS handshake fails (TLS internal error) since 2026-10-19.
 # Recheck and remove the MDDock entry from README.md if it stays down.
 ^https://mddock\.com
+# Reddit returns 403 to GitHub Actions runner IPs; the link works from a normal network.
 ^https://www\.reddit\.com/r/RatatuiRust/?$
