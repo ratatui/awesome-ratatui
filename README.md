@@ -680,6 +680,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ratslate](https://github.com/azihsoyn/ratslate) - An infinite-canvas whiteboard driven by the mouse.
 - [readio](https://github.com/hrhrng/readio) - A terminal ebook reader for EPUB, PDF, Markdown, and plain text with optional local text-to-speech.
 - [red-table](https://github.com/volker-schukai/red-table) - A keyboard-driven terminal image browser for inspecting, comparing, and selecting photos.
+- [TomeShelf](https://github.com/Tuareg0xFFFF/TomeShelf-PUB-) - A client for Audiobookshelf audiobooks and podcasts, with cover images, offline downloads, and media keys.
 - [TRNovel](https://github.com/yexiyue/TRNovel) - A terminal novel reader for local and network novels, with AI-assisted book-source generation and TTS playback.
 - [tubetui](https://github.com/polblancoo/tubetui) - A YouTube client with tabs, subscriptions, and video embedded in kitty via mpv.
 - [tui-slides](https://github.com/Chleba/tui-slides) - Terminal presentation program with modern TUI.
