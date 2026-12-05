@@ -590,6 +590,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [invoicepilot](https://github.com/adolfousier/invoicepilot) - A TUI for automating invoice and bank statement fetching from Gmail to Google Drive.
 - [Rex](https://github.com/TheRustyPickle/Rex) - A TUI for managing Incomes and Expenses.
 - [tickrs](https://github.com/tarkah/tickrs) - Stock market ticker in the terminal.
+- [vaultbook-lite](https://github.com/franvault/vaultbook-lite) - Pure-Rust, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow simulator, and local SQLite audit logger with compile-time egress host allowlisting.
 
 #### Focus, Habits, and Time
 
