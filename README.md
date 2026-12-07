@@ -289,6 +289,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Proqi](https://github.com/oborchers/proqi) - A terminal-native prompt composer for developers working with coding agents.
 - [raymon](https://github.com/bnomei/raymon) - A terminal UI and Model Context Protocol (MCP) server for receiving and searching Ray-style debug logs.
 - [Reeve](https://github.com/Dancode-188/reeve) - A terminal cockpit for AI agents: watch a run live, score it, and step in when it goes sideways.
+- [Reformed Agent](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent that runs without Python or Node.js, with a terminal UI, a chat platform gateway, skills and subagents.
 - [savras](https://github.com/Marijusaj/savras) - A side panel that sees every Claude Code session you have running: which are waiting on you, working, or done, with their PRs and context used.
 - [Stakpak](https://github.com/stakpak/agent) - AI DevOps agent to help you secure, deploy, and maintain production-ready infrastructure.
 - [swarmy](https://github.com/koorchik/swarmy) - A live dashboard for Claude Code, Codex and Antigravity agents: every agent and subagent, the ones waiting for input, spend at API prices and weekly limits per project.
