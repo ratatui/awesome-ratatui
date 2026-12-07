@@ -322,6 +322,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [hexhog](https://github.com/DVDTSB/hexhog) - TUI Hex Editor/Viewer.
 - [joshuto](https://github.com/kamiyaa/joshuto) - Ranger-like terminal file manager written in Rust.
 - [md-tui](https://github.com/henriklovhaug/md-tui) - Markdown renderer in the terminal.
+- [Monospace](https://github.com/andresmoschini/monospace) - Interactive editor for ASCII and Unicode diagrams with boxes, lines, labels, and self-routing connectors.
 - [norte](https://github.com/compilando/norte) - Two-pane file manager on one Rust core: terminal, native window, CLI and MCP server for AI agents with scoped permissions.
 - [otree](https://github.com/fioncat/otree) - A command line tool to view objects (JSON/YAML/TOML) in TUI tree widget.
 - [rada](https://github.com/FormikaDesk/rada-fm) - A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery.
