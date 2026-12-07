@@ -331,6 +331,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [sheetsui](https://github.com/zaphar/sheetsui) - A terminal based spreadsheet application.
 - [stu](https://github.com/lusingander/stu) - A TUI for AWS S3.
 - [tabiew](https://github.com/shshemi/tabiew) - A lightweight TUI app to view and query CSV files.
+- [Texo](https://github.com/hexaquarks/texo) - A LaTeX resume editor with live PDF preview and optional AI assistance.
 - [traceview](https://github.com/javaLux/traceview) - Tracing and viewing your files and resource landscape.
 - [TSHTS](https://github.com/SamuelSchlesinger/tshts) - A terminal based spreadsheet application.
 - [vib](https://github.com/ayanchavand/vib) - A terminal file browser with LocalSend built in, for managing, organizing and transferring files across devices.
