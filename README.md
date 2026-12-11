@@ -313,6 +313,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [columbus](https://github.com/sivaprakashkrp/columbus) - A GUI-like TUI file explorer.
 - [comhad](https://github.com/Eoin-McMahon/Comhad) - A ranger-style terminal browser for S3, with previews, background transfers, and non-destructive sync.
 - [csvlens](https://github.com/YS-L/csvlens) - Command line csv viewer.
+- [datui](https://github.com/derekwisong/datui) - Browse, query, and analyze Parquet, CSV, and SQLite in your terminal, including partitioned Parquet on S3.
 - [ddv](https://github.com/lusingander/ddv) - Terminal DynamoDB viewer.
 - [dead-ringer](https://github.com/ztroop/dead-ringer) - A binary diff tool for comparing files in hexadecimal and ASCII.
 - [doxx](https://github.com/bgreenwell/doxx) - Document viewer for Microsoft Word files.
