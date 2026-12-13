@@ -147,7 +147,9 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ansi-to-tui](https://crates.io/crates/ansi-to-tui) - A library to convert ansi color coded text into `ratatui::text::Text`.
 - [bevy_ratatui](https://github.com/ratatui/bevy_ratatui) - A Rust crate to use Ratatui in a Bevy App.
 - [color-to-tui](https://crates.io/crates/color-to-tui) - Parse colors and convert them to `ratatui::style::Colors`.
+- [detect-terminal](https://github.com/joshka/detect-terminal) - Identify the terminal, multiplexer, and likely color support from environment variables.
 - [ggsci-ratatui](https://github.com/nanxstats/ggsci-rs) - Scientific and sci-fi color palettes from ggsci as Ratatui colors and styles, in truecolor or ANSI-256 mode.
+- [molerat](https://github.com/orhun/molerat) - An accessibility and agentic layer for Rust UI applications, built on AccessKit.
 - [opaline](https://crates.io/crates/opaline) - Token-based theme engine for Ratatui with gradients, 20 builtin themes, user theme discovery, and a reusable theme selector widget.
 - [ratatui-garnish](https://github.com/franklaranja/ratatui-garnish) - A powerful composition system for Ratatui widgets.
 - [ratatui-input-manager](https://crates.io/crates/ratatui-input-manager) - A macro for creating declarative update handlers in Elm style apps, supporting crossterm, termion and termwiz.
@@ -192,6 +194,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [gitty](https://github.com/VedangP57/gitty) - A terminal Git client with the GitHub Desktop experience: history, line staging, fetch, pull and push.
 - [gitui](https://github.com/gitui-org/gitui) - Terminal UI for Git.
 - [gitv](https://github.com/jayanaxhf/gitv) - A beautiful, feature-rich and performant terminal client for GitHub issues.
+- [glab-tui](https://github.com/rcieri/glab-tui) - A TUI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, pipelines, and releases.
 - [glim](https://github.com/junkdog/glim) - Monitor GitLab continuous integration and delivery pipelines and projects.
 - [gwm](https://github.com/kbrdn1/gwm-cli) - A Git worktree manager: CLI and TUI in one binary, native libgit2, per-repo declarative bootstrap, and AI agent session tracking.
 - [Invocra](https://github.com/dsszs3333/invocra) - A terminal dashboard for GitLab CI across projects and servers, with per-project branch selection, searchable logs, and job actions.
@@ -272,6 +275,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) - A code-review pane for coding agents.
 - [ilmari](https://github.com/bnomei/ilmari) - A tmux popup dashboard for monitoring AI coding agents.
 - [iris](https://github.com/itzenata/iris-tui) - Live supervisor for every active Claude Code session - status, tokens, estimated cost, and one-pane approval of tool calls.
+- [LangSpan](https://github.com/Langspan/LangSpan.dev) - A terminal interface for coordinating Claude Code and Codex agents in one Git checkout.
 - [LimitDeck](https://github.com/rockythink/limitdeck) - A compact, privacy-safe terminal dashboard for AI coding subscription limits.
 - [llmtrim](https://github.com/fkiene/llmtrim) - A local proxy that compresses large-language-model API requests to reduce token costs, with a dashboard for per-source costs and context usage.
 - [Martty](https://github.com/openma-ai/Martty) - An extensible Rust/ratatui terminal client for DeepSeek Harness and ACP-compatible coding agents, with plugins, tools, subagents, and durable sessions.
@@ -289,6 +293,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Proqi](https://github.com/oborchers/proqi) - A terminal-native prompt composer for developers working with coding agents.
 - [raymon](https://github.com/bnomei/raymon) - A terminal UI and Model Context Protocol (MCP) server for receiving and searching Ray-style debug logs.
 - [Reeve](https://github.com/Dancode-188/reeve) - A terminal cockpit for AI agents: watch a run live, score it, and step in when it goes sideways.
+- [Reformed Agent](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent that runs without Python or Node.js, with a terminal UI, a chat platform gateway, skills and subagents.
 - [savras](https://github.com/Marijusaj/savras) - A side panel that sees every Claude Code session you have running: which are waiting on you, working, or done, with their PRs and context used.
 - [Stakpak](https://github.com/stakpak/agent) - AI DevOps agent to help you secure, deploy, and maintain production-ready infrastructure.
 - [swarmy](https://github.com/koorchik/swarmy) - A live dashboard for Claude Code, Codex and Antigravity agents: every agent and subagent, the ones waiting for input, spend at API prices and weekly limits per project.
@@ -323,6 +328,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [joshuto](https://github.com/kamiyaa/joshuto) - Ranger-like terminal file manager written in Rust.
 - [md-tui](https://github.com/henriklovhaug/md-tui) - Markdown renderer in the terminal.
 - [Monospace](https://github.com/andresmoschini/monospace) - Interactive editor for ASCII and Unicode diagrams with boxes, lines, labels, and self-routing connectors.
+- [nfd2nfc](https://github.com/elgar328/nfd2nfc) - A macOS background service and TUI that converts NFD filenames to NFC in watched folders.
 - [norte](https://github.com/compilando/norte) - Two-pane file manager on one Rust core: terminal, native window, CLI and MCP server for AI agents with scoped permissions.
 - [otree](https://github.com/fioncat/otree) - A command line tool to view objects (JSON/YAML/TOML) in TUI tree widget.
 - [rada](https://github.com/FormikaDesk/rada-fm) - A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery.
