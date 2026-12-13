@@ -652,6 +652,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [fum](https://github.com/qxb3/fum) - A fully ricable tui-based music client.
 - [glicol-cli](https://github.com/glicol/glicol-cli) - Cross-platform music live coding in terminal.
 - [gtm](https://github.com/prjctimg/gtm) - Feature rich audio player built for terminal enthusiasts.
+- [hark](https://github.com/junaydirfan/hark) - A light terminal podcast player for any public RSS feed, with its own audio engine, chapters and OPML import.
 - [lrxed](https://github.com/LunaPresent/lrxed) - A TUI application for synchronizing lyrics.
 - [miditui](https://github.com/pinkpixel-dev/miditui) - A terminal MIDI player and multi-track piano roll visualizer with SoundFont synthesis.
 - [miniam](https://github.com/Wian1977/miniam) - Apple Music in the terminal with true-color album art and a live spectrum that follows each frequency band.
