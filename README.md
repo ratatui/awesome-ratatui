@@ -674,6 +674,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [sparkplayer](https://github.com/dividebysandwich/sparkplayer/tree/main) - A fun terminal based media player with album art and video support.
 - [spotatui](https://github.com/LargeModGames/spotatui) - Spotify client with native streaming, synced lyrics, and audio visualization. A direct fork of spotify-tui with continued development and new features.
 - [spotify-player](https://github.com/aome510/spotify-player) - An independently developed Spotify player with full feature parity.
+- [trill](https://github.com/junaydirfan/trill) - A lean Spotify client that plays through Spotify's own player, with synced lyrics, an EQ and local suggestions.
 - [trollstov](https://github.com/hikikones/troll) - A music player for the terminal where your files and their metadata are all you need.
 - [Tuitar](https://github.com/orhun/tuitar) - A portable guitar training tool.
 - [tusic](https://github.com/eminfedar/tusic) - Lightweight TUI Music Player. Play from YouTube or ~/Music folder easily.
