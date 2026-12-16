@@ -1,70 +1,17 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    "schedule:weekly"
-  ],
+  "extends": ["config:recommended", "schedule:weekly"],
   "minimumReleaseAge": "7 days",
   "automerge": true,
-  "labels": [
-    "dependencies"
-  ],
-  "customManagers": [
-    {
-      "customType": "regex",
-      "description": "Crates in the check script's embedded Cargo manifest",
-      "managerFilePatterns": [
-        "/^\\.github/scripts/.+\\.rs$/"
-      ],
-      "matchStrings": [
-        "(?:^|\\n)(?<depName>[a-zA-Z0-9_-]+) = (?:\\{ version = )?\"(?<currentValue>\\d+\\.[^\"]*)\""
-      ],
-      "datasourceTemplate": "crate",
-      "versioningTemplate": "cargo"
-    },
-    {
-      "customType": "regex",
-      "description": "Dated nightly that runs the check script",
-      "managerFilePatterns": [
-        "/^\\.github/workflows/.+\\.ya?ml$/"
-      ],
-      "matchStrings": [
-        "RUST_TOOLCHAIN: (?<currentValue>nightly-\\d{4}-\\d{2}-\\d{2})"
-      ],
-      "depNameTemplate": "rust-nightly",
-      "packageNameTemplate": "rust",
-      "datasourceTemplate": "rust-version",
-      "versioningTemplate": "rust-release-channel"
-    }
-  ],
+  "labels": ["dependencies"],
   "packageRules": [
     {
-      "matchManagers": [
-        "github-actions"
-      ],
+      "matchManagers": ["github-actions"],
       "groupName": "GitHub Actions"
     },
     {
-      "description": "Tracks a branch, so there is no release date to wait on",
-      "matchPackageNames": [
-        "dtolnay/rust-toolchain"
-      ],
-      "minimumReleaseAge": null
-    },
-    {
-      "matchDatasources": [
-        "crate"
-      ],
-      "groupName": "check script crates"
-    },
-    {
-      "description": "Nightlies come out daily, so only bump monthly",
-      "matchDepNames": [
-        "rust-nightly"
-      ],
-      "schedule": [
-        "* 0-3 1 * *"
-      ]
+      "matchManagers": ["cargo"],
+      "groupName": "Rust crates"
     }
   ]
 }
