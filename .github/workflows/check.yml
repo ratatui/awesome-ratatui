@@ -37,6 +37,26 @@ jobs:
       - name: Check typos
         uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888 # v1.52.2
 
+  # Checks every link in the repository, so it can fail because of a site the pull
+  # request didn't touch. Admins can merge past that. links.yml runs the same check
+  # daily.
+  links:
+    name: Check links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Check links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
+        with:
+          fail: true
+          failIfEmpty: true
+          jobSummary: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
   # Runs the new entries check from the pull request, so that a change to its code
   # or dependencies is tested before it merges. new-entries.yml can't do that, as
   # it only runs the code from the base branch.
@@ -58,12 +78,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   # The only check that branch protection requires. Add a job to `needs` to make it
-  # block merging. The link check is left out on purpose, as it can fail because of
-  # someone else's site.
+  # block merging.
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, crate]
+    needs: [awesome-lint, typos, links, crate]
     runs-on: ubuntu-latest
     permissions: {}
     steps:
