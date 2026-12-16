@@ -1,12 +1,13 @@
 use indoc::indoc;
 use serde_json::{Value, json};
-use wiremock::matchers::{body_string_contains, method, path, query_param};
+use wiremock::matchers::{body_json, body_string_contains, method, path, query_param};
 use wiremock::{Mock, MockServer, ResponseTemplate};
 
 use super::*;
 
 const COMMITS_PATH: &str = "/repos/owner/repo/commits";
 const COMMENTS_PATH: &str = "/repos/ratatui/awesome-ratatui/issues/1/comments";
+const LABELS_PATH: &str = "/repos/ratatui/awesome-ratatui/issues/1/labels";
 const FILES_PATH: &str = "/repos/ratatui/awesome-ratatui/pulls/1/files";
 
 #[test]
@@ -161,7 +162,7 @@ fn summary_row_shows_a_passing_project() {
 fn summary_row_shows_problems() {
     assert_eq!(
         summary_row(&failing("owner/bad")),
-        "| [owner/bad](https://github.com/owner/bad) | 1 day | 2 | 0 | ❌ only 1 day old; commits on only 2 days |\n"
+        "| [owner/bad](https://github.com/owner/bad) | 1 day | 2 | 0 | ⏳ only 1 day old; commits on only 2 days |\n"
     );
 }
 
@@ -186,15 +187,15 @@ fn summary_status_matches_the_results() {
     let needs_review = "Non-GitHub links need manual review below.";
     let needs_time = "Some projects need more time.";
 
-    assert!(summary(&[passing()], &[]).contains(all_pass));
-    assert!(summary(&[passing()], &link).contains(needs_review));
-    assert!(summary(&[passing(), failing("owner/bad")], &[]).contains(needs_time));
-    assert!(summary(&[failing("owner/bad")], &link).contains(needs_time));
+    assert!(summary(&review([passing()], [])).contains(all_pass));
+    assert!(summary(&review([passing()], link)).contains(needs_review));
+    assert!(summary(&review([passing(), failing("owner/bad")], [])).contains(needs_time));
+    assert!(summary(&review([failing("owner/bad")], link)).contains(needs_time));
 }
 
 #[test]
 fn summary_lists_projects_and_then_other_links() {
-    let summary = summary(&[passing()], &["https://example.com"]);
+    let summary = summary(&review([passing()], ["https://example.com"]));
     let rows = indoc! {"
         | --- | --- | --- | --- | --- |
         | [owner/good](https://github.com/owner/good) | 40 days | 5+ | 3 | ✅ |
@@ -206,7 +207,7 @@ fn summary_lists_projects_and_then_other_links() {
 
 #[test]
 fn comment_lists_only_failed_projects() {
-    let body = pr_comment_body(&[passing(), failing("owner/bad")], &[]);
+    let body = pr_comment_body(&review([passing(), failing("owner/bad")], []));
     assert!(body.starts_with(PR_COMMENT_MARKER));
     assert!(body.contains("let it bake a little longer"), "{body}");
     assert!(body.contains("- **owner/bad**: only 1 day old; commits on only 2 days.\n"));
@@ -216,7 +217,7 @@ fn comment_lists_only_failed_projects() {
 
 #[test]
 fn comment_uses_plural_for_several_failed_projects() {
-    let body = pr_comment_body(&[failing("owner/one"), failing("owner/two")], &[]);
+    let body = pr_comment_body(&review([failing("owner/one"), failing("owner/two")], []));
     assert!(
         body.contains("let some of them bake a little longer"),
         "{body}"
@@ -227,7 +228,7 @@ fn comment_uses_plural_for_several_failed_projects() {
 
 #[test]
 fn comment_explains_the_wait_and_what_to_do_next() {
-    let body = pr_comment_body(&[failing("owner/bad")], &[]);
+    let body = pr_comment_body(&review([failing("owner/bad")], []));
     let after_list = "only 2 days.\n\nPeople use this list";
     assert!(body.contains(after_list), "{body}");
     assert!(
@@ -235,7 +236,7 @@ fn comment_explains_the_wait_and_what_to_do_next() {
         "{body}"
     );
     assert!(
-        body.contains("\n\n**Otherwise, please open a new pull request"),
+        body.contains("\n\n**Otherwise, there's nothing you need to do.**"),
         "{body}"
     );
     assert!(body.contains("30 days old with commits on 5 different days, or 50 stars"));
@@ -243,30 +244,42 @@ fn comment_explains_the_wait_and_what_to_do_next() {
 }
 
 #[test]
-fn comment_says_when_the_check_now_passes() {
-    let body = pr_comment_body(&[passing()], &[]);
+fn comment_says_when_a_project_is_ready() {
+    let body = pr_comment_body(&review([passing()], []));
     assert!(body.starts_with(PR_COMMENT_MARKER));
-    assert!(body.contains("so this check passes"));
+    assert!(body.contains("finished baking"));
     assert!(!body.contains("rough proxies"));
 }
 
 #[test]
 fn comment_shows_other_links_as_code() {
     let links = ["https://example.com", "`@someone` **bold**"];
-    let body = pr_comment_body(&[failing("owner/bad")], &links);
+    let body = pr_comment_body(&review([failing("owner/bad")], links));
     assert!(body.contains("- `https://example.com`\n"));
     assert!(body.contains("- `@someone **bold**`\n"), "{body}");
 }
 
 #[test]
-fn fail_if_any_problems_counts_failed_projects() {
-    assert!(fail_if_any_problems(&[]).is_ok());
-    assert!(fail_if_any_problems(&[passing()]).is_ok());
+fn comment_says_when_a_maintainer_makes_an_exception() {
+    let body = pr_comment_body(&exception());
+    assert!(body.starts_with(PR_COMMENT_MARKER));
+    assert!(body.contains("made an exception"));
+    assert!(!body.contains("owner/bad"));
+    assert!(!body.contains("example.com"));
+}
 
-    let one = fail_if_any_problems(&[passing(), failing("owner/bad")]);
-    assert_error(one, "1 project not quite baked yet");
-    let two = fail_if_any_problems(&[failing("owner/one"), failing("owner/two")]);
-    assert_error(two, "2 projects not quite baked yet");
+#[test]
+fn review_status_follows_the_results() {
+    let ready = review([passing()], []);
+    assert!(!ready.is_baking() && !ready.needs_manual_check());
+
+    let baking = review([passing(), failing("owner/bad")], []);
+    assert!(baking.is_baking() && !baking.needs_manual_check());
+
+    let unmeasured = review([passing()], ["https://example.com"]);
+    assert!(!unmeasured.is_baking() && unmeasured.needs_manual_check());
+
+    assert!(!exception().is_baking() && !exception().needs_manual_check());
 }
 
 #[test]
@@ -402,7 +415,7 @@ async fn active_days_stops_once_there_are_enough() {
 }
 
 #[tokio::test]
-async fn active_days_only_asks_for_commits_before_the_pull_request() {
+async fn active_days_only_asks_for_commits_before_now() {
     let server = MockServer::start().await;
     mock_commit_page(&server, 1, &[]).await;
     active_days(&server).await;
@@ -413,7 +426,7 @@ async fn active_days_only_asks_for_commits_before_the_pull_request() {
         .query_pairs()
         .find(|(name, _)| name == "until")
         .map(|(_, value)| date(&value));
-    assert_eq!(until, Some(opened_at()));
+    assert_eq!(until, Some(now()));
 }
 
 #[tokio::test]
@@ -456,7 +469,7 @@ async fn sync_creates_a_comment_for_a_first_failure() {
     mock_comments(&server, &[]).await;
     expect_comment_write(&server, COMMENTS_PATH, "bake a little longer").await;
 
-    sync(&server, &[failing("owner/bad")]).await;
+    sync(&server, [failing("owner/bad")]).await;
 }
 
 #[tokio::test]
@@ -465,16 +478,135 @@ async fn sync_updates_the_comment_for_another_failure() {
     mock_comments(&server, &[our_comment()]).await;
     expect_comment_write(&server, &comment_path(), "bake a little longer").await;
 
-    sync(&server, &[failing("owner/bad")]).await;
+    sync(&server, [failing("owner/bad")]).await;
 }
 
 #[tokio::test]
 async fn sync_updates_the_comment_once_the_check_passes() {
     let server = MockServer::start().await;
     mock_comments(&server, &[our_comment()]).await;
-    expect_comment_write(&server, &comment_path(), "this check passes").await;
+    expect_comment_write(&server, &comment_path(), "finished baking").await;
 
-    sync(&server, &[passing()]).await;
+    sync(&server, [passing()]).await;
+}
+
+#[tokio::test]
+async fn labels_are_added_when_needed() {
+    let server = MockServer::start().await;
+    expect_label_added(&server, STILL_BAKING).await;
+    expect_label_added(&server, NEEDS_MANUAL_CHECK).await;
+
+    let review = review([failing("owner/bad")], ["https://example.com"]);
+    sync_labels(&client(&server), 1, &review).await.unwrap();
+}
+
+#[tokio::test]
+async fn labels_are_removed_once_a_project_is_ready() {
+    let server = MockServer::start().await;
+    expect_label_removed(&server, "still%20baking").await;
+    expect_label_removed(&server, "needs%20manual%20check").await;
+
+    let review = Review {
+        labels: label_list(&[STILL_BAKING, "bug", NEEDS_MANUAL_CHECK]),
+        ..review([passing()], [])
+    };
+    sync_labels(&client(&server), 1, &review).await.unwrap();
+}
+
+#[tokio::test]
+async fn labels_are_removed_for_an_exception() {
+    let server = MockServer::start().await;
+    expect_label_removed(&server, "still%20baking").await;
+
+    let review = Review {
+        labels: label_list(&[STILL_BAKING, EXCEPTION]),
+        ..exception()
+    };
+    sync_labels(&client(&server), 1, &review).await.unwrap();
+}
+
+/// No writes are mocked, so this fails if the check changes a label.
+#[tokio::test]
+async fn labels_are_left_alone_when_they_are_right() {
+    let server = MockServer::start().await;
+    let baking = Review {
+        labels: label_list(&[STILL_BAKING]),
+        ..review([failing("owner/bad")], [])
+    };
+    sync_labels(&client(&server), 1, &baking).await.unwrap();
+
+    let ready = review([passing()], []);
+    sync_labels(&client(&server), 1, &ready).await.unwrap();
+}
+
+#[tokio::test]
+async fn baking_pull_requests_finds_labeled_ones_on_every_page() {
+    let server = MockServer::start().await;
+    let next_page = format!("<{}/next-pulls>; rel=\"next\"", server.uri());
+    let first_page = ResponseTemplate::new(200)
+        .insert_header("link", next_page.as_str())
+        .set_body_json([pull(1, &[STILL_BAKING]), pull(2, &["bug"])]);
+    let second_page =
+        ResponseTemplate::new(200).set_body_json([pull(3, &[]), pull(4, &["bug", STILL_BAKING])]);
+    Mock::given(path("/repos/ratatui/awesome-ratatui/pulls"))
+        .and(query_param("state", "open"))
+        .respond_with(first_page)
+        .mount(&server)
+        .await;
+    mount(&server, "GET", "/next-pulls", second_page).await;
+
+    let baking = baking_pull_requests(&client(&server)).await;
+    assert_eq!(baking.unwrap(), [1, 4]);
+}
+
+/// Neither pull request can be read, but the second must still be tried after the
+/// first fails.
+#[tokio::test]
+async fn recheck_continues_after_a_failure() {
+    let server = MockServer::start().await;
+    let open = [pull(1, &[STILL_BAKING]), pull(2, &[STILL_BAKING])];
+    let response = ResponseTemplate::new(200).set_body_json(open);
+    mount(
+        &server,
+        "GET",
+        "/repos/ratatui/awesome-ratatui/pulls",
+        response,
+    )
+    .await;
+    Mock::given(path("/repos/ratatui/awesome-ratatui/pulls/2"))
+        .respond_with(ResponseTemplate::new(404))
+        .expect(1)
+        .mount(&server)
+        .await;
+
+    let rechecked = recheck_baking(&client(&server)).await;
+    assert_error(rechecked, "2 pull requests could not be checked");
+}
+
+#[tokio::test]
+async fn review_measures_projects_as_of_now() {
+    let server = MockServer::start().await;
+    let response = ResponseTemplate::new(200).set_body_json(pull(1, &["bug"]));
+    mount(
+        &server,
+        "GET",
+        "/repos/ratatui/awesome-ratatui/pulls/1",
+        response,
+    )
+    .await;
+    let patch = "+- [app](https://github.com/owner/repo) - An app.";
+    let files = ResponseTemplate::new(200).set_body_json([file("README.md", Some(patch))]);
+    mount(&server, "GET", FILES_PATH, files).await;
+    let yesterday = Timestamp::now() - jiff::SignedDuration::from_hours(25);
+    mock_repo(&server, &yesterday.to_string(), 0).await;
+    mock_first_commit(&server, "2025-01-01T00:00:00Z").await;
+    mock_commit_page(&server, 1, &[noon("2025-01-01")]).await;
+    mock_commit_page(&server, 2, &[]).await;
+
+    let review = super::review(&client(&server), 1).await.unwrap();
+    assert_eq!(review.results[0].age_days, Some(1));
+    assert_eq!(review.labels, ["bug"]);
+    assert!(review.is_baking());
 }
 
 /// No writes are mocked, so this fails if the check tries to comment.
@@ -483,7 +615,7 @@ async fn sync_does_not_comment_when_the_check_always_passed() {
     let server = MockServer::start().await;
     mock_comments(&server, &[]).await;
 
-    sync(&server, &[passing()]).await;
+    sync(&server, [passing()]).await;
 }
 
 /// Someone can copy our marker, or the bot can post another comment. Neither is
@@ -496,7 +628,7 @@ async fn sync_leaves_other_comments_alone() {
     mock_comments(&server, &[copied, unrelated]).await;
     expect_comment_write(&server, COMMENTS_PATH, "bake a little longer").await;
 
-    sync(&server, &[failing("owner/bad")]).await;
+    sync(&server, [failing("owner/bad")]).await;
 }
 
 #[tokio::test]
@@ -511,7 +643,27 @@ async fn sync_finds_the_comment_on_a_later_page() {
     mount(&server, "GET", "/next-comments", second_page).await;
     expect_comment_write(&server, &comment_path(), "bake a little longer").await;
 
-    sync(&server, &[failing("owner/bad")]).await;
+    sync(&server, [failing("owner/bad")]).await;
+}
+
+fn review<const R: usize, const L: usize>(results: [RepoResult; R], links: [&str; L]) -> Review {
+    Review {
+        results: results.into(),
+        others: links.map(String::from).into(),
+        labels: Vec::new(),
+    }
+}
+
+/// A pull request that would need both labels if it weren't an exception.
+fn exception() -> Review {
+    Review {
+        labels: label_list(&[EXCEPTION]),
+        ..review([failing("owner/bad")], ["https://example.com"])
+    }
+}
+
+fn label_list(names: &[&str]) -> Vec<String> {
+    names.iter().map(|name| name.to_string()).collect()
 }
 
 fn passing() -> RepoResult {
@@ -546,13 +698,13 @@ fn client(server: &MockServer) -> Octocrab {
 }
 
 async fn check(server: &MockServer) -> Result<RepoResult> {
-    check_repo(&client(server), "owner", "repo", opened_at()).await
+    check_repo(&client(server), "owner", "repo", now()).await
 }
 
 async fn active_days(server: &MockServer) -> i64 {
     let github = client(server);
     let repos = github.repos("owner", "repo");
-    count_active_days(&repos, opened_at()).await.unwrap()
+    count_active_days(&repos, now()).await.unwrap()
 }
 
 async fn patch(server: &MockServer) -> Result<String> {
@@ -561,13 +713,13 @@ async fn patch(server: &MockServer) -> Result<String> {
     readme_patch(&github, &pulls, 1).await
 }
 
-async fn sync(server: &MockServer, results: &[RepoResult]) {
-    let synced = sync_pr_comment(&client(server), 1, results, &[]).await;
+async fn sync(server: &MockServer, results: [RepoResult; 1]) {
+    let synced = sync_pr_comment(&client(server), 1, &review(results, [])).await;
     synced.unwrap();
 }
 
-/// The date the pull request was opened, which ages are measured from.
-fn opened_at() -> Timestamp {
+/// The date that ages are measured from.
+fn now() -> Timestamp {
     date("2026-03-01T00:00:00Z")
 }
 
@@ -637,6 +789,25 @@ async fn expect_comment_write(server: &MockServer, url_path: &str, text: &str) {
         .await;
 }
 
+async fn expect_label_added(server: &MockServer, label: &str) {
+    Mock::given(method("POST"))
+        .and(path(LABELS_PATH))
+        .and(body_json(json!({ "labels": [label] })))
+        .respond_with(ResponseTemplate::new(200).set_body_json(json!([])))
+        .expect(1)
+        .mount(server)
+        .await;
+}
+
+async fn expect_label_removed(server: &MockServer, encoded_label: &str) {
+    Mock::given(method("DELETE"))
+        .and(path(format!("{LABELS_PATH}/{encoded_label}")))
+        .respond_with(ResponseTemplate::new(200).set_body_json(json!([])))
+        .expect(1)
+        .mount(server)
+        .await;
+}
+
 fn comment_path() -> String {
     "/repos/ratatui/awesome-ratatui/issues/comments/42".to_string()
 }
@@ -654,6 +825,30 @@ fn comment(id: u64, login: &str, body: &str) -> Value {
         "body": body,
         "user": user(login),
         "created_at": "2026-03-01T00:00:00Z",
+    })
+}
+
+fn pull(number: u64, labels: &[&str]) -> Value {
+    let url = "https://api.github.com/pull";
+    let label = |name: &&str| {
+        json!({
+            "id": 1,
+            "node_id": "",
+            "url": url,
+            "name": name,
+            "color": "ededed",
+            "default": false,
+        })
+    };
+    let labels: Vec<_> = labels.iter().map(label).collect();
+    let branch = json!({ "ref": "main", "sha": "abc" });
+    json!({
+        "url": url,
+        "id": number,
+        "number": number,
+        "labels": labels,
+        "head": branch,
+        "base": branch,
     })
 }
 

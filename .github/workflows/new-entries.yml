@@ -1,7 +1,12 @@
 name: New entries
 
-# Checks projects added to README.md and leaves a friendly PR comment on
-# failure.
+# Checks projects added to README.md, and labels the pull request with the result:
+# - "still baking": a project is too new. A comment explains why, and a daily run
+#   checks it again until it's ready.
+# - "needs manual check": an entry doesn't link to GitHub, so it can't be measured.
+#
+# Maintainers can add "exception" to list a project anyway. The next run then
+# clears the other two labels. A failed run means the check itself broke.
 #
 # This uses pull_request_target because pull requests from forks otherwise get a
 # read-only token, which can't comment. To keep that safe:
@@ -18,9 +23,18 @@ on:
   pull_request_target:
     branches: [main]
     paths: [README.md]
+  # Check the pull requests that are still baking again.
+  schedule:
+    - cron: "30 17 * * *"
+  workflow_dispatch:
+    inputs:
+      pull_request:
+        description: Pull request number. Leave empty to check all that are still baking.
+        required: false
+        type: string
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || inputs.pull_request || 'baking' }}
   cancel-in-progress: true
 
 permissions: {}
@@ -32,7 +46,7 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
-      pull-requests: write # to comment on the pull request
+      pull-requests: write # to label and comment on the pull request
     steps:
       # With no ref, pull_request_target checks out the latest base branch commit,
       # so pull requests opened before this code changed still work.
@@ -43,7 +57,8 @@ jobs:
       - name: Cache Rust build
         uses: Swatinem/rust-cache@v2.9.3
       - name: Check project age and activity
-        run: cargo run --locked -- "$PR_NUMBER"
+        # With no number, this checks every pull request that is still baking.
+        run: cargo run --locked -- ${PR_NUMBER:+"$PR_NUMBER"}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pull_request }}

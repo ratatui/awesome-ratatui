@@ -98,8 +98,8 @@ jobs:
         uses: Swatinem/rust-cache@v2.9.3
       - name: Run tests
         run: cargo test --locked
-      # A merged pull request whose project passed. Age and activity are measured
-      # when it was opened, so the result doesn't change over time.
+      # A merged pull request whose project is ready, so this doesn't change any
+      # labels or comments. The token here can only read.
       - name: Check a known good pull request
         run: cargo run --locked -- 619
         env:
