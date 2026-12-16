@@ -2,30 +2,20 @@ name: Links
 
 # How this workflow works:
 #
-# - Pull requests run a blocking link check, so newly introduced broken links
-#   appear as a normal check failure before the PR is merged.
-# - The daily scheduled run uses the same check after links have had time to
-#   break externally. It does not fail the workflow; instead, the report is
-#   passed to the issue job below.
-# - Manual runs behave like pull-request runs and fail on broken links.
-# - PR runs share a concurrency group, so updating a PR cancels its stale check.
-#   Scheduled and manual runs use the branch/ref as their group instead.
-# - Only the issue job can write issues. Keeping that permission off the checker
-#   job means pull requests can run with read-only repository access.
+# - The daily run finds links that broke after they were merged. Broken links don't
+#   fail the run; the report is passed to the issue job below.
+# - Manual runs fail on broken links instead of opening an issue.
+# - Pull requests are checked in check.yml, which only checks the links they add.
+# - Only the issue job can write issues.
 on:
-  # PR checks catch broken links introduced by a change.
-  pull_request:
-    branches: [main]
-  # The scheduled run catches links that break after a change is merged.
   schedule:
     - cron: "00 18 * * *"
   # Useful for rerunning the check without opening a PR.
   workflow_dispatch:
 
-# Cancel stale PR checks when a newer commit is pushed. A scheduled or manual run
-# gets its own group because it has no pull request number.
+# Only one run at a time for each branch.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -64,8 +54,7 @@ jobs:
           if-no-files-found: ignore
 
   # Scheduled failures are reported as issues so they can be fixed without
-  # requiring a contributor to discover the broken URL first. PR failures remain
-  # ordinary required checks and do not receive issue-writing permissions.
+  # requiring a contributor to discover the broken URL first.
   create-issue:
     name: Report scheduled link failures
     if: github.event_name == 'schedule' && needs.link-checker.outputs.exit_code != '0'

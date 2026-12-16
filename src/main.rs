@@ -386,7 +386,9 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
     if !others.is_empty() {
         body.push_str("\nWe can't automatically check these non-GitHub links, so a maintainer will review them:\n");
         for url in others {
-            body.push_str(&format!("- {url}\n"));
+            // The link is the contributor's text, so show it as code. That stops it from
+            // mentioning people or adding its own formatting to a comment we post.
+            body.push_str(&format!("- `{}`\n", url.replace('`', "")));
         }
     }
     body
