@@ -37,6 +37,9 @@ const MIN_ACTIVE_DAYS: i64 = 5;
 const MIN_STARS: u32 = 50;
 const LET_IT_BAKE_URL: &str =
     "https://github.com/ratatui/awesome-ratatui/blob/main/contributing.md#let-it-bake";
+const DISCORD_URL: &str = "https://discord.com/invite/pMCEU9hNEj";
+const FORUM_URL: &str = "https://forum.ratatui.rs/";
+const REDDIT_URL: &str = "https://www.reddit.com/r/ratatui/";
 const PR_COMMENT_MARKER: &str = "<!-- check-new-entries -->";
 
 /// Checks the entries a pull request adds to README.md, writes a table of the
@@ -298,7 +301,7 @@ fn summary(results: &[RepoResult], others: &[&str]) -> String {
     let has_failures = results.iter().any(|result| !result.problems.is_empty());
     let status = match (has_failures, others.is_empty()) {
         (true, _) => {
-            "Some projects need more time. Update this pull request once they meet the criteria below; a maintainer can review an exception."
+            "Some projects need more time. Please open a new pull request once they meet the criteria below. If you think we've missed something, tell us in a comment."
         }
         (false, true) => "All checked projects meet the listing criteria. Thanks for contributing!",
         (false, false) => {
@@ -381,9 +384,9 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
         );
     } else {
         if failed.len() == 1 {
-            body.push_str("Thanks for sharing this project! It's still baking and needs a little more time before it's ready for the list:\n\n");
+            body.push_str("Thanks for sharing this! We're going to let it bake a little longer before listing it:\n\n");
         } else {
-            body.push_str("Thanks for sharing these projects! A few are still baking and need a little more time before they're ready for the list:\n\n");
+            body.push_str("Thanks for sharing these! We're going to let some of them bake a little longer before listing them:\n\n");
         }
         for result in failed {
             body.push_str(&format!(
@@ -392,9 +395,7 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
                 result.problems.join("; ")
             ));
         }
-        body.push_str(&format!(
-            "\nWe list projects that are likely to still be around and working in six months. As a rough signal, that means at least {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or at least {MIN_STARS} stars, which shows other people already find it useful. This isn't a judgment of the project, and how it was built doesn't matter; AI-assisted projects are welcome. More in [Let it bake]({LET_IT_BAKE_URL}).\n\nWhile it bakes, the Ratatui Discord, forum, and r/RatatuiRust are good places to share it and find early users. If it already has real users or another reason to list it now, tell us in a comment and a maintainer will take a look. Otherwise, we measure age and activity when the pull request opens, so please open a new one once it's ready. We'd love to see it.\n"
-        ));
+        body.push_str(&baking_advice());
     }
     if !others.is_empty() {
         body.push_str("\nWe can't automatically check these non-GitHub links, so a maintainer will review them:\n");
@@ -405,6 +406,19 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
         }
     }
     body
+}
+
+/// Explains why projects need to bake, how to ask for an exception, and when to
+/// come back. The longer version is in contributing.md.
+fn baking_advice() -> String {
+    formatdoc! {"
+
+        People use this list to find things they can use, build on or learn from, so we look for signs that a project will stick around. A script can't really tell, so it uses rough proxies: {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or {MIN_STARS} stars. It's not a verdict on your project or how you made it. [More about why]({LET_IT_BAKE_URL}).
+
+        **Think we've missed something?** Tell us here. Who uses it, what's new about it, or what others could learn from it all help, and a maintainer will take a look.
+
+        **Otherwise, please open a new pull request once it qualifies.** We measure age and activity when the pull request opens. In the meantime, the [Discord]({DISCORD_URL}), [forum]({FORUM_URL}) and [r/ratatui]({REDDIT_URL}) are good places to get feedback, meet people working on similar things, and maybe find someone to build with.
+    "}
 }
 
 /// Formats one result as a Markdown table row.

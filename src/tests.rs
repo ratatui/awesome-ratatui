@@ -208,7 +208,7 @@ fn summary_lists_projects_and_then_other_links() {
 fn comment_lists_only_failed_projects() {
     let body = pr_comment_body(&[passing(), failing("owner/bad")], &[]);
     assert!(body.starts_with(PR_COMMENT_MARKER));
-    assert!(body.contains("this project! It's still baking"), "{body}");
+    assert!(body.contains("let it bake a little longer"), "{body}");
     assert!(body.contains("- **owner/bad**: only 1 day old; commits on only 2 days.\n"));
     assert!(!body.contains("owner/good"));
     assert!(!body.contains("non-GitHub"));
@@ -218,7 +218,7 @@ fn comment_lists_only_failed_projects() {
 fn comment_uses_plural_for_several_failed_projects() {
     let body = pr_comment_body(&[failing("owner/one"), failing("owner/two")], &[]);
     assert!(
-        body.contains("these projects! A few are still baking"),
+        body.contains("let some of them bake a little longer"),
         "{body}"
     );
     assert!(body.contains("- **owner/one**"));
@@ -226,10 +226,28 @@ fn comment_uses_plural_for_several_failed_projects() {
 }
 
 #[test]
+fn comment_explains_the_wait_and_what_to_do_next() {
+    let body = pr_comment_body(&[failing("owner/bad")], &[]);
+    let after_list = "only 2 days.\n\nPeople use this list";
+    assert!(body.contains(after_list), "{body}");
+    assert!(
+        body.contains("\n\n**Think we've missed something?** "),
+        "{body}"
+    );
+    assert!(
+        body.contains("\n\n**Otherwise, please open a new pull request"),
+        "{body}"
+    );
+    assert!(body.contains("30 days old with commits on 5 different days, or 50 stars"));
+    assert!(body.contains("[r/ratatui](https://www.reddit.com/r/ratatui/)"));
+}
+
+#[test]
 fn comment_says_when_the_check_now_passes() {
     let body = pr_comment_body(&[passing()], &[]);
     assert!(body.starts_with(PR_COMMENT_MARKER));
     assert!(body.contains("so this check passes"));
+    assert!(!body.contains("rough proxies"));
 }
 
 #[test]
@@ -436,7 +454,7 @@ async fn readme_patch_fails_when_the_diff_is_too_large() {
 async fn sync_creates_a_comment_for_a_first_failure() {
     let server = MockServer::start().await;
     mock_comments(&server, &[]).await;
-    expect_comment_write(&server, COMMENTS_PATH, "still baking").await;
+    expect_comment_write(&server, COMMENTS_PATH, "bake a little longer").await;
 
     sync(&server, &[failing("owner/bad")]).await;
 }
@@ -445,7 +463,7 @@ async fn sync_creates_a_comment_for_a_first_failure() {
 async fn sync_updates_the_comment_for_another_failure() {
     let server = MockServer::start().await;
     mock_comments(&server, &[our_comment()]).await;
-    expect_comment_write(&server, &comment_path(), "still baking").await;
+    expect_comment_write(&server, &comment_path(), "bake a little longer").await;
 
     sync(&server, &[failing("owner/bad")]).await;
 }
@@ -476,7 +494,7 @@ async fn sync_leaves_other_comments_alone() {
     let copied = comment(1, "someone", PR_COMMENT_MARKER);
     let unrelated = comment(2, "github-actions[bot]", "Something else");
     mock_comments(&server, &[copied, unrelated]).await;
-    expect_comment_write(&server, COMMENTS_PATH, "still baking").await;
+    expect_comment_write(&server, COMMENTS_PATH, "bake a little longer").await;
 
     sync(&server, &[failing("owner/bad")]).await;
 }
@@ -491,7 +509,7 @@ async fn sync_finds_the_comment_on_a_later_page() {
     let second_page = ResponseTemplate::new(200).set_body_json([our_comment()]);
     mount(&server, "GET", COMMENTS_PATH, first_page).await;
     mount(&server, "GET", "/next-comments", second_page).await;
-    expect_comment_write(&server, &comment_path(), "still baking").await;
+    expect_comment_write(&server, &comment_path(), "bake a little longer").await;
 
     sync(&server, &[failing("owner/bad")]).await;
 }
