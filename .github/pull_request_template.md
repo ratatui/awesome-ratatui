@@ -21,7 +21,7 @@ crates.io links, are checked by a maintainer.
 ### Tips 💡
 
 * See how to release apps: https://ratatui.rs/recipes/apps/release-your-app
-* Share it in our Discord: https://discord.gg/DkvdWRPJ
+* Share it in our Discord: https://discord.com/invite/pMCEU9hNEj
 * Share it in our Forum: https://forum.ratatui.rs/
 * Add this badge to your README for showing off:
 

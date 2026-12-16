@@ -74,7 +74,7 @@ listing will do more for you.
 
 In the meantime, there are good places to share it and find early users:
 
-- the [Ratatui Discord](https://discord.gg/DkvdWRPJ)
+- the [Ratatui Discord](https://discord.com/invite/pMCEU9hNEj)
 - the [Ratatui Forum](https://forum.ratatui.rs/)
 - [r/RatatuiRust](https://www.reddit.com/r/RatatuiRust/) on Reddit
 - the [Built With Ratatui](https://ratatui.rs/badge/) badge in your README
