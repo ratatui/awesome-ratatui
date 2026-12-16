@@ -1,6 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", "schedule:weekly"],
+  "extends": ["config:best-practices", "schedule:weekly"],
+  "ignorePresets": [":pinDevDependencies"],
   "minimumReleaseAge": "7 days",
   "labels": ["dependencies"],
   "constraints": {
