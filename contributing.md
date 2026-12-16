@@ -51,8 +51,9 @@ It has become easy to put together a polished-looking project in an afternoon. T
 we're not against it. Lots of good software starts that way, AI-assisted or not. But many projects
 shared on day one are never touched again, and a list full of those leaves readers at dead ends.
 
-We can't measure care or real use directly, so we use rough signals. A project is ready to list
-when it is:
+What we really want to know is whether a project will stick around, and whether people can use it,
+build on it or learn from it. A script can't measure that, so it checks rough proxies instead. A
+project is ready for a maintainer to look at when it is:
 
 - at least 30 days old (from repo creation or first commit, whichever is later) with commits on at
   least 5 different days, **or**
@@ -62,8 +63,22 @@ The first shows that someone has stuck with it for a while. The second shows tha
 already find it useful, which matters more than how long it's existed, so a new project with real
 users doesn't have to wait.
 
+These are hints, not the goal. Some projects that pass will still be abandoned, and some that don't
+will turn out to be great. A small tool that's finished is fine too; it doesn't need constant
+commits. If the numbers get your project wrong, see [Exceptions](#exceptions).
+
 How a project was built doesn't matter. Whether it's handwritten, AI-assisted, or anything in
 between, we care about whether someone is behind it and whether people use it.
+
+### Build together
+
+Building your own version of something is a great way to learn, and sometimes it's how a better idea
+gets found. We're happy to list several projects that do similar things.
+
+But if you'd like your project to have a longer life, other people help. It's worth seeing who else
+is working on the same problem and saying hello. You might join forces, share a library, or just
+swap ideas. If you go your own way, a line in your README about what's different helps people
+choose.
 
 ### "Not yet" isn't "not good"
 
@@ -72,11 +87,12 @@ to show it'll stick around. Waiting doesn't cost much: the list isn't going anyw
 from now you'll probably have a better README, screenshots, and a clearer description, so the
 listing will do more for you.
 
-In the meantime, there are good places to share it and find early users:
+In the meantime, there are good places to share it, and to find early users and people to
+build it with:
 
 - the [Ratatui Discord](https://discord.com/invite/pMCEU9hNEj)
 - the [Ratatui Forum](https://forum.ratatui.rs/)
-- [r/RatatuiRust](https://www.reddit.com/r/RatatuiRust/) on Reddit
+- [r/ratatui](https://www.reddit.com/r/ratatui/) on Reddit
 - the [Built With Ratatui](https://ratatui.rs/badge/) badge in your README
 
 ### Exceptions
