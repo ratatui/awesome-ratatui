@@ -13,3 +13,7 @@ indoc = "2.0.8"
 itertools = "0.15.0"
 octocrab = { version = "0.54.9", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
 tokio = { version = "1.54.1", features = ["macros", "rt"] }
+
+[dev-dependencies]
+serde_json = "1"
+wiremock = "0.6.5"
