@@ -1,16 +1,21 @@
 //! Checks that each GitHub project added to README.md by a pull request is
 //! established enough to list. Run by .github/workflows/new-entries.yml.
 //!
-//! A project passes when, as of the day the pull request was opened:
+//! A project passes when, as of today:
 //! - it is at least `MIN_AGE_DAYS` old, counted from the repository's creation or its first commit,
 //!   whichever is later (the same rule as sindresorhus/awesome);
 //! - it has commits on at least `MIN_ACTIVE_DAYS` different days, so a repo created and pushed in
 //!   one sitting does not count as established.
 //!
-//! A project with at least `MIN_STARS` stars passes either way. Stars are counted
-//! now, since GitHub doesn't keep a history of them.
+//! A project with at least `MIN_STARS` stars passes either way.
 //!
-//! Pass the pull request number as the only argument. To run it locally:
+//! The result is a label on the pull request rather than a failed check, because
+//! it's a prompt for a maintainer's judgment and it changes as the project ages.
+//! A failed run means the check itself broke.
+//!
+//! Pass a pull request number to check it, or nothing to check every open pull
+//! request labeled `STILL_BAKING` again. Labels and comments are only written in
+//! GitHub Actions, so it's safe to run locally:
 //!
 //! ```sh
 //! GITHUB_TOKEN=$(gh auth token) cargo run 591
@@ -28,7 +33,9 @@ use itertools::{Either, Itertools};
 use jiff::Timestamp;
 use jiff::tz::TimeZone;
 use octocrab::Octocrab;
+use octocrab::models::pulls::PullRequest;
 use octocrab::models::repos::RepoCommit;
+use octocrab::params::State;
 use octocrab::pulls::PullRequestHandler;
 use octocrab::repos::RepoHandler;
 
@@ -42,42 +49,139 @@ const FORUM_URL: &str = "https://forum.ratatui.rs/";
 const REDDIT_URL: &str = "https://www.reddit.com/r/ratatui/";
 const PR_COMMENT_MARKER: &str = "<!-- check-new-entries -->";
 
-/// Checks the entries a pull request adds to README.md, writes a table of the
-/// results to the job summary, and exits with an error if any project is too
-/// new. Entries that don't link to GitHub can't be checked, so they get a row
-/// asking for a manual check, and a warning.
+/// Set by this check while a project is too new.
+const STILL_BAKING: &str = "still baking";
+/// Set by this check when an entry doesn't link to GitHub, so it can't be measured.
+const NEEDS_MANUAL_CHECK: &str = "needs manual check";
+/// Set by a maintainer to list a project anyway. Clears the other two.
+const EXCEPTION: &str = "exception";
+
 #[tokio::main(flavor = "current_thread")]
 async fn main() -> Result<()> {
     let token = env::var("GITHUB_TOKEN").context("GITHUB_TOKEN is not set")?;
     let github = Octocrab::builder().personal_token(token).build()?;
-    let number = env::args().nth(1).context("pass a pull request number")?;
+    match env::args().nth(1) {
+        Some(number) => {
+            let number = number.parse().context("not a pull request number")?;
+            check_pull_request(&github, number).await
+        }
+        None => recheck_baking(&github).await,
+    }
+}
 
-    let pulls = github.pulls("ratatui", "awesome-ratatui");
-    let pr = pulls.get(number.parse()?).await?;
-    let opened_at = pr.created_at.context("pull request has no creation date")?;
-    let patch = readme_patch(&github, &pulls, pr.number).await?;
-
-    let (repos, others) = new_entries(&patch);
-    if repos.is_empty() && others.is_empty() {
+/// Checks the entries a pull request adds, writes a table of the results to the
+/// job summary, and updates the labels and comment on the pull request.
+async fn check_pull_request(github: &Octocrab, number: u64) -> Result<()> {
+    let review = review(github, number).await?;
+    if review.is_empty() {
         println!("No new entries in README.md.");
-        return Ok(());
+    } else {
+        write_summary(&review)?;
+        print_warnings(&review);
     }
+    publish(github, number, &review).await
+}
 
-    let mut results = Vec::new();
-    for (owner, repo) in &repos {
-        results.push(check_repo(&github, owner, repo, opened_at).await?);
-    }
-
-    write_summary(&results, &others)?;
-    if env::var("GITHUB_ACTIONS").as_deref() == Ok("true") {
-        if let Err(error) = sync_pr_comment(&github, pr.number, &results, &others).await {
-            println!("::warning::Could not post the pull request comment: {error:#}");
+/// Checks every open pull request that is still baking again. One that can't be
+/// checked doesn't stop the others, but fails the run at the end.
+async fn recheck_baking(github: &Octocrab) -> Result<()> {
+    let mut failures = 0;
+    for number in baking_pull_requests(github).await? {
+        if let Err(error) = recheck(github, number).await {
+            println!("::error::Could not check #{number} again: {error:#}");
+            failures += 1;
         }
     }
-    for url in &others {
-        println!("::warning::{url} is not a GitHub link, so check its age by hand.");
+    if failures > 0 {
+        bail!("{} could not be checked", plural(failures, "pull request"));
     }
-    fail_if_any_problems(&results)
+    Ok(())
+}
+
+async fn baking_pull_requests(github: &Octocrab) -> Result<Vec<u64>> {
+    let pulls = github.pulls("ratatui", "awesome-ratatui");
+    let first_page = pulls.list().state(State::Open).per_page(100).send().await?;
+    let open = github.all_pages(first_page).await?;
+    let baking = open
+        .iter()
+        .filter(|pr| label_names(pr).iter().any(|name| name == STILL_BAKING));
+    Ok(baking.map(|pr| pr.number).collect())
+}
+
+/// Updates the pull request only if it has finished baking. Otherwise the
+/// comment's day counts would be edited daily, which bumps the pull request to
+/// the top of the list each time.
+async fn recheck(github: &Octocrab, number: u64) -> Result<()> {
+    let review = review(github, number).await?;
+    if review.is_baking() {
+        println!("#{number} is still baking.");
+        return Ok(());
+    }
+    println!("#{number} has finished baking.");
+    publish(github, number, &review).await
+}
+
+/// What the check found out about a pull request.
+struct Review {
+    results: Vec<RepoResult>,
+    /// Links that aren't on GitHub, so they can't be measured.
+    others: Vec<String>,
+    /// The labels the pull request had before this check.
+    labels: Vec<String>,
+}
+
+impl Review {
+    fn is_empty(&self) -> bool {
+        self.results.is_empty() && self.others.is_empty()
+    }
+
+    fn is_baking(&self) -> bool {
+        !self.is_exception() && !self.unbaked().is_empty()
+    }
+
+    fn needs_manual_check(&self) -> bool {
+        !self.is_exception() && !self.others.is_empty()
+    }
+
+    fn is_exception(&self) -> bool {
+        self.has_label(EXCEPTION)
+    }
+
+    fn has_label(&self, label: &str) -> bool {
+        self.labels.iter().any(|name| name == label)
+    }
+
+    /// The projects that break a rule.
+    fn unbaked(&self) -> Vec<&RepoResult> {
+        let results = self.results.iter();
+        results
+            .filter(|result| !result.problems.is_empty())
+            .collect()
+    }
+}
+
+/// Measures each project that a pull request adds, as of now.
+async fn review(github: &Octocrab, number: u64) -> Result<Review> {
+    let pulls = github.pulls("ratatui", "awesome-ratatui");
+    let pr = pulls.get(number).await?;
+    let patch = readme_patch(github, &pulls, number).await?;
+    let (repos, others) = new_entries(&patch);
+
+    let now = Timestamp::now();
+    let mut results = Vec::new();
+    for (owner, repo) in repos {
+        results.push(check_repo(github, owner, repo, now).await?);
+    }
+    Ok(Review {
+        results,
+        others: others.into_iter().map(String::from).collect(),
+        labels: label_names(&pr),
+    })
+}
+
+fn label_names(pr: &PullRequest) -> Vec<String> {
+    let labels = pr.labels.iter().flatten();
+    labels.map(|label| label.name.clone()).collect()
 }
 
 /// Fetches the pull request's diff of README.md. The workflow only runs when
@@ -166,13 +270,13 @@ struct RepoResult {
     problems: Vec<String>,
 }
 
-/// Measures how old and how active a repository was when the pull request was
-/// opened, and lists the rules it breaks.
+/// Measures how old and how active a repository is as of `now`, and lists the
+/// rules it breaks.
 async fn check_repo(
     github: &Octocrab,
     owner: &str,
     repo: &str,
-    opened_at: Timestamp,
+    now: Timestamp,
 ) -> Result<RepoResult> {
     let repos = github.repos(owner, repo);
     let info = repos.get().await?;
@@ -194,9 +298,9 @@ async fn check_repo(
     let created_at = info.created_at.context("repository has no creation date")?;
     let first_commit = first_commit_date(&repos).await?;
     let started_at = first_commit.max(created_at);
-    let age = opened_at.duration_since(started_at);
+    let age = now.duration_since(started_at);
     let age_days = age.as_hours() / 24;
-    let active_days = count_active_days(&repos, opened_at).await?;
+    let active_days = count_active_days(&repos, now).await?;
     let problems = list_problems(age_days, active_days, stars);
     Ok(RepoResult {
         name,
@@ -285,8 +389,8 @@ fn list_problems(age_days: i64, active_days: i64, stars: u32) -> Vec<String> {
 
 /// Writes the summary of the results. In Actions it goes to the job summary;
 /// locally it is printed.
-fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
-    let summary = summary(results, others);
+fn write_summary(review: &Review) -> Result<()> {
+    let summary = summary(review);
     match env::var("GITHUB_STEP_SUMMARY") {
         Ok(path) => fs::write(path, summary)?,
         Err(_) => print!("{summary}"),
@@ -295,21 +399,21 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
 }
 
 /// Formats the results as a Markdown table, with the rule underneath so a
-/// contributor whose check failed can see what's expected. Links that aren't
+/// contributor whose project is too new can see what's expected. Links that aren't
 /// on GitHub get a row asking for a manual check.
-fn summary(results: &[RepoResult], others: &[&str]) -> String {
-    let has_failures = results.iter().any(|result| !result.problems.is_empty());
-    let status = match (has_failures, others.is_empty()) {
-        (true, _) => {
-            "Some projects need more time. Please open a new pull request once they meet the criteria below. If you think we've missed something, tell us in a comment."
-        }
-        (false, true) => "All checked projects meet the listing criteria. Thanks for contributing!",
-        (false, false) => {
-            "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!"
-        }
+fn summary(review: &Review) -> String {
+    let status = if review.is_exception() {
+        "A maintainer made an exception for this pull request."
+    } else if review.is_baking() {
+        "Some projects need more time. We'll check again every day. If you think we've missed something, tell us in a comment."
+    } else if review.needs_manual_check() {
+        "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!"
+    } else {
+        "All checked projects meet the listing criteria. Thanks for contributing!"
     };
-    let checked = results.iter().map(summary_row);
-    let unchecked = others
+    let checked = review.results.iter().map(summary_row);
+    let unchecked = review
+        .others
         .iter()
         .map(|url| format!("| {url} | | | | ⚠️ not on GitHub, check by hand |\n"));
     let rows: String = checked.chain(unchecked).collect();
@@ -322,19 +426,61 @@ fn summary(results: &[RepoResult], others: &[&str]) -> String {
         | --- | --- | --- | --- | --- |
         {rows}
         Let it bake: projects need to be at least {MIN_AGE_DAYS} days old, with commits on at least
-        {MIN_ACTIVE_DAYS} different days, when the pull request is opened, or have at
-        least {MIN_STARS} stars. A maintainer can still merge an exception. See [Let it bake]({LET_IT_BAKE_URL}) for why.
+        {MIN_ACTIVE_DAYS} different days, or have at least {MIN_STARS} stars. A maintainer can still
+        make an exception. See [Let it bake]({LET_IT_BAKE_URL}) for why.
     "}
 }
 
-/// Posts a friendly rejection comment, or updates the existing one when the
-/// check is rerun. If a previous rejection is now resolved, update it to say so.
-async fn sync_pr_comment(
-    github: &Octocrab,
-    number: u64,
-    results: &[RepoResult],
-    others: &[&str],
-) -> Result<()> {
+/// Shows what needs attention as annotations on the check.
+fn print_warnings(review: &Review) {
+    for result in review.unbaked() {
+        let problems = result.problems.join("; ");
+        println!("::warning::{} is still baking: {problems}.", result.name);
+    }
+    for url in &review.others {
+        println!("::warning::{url} is not a GitHub link, so check its age by hand.");
+    }
+}
+
+/// Updates the labels and comment on the pull request. Does nothing outside
+/// GitHub Actions. The labels are the result of this check, so failing to set
+/// them is an error. The comment only explains them.
+async fn publish(github: &Octocrab, number: u64, review: &Review) -> Result<()> {
+    if env::var("GITHUB_ACTIONS").as_deref() != Ok("true") {
+        return Ok(());
+    }
+    sync_labels(github, number, review).await?;
+    if let Err(error) = sync_pr_comment(github, number, review).await {
+        println!("::warning::Could not post the pull request comment: {error:#}");
+    }
+    Ok(())
+}
+
+/// Adds or removes the labels this check owns, and leaves any others alone.
+async fn sync_labels(github: &Octocrab, number: u64, review: &Review) -> Result<()> {
+    let issues = github.issues("ratatui", "awesome-ratatui");
+    let wanted_labels = [
+        (STILL_BAKING, review.is_baking()),
+        (NEEDS_MANUAL_CHECK, review.needs_manual_check()),
+    ];
+    for (label, wanted) in wanted_labels {
+        match (wanted, review.has_label(label)) {
+            (true, false) => {
+                issues.add_labels(number, &[label.to_string()]).await?;
+            }
+            (false, true) => {
+                issues.remove_label(number, label).await?;
+            }
+            _ => {}
+        }
+    }
+    Ok(())
+}
+
+/// Posts a comment explaining why a project needs to bake, or updates the
+/// existing one when the check is rerun. Once the project is ready, or a
+/// maintainer makes an exception, the existing comment is updated to say so.
+async fn sync_pr_comment(github: &Octocrab, number: u64, review: &Review) -> Result<()> {
     let issues = github.issues("ratatui", "awesome-ratatui");
     let mut page = issues.list_comments(number).per_page(100).send().await?;
     let existing = loop {
@@ -357,38 +503,34 @@ async fn sync_pr_comment(
         }
     };
 
-    let body = pr_comment_body(results, others);
-    if results.iter().any(|result| !result.problems.is_empty()) {
-        if let Some(comment_id) = existing {
-            issues.update_comment(comment_id, &body).await?;
-        } else {
-            issues.create_comment(number, &body).await?;
-        }
-    } else if let Some(comment_id) = existing {
+    let body = pr_comment_body(review);
+    if let Some(comment_id) = existing {
         issues.update_comment(comment_id, &body).await?;
+    } else if review.is_baking() {
+        issues.create_comment(number, &body).await?;
     }
     Ok(())
 }
 
-/// Builds the comment shown on the pull request for a failed check, or when a
-/// previously failed check now passes.
-fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
-    let failed: Vec<_> = results
-        .iter()
-        .filter(|result| !result.problems.is_empty())
-        .collect();
+/// Builds the comment shown on the pull request while a project is baking, or
+/// once one that was baking is ready.
+fn pr_comment_body(review: &Review) -> String {
     let mut body = format!("{PR_COMMENT_MARKER}\n\n");
-    if failed.is_empty() {
-        body.push_str(
-            "Thanks for sharing these projects! The GitHub projects are fully baked and ready for the list, so this check passes. 🧀\n",
-        );
+    if review.is_exception() {
+        body.push_str("A maintainer made an exception here, so there's no need to wait. 🧀\n");
+        return body;
+    }
+
+    let unbaked = review.unbaked();
+    if unbaked.is_empty() {
+        body.push_str("Thanks for your patience! This has finished baking, so it's ready for a maintainer to look at. 🧀\n");
     } else {
-        if failed.len() == 1 {
+        if unbaked.len() == 1 {
             body.push_str("Thanks for sharing this! We're going to let it bake a little longer before listing it:\n\n");
         } else {
             body.push_str("Thanks for sharing these! We're going to let some of them bake a little longer before listing them:\n\n");
         }
-        for result in failed {
+        for result in unbaked {
             body.push_str(&format!(
                 "- **{}**: {}.\n",
                 result.name,
@@ -397,9 +539,9 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
         }
         body.push_str(&baking_advice());
     }
-    if !others.is_empty() {
+    if !review.others.is_empty() {
         body.push_str("\nWe can't automatically check these non-GitHub links, so a maintainer will review them:\n");
-        for url in others {
+        for url in &review.others {
             // The link is the contributor's text, so show it as code. That stops it from
             // mentioning people or adding its own formatting to a comment we post.
             body.push_str(&format!("- `{}`\n", url.replace('`', "")));
@@ -408,8 +550,8 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
     body
 }
 
-/// Explains why projects need to bake, how to ask for an exception, and when to
-/// come back. The longer version is in contributing.md.
+/// Explains why projects need to bake, how to ask for an exception, and what
+/// happens next. The longer version is in contributing.md.
 fn baking_advice() -> String {
     formatdoc! {"
 
@@ -417,7 +559,7 @@ fn baking_advice() -> String {
 
         **Think we've missed something?** Tell us here. Who uses it, what's new about it, or what others could learn from it all help, and a maintainer will take a look.
 
-        **Otherwise, please open a new pull request once it qualifies.** We measure age and activity when the pull request opens. In the meantime, the [Discord]({DISCORD_URL}), [forum]({FORUM_URL}) and [r/ratatui]({REDDIT_URL}) are good places to get feedback, meet people working on similar things, and maybe find someone to build with.
+        **Otherwise, there's nothing you need to do.** We'll check again every day, and update this comment once it's ready for a maintainer to look at. In the meantime, the [Discord]({DISCORD_URL}), [forum]({FORUM_URL}) and [r/ratatui]({REDDIT_URL}) are good places to get feedback, meet people working on similar things, and maybe find someone to build with.
     "}
 }
 
@@ -440,33 +582,12 @@ fn summary_row(result: &RepoResult) -> String {
         .unwrap_or_else(|| "—".to_string());
     let verdict = match result.problems.as_slice() {
         [] => "✅".to_string(),
-        problems => format!("❌ {}", problems.join("; ")),
+        problems => format!("⏳ {}", problems.join("; ")),
     };
     format!(
         "| {link} | {age} | {} | {} | {verdict} |\n",
         active_days, result.stars
     )
-}
-
-/// Fails with one error per project that broke a rule, so the reasons show as
-/// annotations on the check. Does nothing if every project passed.
-fn fail_if_any_problems(results: &[RepoResult]) -> Result<()> {
-    let failed: Vec<_> = results
-        .iter()
-        .filter(|result| !result.problems.is_empty())
-        .collect();
-    if failed.is_empty() {
-        return Ok(());
-    }
-    for result in &failed {
-        let problems = result.problems.join("; ");
-        println!(
-            "::error::Thanks for suggesting {}! It needs a little more time: {problems}. It will pass once it's at least {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or has at least {MIN_STARS} stars. Age and activity are measured when the pull request opens, so please open one once the project qualifies. Happy cooking! 🐀",
-            result.name
-        );
-    }
-    let count = plural(failed.len().try_into()?, "project");
-    bail!("{count} not quite baked yet");
 }
 
 /// Formats a count with a word, adding "s" unless the count is 1: `1 day`, `5 days`.

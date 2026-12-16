@@ -5,8 +5,7 @@
 - Ensure your pull request adheres to the following guidelines:
   - [Let it bake](#let-it-bake)! Project should be at least 30 days old after its creation or first-commit date,
     with commits on 5 different days, or have at least 50 stars.
-    for why.
-  - If your project doesn't qualify yet, open the pull request once it does.
+  - If your project doesn't qualify yet, please wait to open the pull request until it does.
 
 - Use the following format while adding your project to the list:
 
@@ -107,6 +106,19 @@ to list it now, tell us in the pull request. Things that help:
 - being a useful example of a Ratatui technique others can learn from
 
 A maintainer will take a look.
+
+### What happens to your pull request
+
+A check measures each GitHub project you add and labels the pull request:
+
+| Label | Meaning |
+| --- | --- |
+| `still baking` | A project doesn't meet the numbers yet. We check again every day and remove the label once it does, so you don't need to do anything. |
+| `needs manual check` | An entry doesn't link to GitHub, so a maintainer will check it by hand. |
+| `exception` | A maintainer decided to list the project anyway. The other two labels are removed the next time the check runs. |
+
+Neither of the first two is a rejection, and having no label isn't a promise to list it. A
+maintainer makes the decision.
 
 We'll adjust these thresholds as we learn what works. If you think they're wrong, open an issue;
 we'd like to hear it.
