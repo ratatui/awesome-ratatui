@@ -6,7 +6,7 @@
 
 - Screenshot or gif (strongly recommended): <!-- drag & drop or link -->
 
-- [ ] The project is established: it is at least 30 days old and has commits on at least 5 different days, or it has at least 50 stars.
+- [ ] The project has had time to bake: it is at least 30 days old and has commits on at least 5 different days, or it has at least 50 stars. ([Why?](https://github.com/ratatui/awesome-ratatui/blob/main/contributing.md#let-it-bake))
 
 <!--
 A check on this pull request measures this for each GitHub project you add, as of
@@ -21,7 +21,7 @@ crates.io links, are checked by a maintainer.
 ### Tips 💡
 
 * See how to release apps: https://ratatui.rs/recipes/apps/release-your-app
-* Share it in our Discord: https://discord.gg/DkvdWRPJ
+* Share it in our Discord: https://discord.com/invite/pMCEU9hNEj
 * Share it in our Forum: https://forum.ratatui.rs/
 * Add this badge to your README for showing off:
 
