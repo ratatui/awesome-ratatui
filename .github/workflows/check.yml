@@ -37,27 +37,31 @@ jobs:
       - name: Check typos
         uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888 # v1.52.2
 
-  # Checks every link in the repository, so it can fail because of a site the pull
-  # request didn't touch. That's why `required` leaves it out. Server errors, rate
-  # limits and timeouts are usually temporary, so they pass here, and the daily run
-  # in links.yml reports the ones that last.
+  # Checks only the links on lines that the pull request adds or changes, so it can't
+  # fail because of someone else's entry. links.yml checks every link daily.
   links:
-    name: Check links
+    name: Check new links
     runs-on: ubuntu-latest
     steps:
+      # HEAD is the merge of the pull request into main, or the new commit on main.
+      # Either way, its first parent is main without the change.
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
+          fetch-depth: 2
           persist-credentials: false
+      - name: Find added lines
+        run: |
+          git diff --unified=0 HEAD^1 HEAD -- '*.md' > changes.diff
+          sed -n -e '/^+++ /d' -e 's/^+//p' changes.diff > added-lines.md
+          cat added-lines.md
       - name: Check links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
         with:
-          args: >-
-            --verbose --no-progress
-            --accept '100..=103,200..=299,429,500..=599' --accept-timeouts
-            './**/*.md' './**/*.html' './**/*.rst'
+          args: --verbose --no-progress --scheme https --scheme http added-lines.md
           fail: true
-          failIfEmpty: true
+          # Most changes outside README.md don't add any links.
+          failIfEmpty: false
           jobSummary: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -87,7 +91,7 @@ jobs:
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, crate]
+    needs: [awesome-lint, typos, links, crate]
     runs-on: ubuntu-latest
     permissions: {}
     steps:

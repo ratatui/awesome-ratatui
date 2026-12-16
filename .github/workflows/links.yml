@@ -5,7 +5,7 @@ name: Links
 # - The daily run finds links that broke after they were merged. Broken links don't
 #   fail the run; the report is passed to the issue job below.
 # - Manual runs fail on broken links instead of opening an issue.
-# - Pull requests are checked in check.yml, which ignores temporary errors.
+# - Pull requests are checked in check.yml, which only checks the links they add.
 # - Only the issue job can write issues.
 on:
   schedule:
