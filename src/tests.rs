@@ -549,11 +549,11 @@ async fn sync(server: &MockServer, results: &[RepoResult]) {
 }
 
 /// The date the pull request was opened, which ages are measured from.
-fn opened_at() -> DateTime<Utc> {
+fn opened_at() -> Timestamp {
     date("2026-03-01T00:00:00Z")
 }
 
-fn date(value: &str) -> DateTime<Utc> {
+fn date(value: &str) -> Timestamp {
     value.parse().unwrap()
 }
 

@@ -23,9 +23,10 @@ use std::collections::HashSet;
 use std::{env, fs};
 
 use anyhow::{Context, Result, bail};
-use chrono::{DateTime, Utc};
 use indoc::formatdoc;
 use itertools::{Either, Itertools};
+use jiff::Timestamp;
+use jiff::tz::TimeZone;
 use octocrab::Octocrab;
 use octocrab::models::repos::RepoCommit;
 use octocrab::pulls::PullRequestHandler;
@@ -168,7 +169,7 @@ async fn check_repo(
     github: &Octocrab,
     owner: &str,
     repo: &str,
-    opened_at: DateTime<Utc>,
+    opened_at: Timestamp,
 ) -> Result<RepoResult> {
     let repos = github.repos(owner, repo);
     let info = repos.get().await?;
@@ -190,7 +191,8 @@ async fn check_repo(
     let created_at = info.created_at.context("repository has no creation date")?;
     let first_commit = first_commit_date(&repos).await?;
     let started_at = first_commit.max(created_at);
-    let age_days = (opened_at - started_at).num_days();
+    let age = opened_at.duration_since(started_at);
+    let age_days = age.as_hours() / 24;
     let active_days = count_active_days(&repos, opened_at).await?;
     let problems = list_problems(age_days, active_days, stars);
     Ok(RepoResult {
@@ -206,7 +208,7 @@ async fn check_repo(
 /// with one commit per page the last page holds the first commit. GitHub leaves
 /// out the last page link when there's only one page. This takes two requests
 /// however long the history is.
-async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<DateTime<Utc>> {
+async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<Timestamp> {
     let newest = repos.list_commits().per_page(1).send().await?;
     let Some(last_page) = newest.number_of_pages() else {
         let only_commit = newest.items.first().context("repository has no commits")?;
@@ -228,7 +230,7 @@ async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<DateTime<Utc>> {
 
 /// Counts distinct commit days up to `until`, fetching pages until the project
 /// qualifies or the commit history runs out.
-async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Result<i64> {
+async fn count_active_days(repos: &RepoHandler<'_>, until: Timestamp) -> Result<i64> {
     let mut days = HashSet::new();
     let mut page_number = 1u32;
     loop {
@@ -240,7 +242,8 @@ async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Res
             .send()
             .await?;
         for commit in &page.items {
-            days.insert(commit_date(commit)?.date_naive());
+            let committed_at = commit_date(commit)?;
+            days.insert(TimeZone::UTC.to_datetime(committed_at).date());
         }
         if days.len() >= MIN_ACTIVE_DAYS as usize || page.items.is_empty() {
             break;
@@ -252,7 +255,7 @@ async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Res
 
 /// Returns when a commit was committed. That date changes when a commit is
 /// rebased, unlike the author date, so it better reflects when work landed.
-fn commit_date(commit: &RepoCommit) -> Result<DateTime<Utc>> {
+fn commit_date(commit: &RepoCommit) -> Result<Timestamp> {
     let committer = commit
         .commit
         .committer
