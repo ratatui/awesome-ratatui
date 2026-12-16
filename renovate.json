@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "schedule:weekly"],
+  "minimumReleaseAge": "7 days",
+  "labels": ["dependencies"],
+  "constraints": {
+    "ghActionsLock": "v0.5.1"
+  },
+  "packageRules": [
+    {
+      "description": "Merge everything except major versions once checks pass",
+      "matchUpdateTypes": ["!major"],
+      "automerge": true
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions"
+    },
+    {
+      "matchManagers": ["cargo"],
+      "groupName": "Rust crates"
+    }
+  ]
+}
