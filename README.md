@@ -64,11 +64,11 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 - [bevy_ratatui_camera](https://github.com/cxreiff/bevy_ratatui_camera) - A bevy plugin for rendering your bevy app to the terminal using ratatui.
 - [burn](https://github.com/tracel-ai/burn) - Comprehensive Deep Learning framework in Rust.
-- [crepuscularity](https://github.com/tschk/crepuscularity) - One UI codebase for desktop, web, mobile, terminal, browser extensions, and embedded devices. Write React JSX or our lightweight DSL, get GPUI, Ratatui, SwiftUI, LVGL, and more. Batteries included.
+- [crepuscularity](https://github.com/softwarecorporation/crepuscularity) - One UI codebase for desktop, web, mobile, terminal, browser extensions, and embedded devices. Write React JSX or our lightweight DSL, get GPUI, Ratatui, SwiftUI, LVGL, and more. Batteries included.
 - [dumo](https://github.com/iddey/dumo) - An embedded-graphics backend that is built on [mplusfonts](https://github.com/iddey/mplusfonts) and has kanji support.
 - [egui-ratatui](https://github.com/gold-silver-copper/egui_ratatui) - A ratatui backend that is also an egui widget. Deploy on web with WebAssembly or ship natively with bevy, macroquad, or eframe.
 - [mousefood](https://github.com/ratatui/mousefood) - An embedded-graphics backend for Ratatui.
-- [plurimus](https://github.com/kenianbei/plurimus) - A Bevy-native terminal renderer: cameras, widgets, and 2d/3d pipelines drawn to terminal cells.
+- [plurimus](https://github.com/SlightlyFunnyDeal/plurimus) - A Bevy-native terminal renderer: cameras, widgets, and 2d/3d pipelines drawn to terminal cells.
 - [raclettui](https://github.com/ishrut/raclettui) - A wayland layer shell window implementing the ratatui backend with cpu and wgpu rendering.
 - [rat-salsa](https://github.com/thscharler/rat-salsa) - An event-queue for ratatui with tasks, timers, application events, focus handling, dialog windows.
 - [ratatuefi](https://github.com/sermuns/ratatuefi) - A Ratatui backend for drawing terminal UIs in pre-boot UEFI environments.
@@ -109,6 +109,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ratatui-tournament](https://github.com/philipgreat/ratatui-tournament) - A widget for rendering single-elimination tournament brackets in the terminal.
 - [ratatui-widgettable](https://crates.io/crates/ratatui-widgettable) - A table widget whose cells can contain arbitrary widgets.
 - [ratatui-wireframe](https://crates.io/crates/ratatui-wireframe) - A widget for rendering and rotating 3D wireframe models.
+- [ratcn](https://crates.io/crates/ratcn) - Copyable, themeable tables, dialogs, and form controls with keyboard and mouse input.
 - [ratiform](https://crates.io/crates/ratiform) - A stateful form widget with typed field identifiers, so your data model stays your own, not the library's.
 - [term-rustdoc](https://github.com/zjp-CN/term-rustdoc) - A TUI for Rust docs that aims to improve the UX on tree view and generic code.
 - [throbber-widgets-tui](https://crates.io/crates/throbber-widgets-tui) - A widget that displays throbber.
@@ -146,7 +147,9 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ansi-to-tui](https://crates.io/crates/ansi-to-tui) - A library to convert ansi color coded text into `ratatui::text::Text`.
 - [bevy_ratatui](https://github.com/ratatui/bevy_ratatui) - A Rust crate to use Ratatui in a Bevy App.
 - [color-to-tui](https://crates.io/crates/color-to-tui) - Parse colors and convert them to `ratatui::style::Colors`.
+- [detect-terminal](https://github.com/joshka/detect-terminal) - Identify the terminal, multiplexer, and likely color support from environment variables.
 - [ggsci-ratatui](https://github.com/nanxstats/ggsci-rs) - Scientific and sci-fi color palettes from ggsci as Ratatui colors and styles, in truecolor or ANSI-256 mode.
+- [molerat](https://github.com/orhun/molerat) - An accessibility and agentic layer for Rust UI applications, built on AccessKit.
 - [opaline](https://crates.io/crates/opaline) - Token-based theme engine for Ratatui with gradients, 20 builtin themes, user theme discovery, and a reusable theme selector widget.
 - [ratatui-garnish](https://github.com/franklaranja/ratatui-garnish) - A powerful composition system for Ratatui widgets.
 - [ratatui-input-manager](https://crates.io/crates/ratatui-input-manager) - A macro for creating declarative update handlers in Elm style apps, supporting crossterm, termion and termwiz.
@@ -191,11 +194,13 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [gitty](https://github.com/VedangP57/gitty) - A terminal Git client with the GitHub Desktop experience: history, line staging, fetch, pull and push.
 - [gitui](https://github.com/gitui-org/gitui) - Terminal UI for Git.
 - [gitv](https://github.com/jayanaxhf/gitv) - A beautiful, feature-rich and performant terminal client for GitHub issues.
+- [glab-tui](https://github.com/rcieri/glab-tui) - A TUI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, pipelines, and releases.
 - [glim](https://github.com/junkdog/glim) - Monitor GitLab continuous integration and delivery pipelines and projects.
 - [gwm](https://github.com/kbrdn1/gwm-cli) - A Git worktree manager: CLI and TUI in one binary, native libgit2, per-repo declarative bootstrap, and AI agent session tracking.
 - [Invocra](https://github.com/dsszs3333/invocra) - A terminal dashboard for GitLab CI across projects and servers, with per-project branch selection, searchable logs, and job actions.
 - [lazyjj](https://github.com/Cretezy/lazyjj) - A TUI for the Jujutsu version-control system.
 - [Livediff](https://github.com/SoCkEt7/Livediff) - Real-time terminal file diff monitoring TUI.
+- [Rivet Git](https://github.com/ririv/rvgit) - A terminal dashboard for multiple Git repositories that lets you search and run the Git actions available for the selected repo.
 - [rootle](https://github.com/rootledev/rootle) - A modal TUI for browsing GitHub and other source-control services with column views and syntax-highlighted previews.
 - [runline](https://github.com/programmersd21/runline) - A keyboard-first terminal client for watching and acting on GitHub Actions runs.
 - [serie](https://github.com/lusingander/serie) - A rich Git commit graph in your terminal.
@@ -251,10 +256,11 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 ### 🤖 AI and Agents
 
 - [agent-console](https://github.com/buhuipao/agent-console) - A local dashboard for Codex and Claude Code.
+- [agent-monitor](https://github.com/danielfnfaria/agent-manager) - A read-only terminal monitor for running AI coding agents (Claude Code, Antigravity CLI, and OpenCode) with live sub-agent trees and animated pixel-art mascots.
 - [amtr](https://github.com/arian-shamaei/anthropometer) - A btop-style TUI that renders a Claude Code session's live context window as a memory map, with tool and file traffic, cache economics, and a compiled PDF report.
 - [every-other-token](https://github.com/Mattbusel/Every-Other-Token) - Streams an LLM response and colours each token by the model's confidence from logprobs, with a full-screen view of perplexity and the top alternative tokens.
 - [llm-cost-dashboard](https://github.com/Mattbusel/llm-cost-dashboard) - Prices every LLM API call from OpenAI, Anthropic and Claude Code logs, with a budget, a month-end forecast and cost spikes in a terminal dashboard.
-- [OpenBitFun](https://github.com/GCWing/OpenBitFun) - An open-source desktop workspace for general-purpose AI agents.
+- [OpenBitFun](https://github.com/openBitFun/OpenBitFun) - An open-source desktop workspace for general-purpose AI agents.
 - [Borg](https://github.com/adelphidata/borg) - A security-first personal AI assistant with a Ratatui chat TUI, long-term memory, scheduled tasks, and a self-healing daemon.
 - [bosun](https://github.com/yetidevworks/bosun) - A tmux-native TUI for orchestrating AI coding agent sessions (Claude Code, Codex) with live previews and per-session state.
 - [cc-code](https://github.com/cc-claws/cc-code) - Fast, lightweight Claude Code alternative built in Rust with Ratatui TUI, ACP protocol support, and multi-model compatibility.
@@ -270,6 +276,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) - A code-review pane for coding agents.
 - [ilmari](https://github.com/bnomei/ilmari) - A tmux popup dashboard for monitoring AI coding agents.
 - [iris](https://github.com/itzenata/iris-tui) - Live supervisor for every active Claude Code session - status, tokens, estimated cost, and one-pane approval of tool calls.
+- [LangSpan](https://github.com/Langspan/LangSpan.dev) - A terminal interface for coordinating Claude Code and Codex agents in one Git checkout.
 - [LimitDeck](https://github.com/rockythink/limitdeck) - A compact, privacy-safe terminal dashboard for AI coding subscription limits.
 - [llmtrim](https://github.com/fkiene/llmtrim) - A local proxy that compresses large-language-model API requests to reduce token costs, with a dashboard for per-source costs and context usage.
 - [Martty](https://github.com/openma-ai/Martty) - An extensible Rust/ratatui terminal client for DeepSeek Harness and ACP-compatible coding agents, with plugins, tools, subagents, and durable sessions.
@@ -283,12 +290,14 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [orbit-cli](https://github.com/dwaddle/orbit-cli) - An autonomous AI coding agent and Model Context Protocol (MCP) client powered by OpenRouter, featuring a split-pane TUI, Vim modal editing, AST compile guards, and multi-agent DAG workflows.
 - [partly-claudy](https://github.com/taho-inc/partly-claudy) - Terminal view of Claude status page (status.claude.com).
 - [patent](https://github.com/r14dd/patent) - A prior-art search for developer-tool ideas with an AI-generated verdict.
-- [pixtuoid](https://github.com/IvanWng97/pixtuoid) - Live pixel-art office for AI coding agents.
+- [pixtuoid](https://github.com/pixtuoid/pixtuoid) - Live pixel-art office for AI coding agents.
 - [Proqi](https://github.com/oborchers/proqi) - A terminal-native prompt composer for developers working with coding agents.
 - [raymon](https://github.com/bnomei/raymon) - A terminal UI and Model Context Protocol (MCP) server for receiving and searching Ray-style debug logs.
 - [Reeve](https://github.com/Dancode-188/reeve) - A terminal cockpit for AI agents: watch a run live, score it, and step in when it goes sideways.
+- [Reformed Agent](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent that runs without Python or Node.js, with a terminal UI, a chat platform gateway, skills and subagents.
 - [savras](https://github.com/Marijusaj/savras) - A side panel that sees every Claude Code session you have running: which are waiting on you, working, or done, with their PRs and context used.
 - [Stakpak](https://github.com/stakpak/agent) - AI DevOps agent to help you secure, deploy, and maintain production-ready infrastructure.
+- [swarmy](https://github.com/koorchik/swarmy) - A live dashboard for Claude Code, Codex and Antigravity agents: every agent and subagent, the ones waiting for input, spend at API prices and weekly limits per project.
 - [SynapsCLI](https://github.com/HaseebKhalid1507/SynapsCLI) - Lightning fast terminal native agent harness with tools, extensions and subagents. 15MB, 2ms boot.
 - [tapin](https://github.com/Thevi99/tapin) - An inbox for your AI coding agents (Claude Code, Codex): approve requests, answer questions, and jump to the agent's pane.
 - [tenere](https://github.com/pythops/tenere) - A terminal chat interface for large language models, written in Rust.
@@ -305,9 +314,11 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 - [binsider](https://github.com/orhun/binsider) - A TUI for analyzing binary files.
 - [Borg Commander](https://github.com/0xcd21h/borg-commander) - Two-panel file manager with a built-in shell, plus Docker, process, network and startup views, linked remote machines, and MCP access for AI agents.
+- [carrel](https://github.com/VaHughes/carrel) - A markdown reader with a file-list home screen, clickable links and folding, and search that survives resize.
 - [columbus](https://github.com/sivaprakashkrp/columbus) - A GUI-like TUI file explorer.
 - [comhad](https://github.com/Eoin-McMahon/Comhad) - A ranger-style terminal browser for S3, with previews, background transfers, and non-destructive sync.
 - [csvlens](https://github.com/YS-L/csvlens) - Command line csv viewer.
+- [datui](https://github.com/derekwisong/datui) - Browse, query, and analyze Parquet, CSV, and SQLite in your terminal, including partitioned Parquet on S3.
 - [ddv](https://github.com/lusingander/ddv) - Terminal DynamoDB viewer.
 - [dead-ringer](https://github.com/ztroop/dead-ringer) - A binary diff tool for comparing files in hexadecimal and ASCII.
 - [doxx](https://github.com/bgreenwell/doxx) - Document viewer for Microsoft Word files.
@@ -319,6 +330,8 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [hexhog](https://github.com/DVDTSB/hexhog) - TUI Hex Editor/Viewer.
 - [joshuto](https://github.com/kamiyaa/joshuto) - Ranger-like terminal file manager written in Rust.
 - [md-tui](https://github.com/henriklovhaug/md-tui) - Markdown renderer in the terminal.
+- [Monospace](https://github.com/andresmoschini/monospace) - Interactive editor for ASCII and Unicode diagrams with boxes, lines, labels, and self-routing connectors.
+- [nfd2nfc](https://github.com/elgar328/nfd2nfc) - A macOS background service and TUI that converts NFD filenames to NFC in watched folders.
 - [norte](https://github.com/compilando/norte) - Two-pane file manager on one Rust core: terminal, native window, CLI and MCP server for AI agents with scoped permissions.
 - [otree](https://github.com/fioncat/otree) - A command line tool to view objects (JSON/YAML/TOML) in TUI tree widget.
 - [rada](https://github.com/FormikaDesk/rada-fm) - A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery.
@@ -328,6 +341,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [sheetsui](https://github.com/zaphar/sheetsui) - A terminal based spreadsheet application.
 - [stu](https://github.com/lusingander/stu) - A TUI for AWS S3.
 - [tabiew](https://github.com/shshemi/tabiew) - A lightweight TUI app to view and query CSV files.
+- [Texo](https://github.com/hexaquarks/texo) - A LaTeX resume editor with live PDF preview and optional AI assistance.
 - [traceview](https://github.com/javaLux/traceview) - Tracing and viewing your files and resource landscape.
 - [TSHTS](https://github.com/SamuelSchlesinger/tshts) - A terminal based spreadsheet application.
 - [vib](https://github.com/ayanchavand/vib) - A terminal file browser with LocalSend built in, for managing, organizing and transferring files across devices.
@@ -398,6 +412,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 - [Ario](https://github.com/peymanAzad/ario) - A terminal download manager powered by aria2, with scheduled queues, daemon, batch clipboard imports, and BitTorrent support.
 - [bunflared](https://github.com/mirkobozzetto/bunflared) - Share localhost on a temporary public HTTPS link through a Cloudflare quick tunnel, with a live traffic dashboard.
+- [ipatool-rs](https://github.com/Kosthi/ipatool-rs) - Search, purchase, and download iOS App Store IPA files (including older app versions) with an interactive TUI and CLI.
 - [jdtui](https://github.com/rylos/jdtui) - A TUI for JDownloader 2 over the My.JDownloader API: downloads, link grabber, accounts and settings, from anywhere.
 - [JocalSend](https://git.kittencollective.com/nebkor/joecalsend) - Peer to peer local file and data transfer, compatible with [LocalSend](https://github.com/localsend/localsend)
 - [lazy-etherscan](https://github.com/woxjro/lazy-etherscan) - A Simple Terminal UI for the Ethereum Blockchain Explorer.
@@ -419,10 +434,12 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [concord](https://github.com/chojs23/concord) - A TUI client for Discord.
 - [faro](https://github.com/harababurel/faro) - An unofficial Signal client for the terminal, built for tmux and SSH.
 - [Franking](https://github.com/blackopsrepl/Franking) - A TUI email client with an app-owned IMAP/SMTP engine, PGP and S/MIME, and a local maildir backend.
+- [heatsync-tui](https://github.com/mellen9999/heatsync-tui) - Twitch, Kick and YouTube live chat in the terminal, with real emotes and vim keys.
 - [hnr](https://github.com/prasanthj/hnr) - A terminal UI for Hacker News — browse feeds, read threaded comments, vote, reply, search, and bookmark.
 - [hopchat](https://github.com/bahdotsh/hopchat) - Offline, end-to-end encrypted chat for your local network, with no server, internet or accounts.
 - [iamb](https://github.com/ulyssa/iamb) - A matrix chat client with vim keybindings.
 - [lobtui](https://github.com/pythops/lobtui) - TUI for lobste.rs website.
+- [matrix-rat](https://github.com/tylerstyle/matrix-rat) - A mouse-friendly, end-to-end encrypted Matrix client for the terminal, built with Ratatui. The same UI runs in the browser and on phones.
 - [mxr](https://github.com/planetaryescape/mxr) - Local-first email client with Vim-style navigation, multi-account sync, and full-text search.
 - [nostui](https://github.com/akiomik/nostui) - A TUI client for Nostr.
 - [omaro](https://github.com/Rolv-Apneseth/omaro) - TUI for the lobste.rs website.
@@ -431,6 +448,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [rvIRC](https://github.com/KaraZajac/rvIRC) - A TUI client for IRC.
 - [tgt](https://github.com/FedericoBruzzone/tgt) - A TUI for Telegram written in Rust.
 - [tincan](https://github.com/bilalyazicioglu/tincan-cli) - Peer-to-peer voice and text chat with no server.
+- [tmpmail](https://github.com/qorvyx/tmpmail) - Disposable email in the terminal, with live mail and one-key verification codes.
 - [tsuchita](https://github.com/kamiyaa/tsuchita) - A client-server notification center for desktop notifications on Linux.
 - [tuisky](https://github.com/sugyan/tuisky) - TUI client for Bluesky.
 - [twitch-tui](https://github.com/Xithrius/twitch-tui) - Twitch chat in the terminal.
@@ -500,6 +518,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [slurmer](https://github.com/wjwei-handsome/Slurmer) - A TUI for monitoring and managing SLURM jobs.
 - [sqwatch](https://github.com/fedonman/sqwatch) - A live SLURM queue dashboard.
 - [Yozefu](https://github.com/MAIF/yozefu/) - A TUI for exploring data of a Kafka cluster.
+- [redis-rover](https://github.com/danik-tro/redis-rover) - A keyboard-driven Redis TUI for browsing keys, editing values, and monitoring live server metrics with safety.
 
 ### 🔌 Hardware and Embedded
 
@@ -528,6 +547,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 - [chamber](https://github.com/mikeleppane/chamber) - A TUI for managing secrets.
 - [cotp](https://github.com/replydev/cotp) - An encrypted command-line authenticator for time- and counter-based one-time passwords.
+- [cretopass](https://github.com/Dmitrytuk/cretopass) - An offline password manager that stores a tree of secrets with custom fields in a single age-encrypted file.
 - [crossfyre-toolchain](https://github.com/clickswave/crossfyre-toolchain) - Recon and vulnerability scanning engines with live dashboards for finding subdomains, open ports and hidden web content.
 - [flawz](https://github.com/orhun/flawz) - A TUI for browsing software vulnerabilities from the Common Vulnerabilities and Exposures (CVE) database.
 - [gpg-tui](https://github.com/orhun/gpg-tui) - A TUI for managing GnuPG encryption keys.
@@ -551,7 +571,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [lt](https://github.com/markmarkoh/lt) - An unofficial TUI client for Linear.app.
 - [mirador](https://github.com/jchultarsky/mirador) - A personal dashboard with world clocks, calendar, weather, tasks, notes, a market watchlist and live CPU and network graphs.
 - [Planner123](https://github.com/blackopsrepl/Planner123) - A local-first TUI calendar with an AI planning inbox that schedules your to-dos into reviewable proposals, plus Google Calendar sync and .ics import.
-- [RetireTui](https://github.com/kenianbei/retiretui) - A local-first retirement planner for the terminal.
 - [Rust-Kanban](https://github.com/yashs662/rust_kanban) - A kanban board for the terminal.
 - [sc-cli](https://github.com/lnds/sc-cli) - A TUI for Shortcut (formerly know as Clubhouse) a project management tool for teams.
 - [taskfinder](https://crates.io/crates/taskfinder) - Extract and display tasks from plain text files, hooking into your default terminal-based editor for editing.
@@ -569,6 +588,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [quick-note](https://github.com/daniel-valencia-ts/quick-note) - A simple note-taking tool.
 - [revw](https://github.com/rlelf/revw) - A vim-like TUI for managing notes and resources.
 - [rucola](https://github.com/Linus-Mussmaecher/rucola) - Terminal-based markdown note manager.
+- [Shoin](https://github.com/nol00p/Shoin) - A distraction-free Markdown editor with Vim keys, live preview, math and Mermaid diagrams.
 - [tmmpr](https://github.com/tanciaku/tmmpr) - (Archived) Terminal mind mapper.
 - [tui-journal](https://github.com/AmmarAbouZor/tui-journal) - Journaling/Notes-taking terminal-based app.
 - [writui](https://github.com/aakashns/writui) - A Markdown writing app with an encrypted local vault, named versions, and mouse and keyboard controls.
@@ -581,6 +601,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [invoicepilot](https://github.com/adolfousier/invoicepilot) - A TUI for automating invoice and bank statement fetching from Gmail to Google Drive.
 - [Rex](https://github.com/TheRustyPickle/Rex) - A TUI for managing Incomes and Expenses.
 - [tickrs](https://github.com/tarkah/tickrs) - Stock market ticker in the terminal.
+- [vaultbook-lite](https://github.com/franvault/vaultbook-lite) - Pure-Rust, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow simulator, and local SQLite audit logger with compile-time egress host allowlisting.
 
 #### Focus, Habits, and Time
 
@@ -632,7 +653,8 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [deezer-tui](https://github.com/Tatayoyoh/deezer-tui) - Deezer music TUI with included background player.
 - [fum](https://github.com/qxb3/fum) - A fully ricable tui-based music client.
 - [glicol-cli](https://github.com/glicol/glicol-cli) - Cross-platform music live coding in terminal.
-- [gtm](https://github.com/prjctimg/gtm) - Feature rich audio player built for terminal enthusiasts.
+- [gtm](https://github.com/craftty-org/gtm) - Feature rich audio player built for terminal enthusiasts.
+- [hark](https://github.com/junaydirfan/hark) - A light terminal podcast player for any public RSS feed, with its own audio engine, chapters and OPML import.
 - [lrxed](https://github.com/LunaPresent/lrxed) - A TUI application for synchronizing lyrics.
 - [miditui](https://github.com/pinkpixel-dev/miditui) - A terminal MIDI player and multi-track piano roll visualizer with SoundFont synthesis.
 - [miniam](https://github.com/Wian1977/miniam) - Apple Music in the terminal with true-color album art and a live spectrum that follows each frequency band.
@@ -654,6 +676,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [sparkplayer](https://github.com/dividebysandwich/sparkplayer/tree/main) - A fun terminal based media player with album art and video support.
 - [spotatui](https://github.com/LargeModGames/spotatui) - Spotify client with native streaming, synced lyrics, and audio visualization. A direct fork of spotify-tui with continued development and new features.
 - [spotify-player](https://github.com/aome510/spotify-player) - An independently developed Spotify player with full feature parity.
+- [trill](https://github.com/junaydirfan/trill) - A lean Spotify client that plays through Spotify's own player, with synced lyrics, an EQ and local suggestions.
 - [trollstov](https://github.com/hikikones/troll) - A music player for the terminal where your files and their metadata are all you need.
 - [Tuitar](https://github.com/orhun/tuitar) - A portable guitar training tool.
 - [tusic](https://github.com/eminfedar/tusic) - Lightweight TUI Music Player. Play from YouTube or ~/Music folder easily.
@@ -674,6 +697,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ratslate](https://github.com/azihsoyn/ratslate) - An infinite-canvas whiteboard driven by the mouse.
 - [readio](https://github.com/hrhrng/readio) - A terminal ebook reader for EPUB, PDF, Markdown, and plain text with optional local text-to-speech.
 - [red-table](https://github.com/volker-schukai/red-table) - A keyboard-driven terminal image browser for inspecting, comparing, and selecting photos.
+- [TomeShelf](https://github.com/Tuareg0xFFFF/TomeShelf-PUB-) - A client for Audiobookshelf audiobooks and podcasts, with cover images, offline downloads, and media keys.
 - [TRNovel](https://github.com/yexiyue/TRNovel) - A terminal novel reader for local and network novels, with AI-assisted book-source generation and TTS playback.
 - [tubetui](https://github.com/polblancoo/tubetui) - A YouTube client with tabs, subscriptions, and video embedded in kitty via mpv.
 - [tui-slides](https://github.com/Chleba/tui-slides) - Terminal presentation program with modern TUI.
@@ -705,6 +729,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Maze TUI](https://github.com/agl-alexglopez/maze-tui) - Beautiful visualizations of common maze building and graph searching algorithms.
 - [mlbt](https://github.com/mlb-rs/mlbt) - A tui for the MLB Statcast API. Watch a live game using Gameday, or check scores, standings, and stats.
 - [modder-rs](https://github.com/JayanAXHF/modder-rs) - A practical TUI to manage and install mods for Minecraft.
+- [oXySol](https://github.com/beoArcha/oXyFlow.Solitaire) - A solitaire collection with Klondike, Spider, FreeCell, Pyramid and more, playable by keyboard or mouse.
 - [plastic](https://github.com/Amjad50/plastic) - NES emulator with extra ui implemented in ratatui.
 - [pokeductor](https://github.com/Huseynteymurzade28/pokeductor) - A terminal Pokédex and evolution analyzer with sprite cards.
 - [poketex](https://github.com/ckaznable/poketex) - Simple Pokedex based on TUI.
