@@ -1,0 +1,15 @@
+[package]
+name = "check-new-entries"
+version = "0.0.0"
+edition = "2024"
+description = "Checks that projects added to README.md are established enough to list"
+license = "MIT"
+publish = false
+
+[dependencies]
+anyhow = "1.0.104"
+chrono = { version = "0.4.45", default-features = false }
+indoc = "2.0.8"
+itertools = "0.15.0"
+octocrab = { version = "0.54.9", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
+tokio = { version = "1.54.1", features = ["macros", "rt"] }

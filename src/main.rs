@@ -1,17 +1,3 @@
-#!/usr/bin/env -S cargo +nightly -Zscript
----
-[package]
-edition = "2024"
-
-[dependencies]
-anyhow = "1.0.104"
-chrono = { version = "0.4.45", default-features = false }
-indoc = "2.0.8"
-itertools = "0.15.0"
-octocrab = { version = "0.54.9", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
-tokio = { version = "1.54.1", features = ["macros", "rt"] }
----
-
 //! Checks that each GitHub project added to README.md by a pull request is
 //! established enough to list. Run by .github/workflows/new-entries.yml.
 //!
@@ -27,7 +13,7 @@ tokio = { version = "1.54.1", features = ["macros", "rt"] }
 //! Pass the pull request number as the only argument. To run it locally:
 //!
 //! ```sh
-//! GITHUB_TOKEN=$(gh auth token) .github/scripts/check-new-entries.rs 591
+//! GITHUB_TOKEN=$(gh auth token) cargo run 591
 //! ```
 
 use std::collections::HashSet;
@@ -292,9 +278,13 @@ fn list_problems(age_days: i64, active_days: i64, stars: u32) -> Vec<String> {
 fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
     let has_failures = results.iter().any(|result| !result.problems.is_empty());
     let status = match (has_failures, others.is_empty()) {
-        (true, _) => "Some projects need more time. Update this pull request once they meet the criteria below; a maintainer can review an exception.",
+        (true, _) => {
+            "Some projects need more time. Update this pull request once they meet the criteria below; a maintainer can review an exception."
+        }
         (false, true) => "All checked projects meet the listing criteria. Thanks for contributing!",
-        (false, false) => "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!",
+        (false, false) => {
+            "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!"
+        }
     };
     let checked = results.iter().map(summary_row);
     let unchecked = others

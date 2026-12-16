@@ -1,0 +1,35 @@
+name: Check crate
+
+# Runs the new-entries check from the pull request, so that a change to its code
+# or dependencies is tested before it merges. new-entries.yml can't do that, as
+# it only runs the code from the base branch.
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - Cargo.toml
+      - Cargo.lock
+      - src/**
+      - .github/workflows/check-crate.yml
+      - .github/workflows/new-entries.yml
+
+permissions:
+  contents: read
+
+jobs:
+  check-crate:
+    name: Run new entries check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
+      # A merged pull request whose project passed. Age and activity are measured
+      # when it was opened, so the result doesn't change over time.
+      - name: Check a known good pull request
+        run: cargo run --locked -- 619
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
