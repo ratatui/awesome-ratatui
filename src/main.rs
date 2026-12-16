@@ -2,10 +2,10 @@
 //! established enough to list. Run by .github/workflows/new-entries.yml.
 //!
 //! A project passes when, as of the day the pull request was opened:
-//! - it is at least `MIN_AGE_DAYS` old, counted from the repository's creation or
-//!   its first commit, whichever is later (the same rule as sindresorhus/awesome);
-//! - it has commits on at least `MIN_ACTIVE_DAYS` different days, so a repo
-//!   created and pushed in one sitting does not count as established.
+//! - it is at least `MIN_AGE_DAYS` old, counted from the repository's creation or its first commit,
+//!   whichever is later (the same rule as sindresorhus/awesome);
+//! - it has commits on at least `MIN_ACTIVE_DAYS` different days, so a repo created and pushed in
+//!   one sitting does not count as established.
 //!
 //! A project with at least `MIN_STARS` stars passes either way. Stars are counted
 //! now, since GitHub doesn't keep a history of them.
