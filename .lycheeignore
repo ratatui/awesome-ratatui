@@ -1,3 +1,10 @@
 # Temporarily excluded: HTTPS handshake fails (TLS internal error) since 2026-10-19.
 # Recheck and remove the MDDock entry from README.md if it stays down.
 ^https://mddock\.com
+# Reddit returns 403 to GitHub Actions runner IPs; links work from a normal network.
+^https://(www\.|old\.)?reddit\.com/
+# Always redirects to the current avatar image, so there's nothing to update.
+^https://github\.com/ratatui\.png$
+# SourceHut blocks Azure, which hosts GitHub Actions runners, so its links can time out.
+# https://status.sr.ht/issues/2025-03-17-git.sr.ht-llms/
+^https://([a-z]+\.)?sr\.ht/

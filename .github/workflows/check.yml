@@ -1,0 +1,160 @@
+name: Check
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+# mise installs tools at the versions locked in mise.lock. Run `mise run check` for the same
+# checks locally. See docs/github-actions.md.
+jobs:
+  awesome-lint:
+    name: Check awesome list
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check lints
+        run: npx awesome-lint
+
+  typos:
+    name: Typos
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.0
+        with:
+          version: 2026.12.3
+          install_args: typos
+      # typos doesn't write annotations itself, so the first run shows each typo on its line
+      # in the pull request. The second writes the log and fails if there are any.
+      - name: Check typos
+        run: |
+          typos --format json | jq --raw-output 'select(.type == "typo") |
+            "::warning file=\(.path | ltrimstr("./")),line=\(.line_num),col=\(.byte_offset + 1)::" +
+            "\"\(.typo)\" should be \"\(.corrections // [] | join("\" or \""))\""' || true
+          typos
+
+  # Checks only the links on lines that the pull request adds or changes, so it can't
+  # fail because of someone else's entry. links.yml checks every link daily.
+  links:
+    name: Check new links
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # HEAD is the merge of the pull request into main, or the new commit on main.
+      # Either way, its first parent is main without the change.
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Find added lines
+        run: |
+          git diff --unified=0 HEAD^1 HEAD -- '*.md' > changes.diff
+          sed -n -e '/^+++ /d' -e 's/^+//p' changes.diff > added-lines.md
+          cat added-lines.md
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2.9.0
+        with:
+          args: --verbose --no-progress --scheme https --scheme http added-lines.md
+          fail: true
+          # Most changes outside README.md don't add any links.
+          failIfEmpty: false
+          jobSummary: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Runs the new entries check from the pull request, so that a change to its code
+  # or dependencies is tested before it merges. new-entries.yml can't do that, as
+  # it only runs the code from the base branch.
+  crate:
+    name: Run new entries check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2.9.3
+      - name: Run tests
+        run: cargo test --locked
+      # A merged pull request whose project passed. Age and activity are measured
+      # when it was opened, so the result doesn't change over time.
+      - name: Check a known good pull request
+        run: cargo run --locked -- 619
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Checks the workflows for mistakes and security problems. To fix a failure here, see
+  # docs/github-actions.md.
+  workflows:
+    name: Workflows
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.0
+        with:
+          version: 2026.12.3
+          install_args: jactionlint shellcheck
+      - name: Check workflows
+        run: jactionlint --format github
+
+  # Checks that .github/workflows/actions.lock matches the workflows. To add or update
+  # an action, or fix a failure here, see docs/github-actions.md.
+  lockfile:
+    name: Actions lockfile
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.0
+        with:
+          version: 2026.12.3
+          install_args: github:github/gh-actions-lock
+      - name: Verify lockfile
+        run: gh-actions-lock --verify
+
+  # The only check that branch protection requires. Add a job to `needs` to make it
+  # block merging.
+  required:
+    name: required
+    if: ${{ always() }}
+    needs: [awesome-lint, typos, links, crate, workflows, lockfile]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Check that every job passed
+        if: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || contains(needs.*.result, 'skipped') }}
+        run: exit 1
