@@ -1,0 +1,45 @@
+# The tools that check this repo, for CI and local use. mise.lock records the
+# checksum of each download. See docs/github-actions.md before changing a version.
+
+# Older versions may not be able to read mise.lock.
+min_version = "2026.12.3"
+
+# Install only what mise.lock records. This applies to the tools below, not to the ones in your
+# global mise config.
+[tool_config]
+locked = true
+
+[tools]
+"github:github/gh-actions-lock" = { version = "0.5.1", bin = "gh-actions-lock" }
+# Version 3 is renamed to arbitre, so Renovate won't propose it.
+jactionlint = "2.7.1"
+shellcheck = "0.11.0" # jactionlint runs it on the scripts in `run:` steps
+typos = "1.53.0"
+
+[tasks.check]
+description = "Run the checks that CI requires, except the link check"
+depends = ["check:*"]
+
+[tasks."check:list"]
+description = "Check the format of README.md"
+run = "npx --yes awesome-lint"
+
+[tasks."check:typos"]
+description = "Check spelling"
+run = "typos"
+
+[tasks."check:workflows"]
+description = "Check the GitHub Actions workflows"
+run = "jactionlint"
+
+[tasks."check:actions-lock"]
+description = "Check that actions.lock matches the workflows"
+run = "gh-actions-lock --verify"
+
+[tasks."check:crate"]
+description = "Test the new entries check"
+run = "cargo test --locked"
+
+[tasks.lock-actions]
+description = "Update actions.lock after changing a workflow's actions"
+run = "gh-actions-lock"

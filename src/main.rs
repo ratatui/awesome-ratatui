@@ -1,25 +1,11 @@
-#!/usr/bin/env -S cargo +nightly -Zscript
----
-[package]
-edition = "2024"
-
-[dependencies]
-anyhow = "1.0.104"
-chrono = { version = "0.4.45", default-features = false }
-indoc = "2.0.8"
-itertools = "0.15.0"
-octocrab = { version = "0.54.9", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
-tokio = { version = "1.54.1", features = ["macros", "rt"] }
----
-
 //! Checks that each GitHub project added to README.md by a pull request is
 //! established enough to list. Run by .github/workflows/new-entries.yml.
 //!
 //! A project passes when, as of the day the pull request was opened:
-//! - it is at least `MIN_AGE_DAYS` old, counted from the repository's creation or
-//!   its first commit, whichever is later (the same rule as sindresorhus/awesome);
-//! - it has commits on at least `MIN_ACTIVE_DAYS` different days, so a repo
-//!   created and pushed in one sitting does not count as established.
+//! - it is at least `MIN_AGE_DAYS` old, counted from the repository's creation or its first commit,
+//!   whichever is later (the same rule as sindresorhus/awesome);
+//! - it has commits on at least `MIN_ACTIVE_DAYS` different days, so a repo created and pushed in
+//!   one sitting does not count as established.
 //!
 //! A project with at least `MIN_STARS` stars passes either way. Stars are counted
 //! now, since GitHub doesn't keep a history of them.
@@ -27,16 +13,20 @@ tokio = { version = "1.54.1", features = ["macros", "rt"] }
 //! Pass the pull request number as the only argument. To run it locally:
 //!
 //! ```sh
-//! GITHUB_TOKEN=$(gh auth token) .github/scripts/check-new-entries.rs 591
+//! GITHUB_TOKEN=$(gh auth token) cargo run 591
 //! ```
+
+#[cfg(test)]
+mod tests;
 
 use std::collections::HashSet;
 use std::{env, fs};
 
 use anyhow::{Context, Result, bail};
-use chrono::{DateTime, Utc};
 use indoc::formatdoc;
 use itertools::{Either, Itertools};
+use jiff::Timestamp;
+use jiff::tz::TimeZone;
 use octocrab::Octocrab;
 use octocrab::models::repos::RepoCommit;
 use octocrab::pulls::PullRequestHandler;
@@ -47,6 +37,9 @@ const MIN_ACTIVE_DAYS: i64 = 5;
 const MIN_STARS: u32 = 50;
 const LET_IT_BAKE_URL: &str =
     "https://github.com/ratatui/awesome-ratatui/blob/main/contributing.md#let-it-bake";
+const DISCORD_URL: &str = "https://discord.com/invite/pMCEU9hNEj";
+const FORUM_URL: &str = "https://forum.ratatui.rs/";
+const REDDIT_URL: &str = "https://www.reddit.com/r/ratatui/";
 const PR_COMMENT_MARKER: &str = "<!-- check-new-entries -->";
 
 /// Checks the entries a pull request adds to README.md, writes a table of the
@@ -120,35 +113,38 @@ async fn readme_patch(
 }
 
 /// Finds the links of the entries the patch adds and splits them into GitHub
-/// repositories (owner and repo) and other links. An entry whose link is both
-/// removed and added was moved or edited rather than added, so it is left out.
+/// repositories (owner and repo) and other links. An entry whose name or link is
+/// both removed and added was moved or edited rather than added, so it is left
+/// out. That covers updating the link of a project that was renamed.
 fn new_entries(patch: &str) -> (Vec<(&str, &str)>, Vec<&str>) {
     let mut added = Vec::new();
-    let mut removed = HashSet::new();
+    let mut removed_names = HashSet::new();
+    let mut removed_urls = HashSet::new();
     for line in patch.lines() {
-        if let Some(url) = line.strip_prefix('+').and_then(entry_url) {
-            added.push(url);
-        } else if let Some(url) = line.strip_prefix('-').and_then(entry_url) {
-            removed.insert(url);
+        if let Some(entry) = line.strip_prefix('+').and_then(parse_entry) {
+            added.push(entry);
+        } else if let Some((name, url)) = line.strip_prefix('-').and_then(parse_entry) {
+            removed_names.insert(name);
+            removed_urls.insert(url);
         }
     }
 
     added
         .into_iter()
-        .filter(|url| !removed.contains(url))
-        .partition_map(|url| match github_repo(url) {
+        .filter(|(name, url)| !removed_names.contains(name) && !removed_urls.contains(url))
+        .partition_map(|(_name, url)| match github_repo(url) {
             Some(repo) => Either::Left(repo),
             None => Either::Right(url),
         })
 }
 
-/// Reads the link from a list entry such as
+/// Reads the name and link from a list entry such as
 /// `- [name](https://github.com/owner/repo) - description.`.
-fn entry_url(line: &str) -> Option<&str> {
+fn parse_entry(line: &str) -> Option<(&str, &str)> {
     let entry = line.trim_start().strip_prefix("- [")?;
-    let (_name, rest) = entry.split_once("](")?;
+    let (name, rest) = entry.split_once("](")?;
     let (url, _description) = rest.split_once(')')?;
-    Some(url)
+    Some((name, url))
 }
 
 /// Reads the owner and repo from a link such as `https://github.com/owner/repo`,
@@ -176,7 +172,7 @@ async fn check_repo(
     github: &Octocrab,
     owner: &str,
     repo: &str,
-    opened_at: DateTime<Utc>,
+    opened_at: Timestamp,
 ) -> Result<RepoResult> {
     let repos = github.repos(owner, repo);
     let info = repos.get().await?;
@@ -198,7 +194,8 @@ async fn check_repo(
     let created_at = info.created_at.context("repository has no creation date")?;
     let first_commit = first_commit_date(&repos).await?;
     let started_at = first_commit.max(created_at);
-    let age_days = (opened_at - started_at).num_days();
+    let age = opened_at.duration_since(started_at);
+    let age_days = age.as_hours() / 24;
     let active_days = count_active_days(&repos, opened_at).await?;
     let problems = list_problems(age_days, active_days, stars);
     Ok(RepoResult {
@@ -214,7 +211,7 @@ async fn check_repo(
 /// with one commit per page the last page holds the first commit. GitHub leaves
 /// out the last page link when there's only one page. This takes two requests
 /// however long the history is.
-async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<DateTime<Utc>> {
+async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<Timestamp> {
     let newest = repos.list_commits().per_page(1).send().await?;
     let Some(last_page) = newest.number_of_pages() else {
         let only_commit = newest.items.first().context("repository has no commits")?;
@@ -236,7 +233,7 @@ async fn first_commit_date(repos: &RepoHandler<'_>) -> Result<DateTime<Utc>> {
 
 /// Counts distinct commit days up to `until`, fetching pages until the project
 /// qualifies or the commit history runs out.
-async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Result<i64> {
+async fn count_active_days(repos: &RepoHandler<'_>, until: Timestamp) -> Result<i64> {
     let mut days = HashSet::new();
     let mut page_number = 1u32;
     loop {
@@ -248,7 +245,8 @@ async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Res
             .send()
             .await?;
         for commit in &page.items {
-            days.insert(commit_date(commit)?.date_naive());
+            let committed_at = commit_date(commit)?;
+            days.insert(TimeZone::UTC.to_datetime(committed_at).date());
         }
         if days.len() >= MIN_ACTIVE_DAYS as usize || page.items.is_empty() {
             break;
@@ -260,7 +258,7 @@ async fn count_active_days(repos: &RepoHandler<'_>, until: DateTime<Utc>) -> Res
 
 /// Returns when a commit was committed. That date changes when a commit is
 /// rebased, unlike the author date, so it better reflects when work landed.
-fn commit_date(commit: &RepoCommit) -> Result<DateTime<Utc>> {
+fn commit_date(commit: &RepoCommit) -> Result<Timestamp> {
     let committer = commit
         .commit
         .committer
@@ -285,23 +283,37 @@ fn list_problems(age_days: i64, active_days: i64, stars: u32) -> Vec<String> {
     problems
 }
 
-/// Writes the results as a Markdown table, with the rule underneath so a
-/// contributor whose check failed can see what's expected. Links that aren't
-/// on GitHub get a row asking for a manual check. In Actions it goes to the job
-/// summary; locally it is printed.
+/// Writes the summary of the results. In Actions it goes to the job summary;
+/// locally it is printed.
 fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
+    let summary = summary(results, others);
+    match env::var("GITHUB_STEP_SUMMARY") {
+        Ok(path) => fs::write(path, summary)?,
+        Err(_) => print!("{summary}"),
+    }
+    Ok(())
+}
+
+/// Formats the results as a Markdown table, with the rule underneath so a
+/// contributor whose check failed can see what's expected. Links that aren't
+/// on GitHub get a row asking for a manual check.
+fn summary(results: &[RepoResult], others: &[&str]) -> String {
     let has_failures = results.iter().any(|result| !result.problems.is_empty());
     let status = match (has_failures, others.is_empty()) {
-        (true, _) => "Some projects need more time. Update this pull request once they meet the criteria below; a maintainer can review an exception.",
+        (true, _) => {
+            "Some projects need more time. Please open a new pull request once they meet the criteria below. If you think we've missed something, tell us in a comment."
+        }
         (false, true) => "All checked projects meet the listing criteria. Thanks for contributing!",
-        (false, false) => "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!",
+        (false, false) => {
+            "All GitHub projects meet the listing criteria. Non-GitHub links need manual review below. Thanks for contributing!"
+        }
     };
     let checked = results.iter().map(summary_row);
     let unchecked = others
         .iter()
         .map(|url| format!("| {url} | | | | ⚠️ not on GitHub, check by hand |\n"));
     let rows: String = checked.chain(unchecked).collect();
-    let summary = formatdoc! {"
+    formatdoc! {"
         ### New entries
 
         {status}
@@ -312,13 +324,7 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
         Let it bake: projects need to be at least {MIN_AGE_DAYS} days old, with commits on at least
         {MIN_ACTIVE_DAYS} different days, when the pull request is opened, or have at
         least {MIN_STARS} stars. A maintainer can still merge an exception. See [Let it bake]({LET_IT_BAKE_URL}) for why.
-    "};
-
-    match env::var("GITHUB_STEP_SUMMARY") {
-        Ok(path) => fs::write(path, summary)?,
-        Err(_) => print!("{summary}"),
-    }
-    Ok(())
+    "}
 }
 
 /// Posts a friendly rejection comment, or updates the existing one when the
@@ -378,9 +384,9 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
         );
     } else {
         if failed.len() == 1 {
-            body.push_str("Thanks for sharing this project! It's still baking and needs a little more time before it's ready for the list:\n\n");
+            body.push_str("Thanks for sharing this! We're going to let it bake a little longer before listing it:\n\n");
         } else {
-            body.push_str("Thanks for sharing these projects! A few are still baking and need a little more time before they're ready for the list:\n\n");
+            body.push_str("Thanks for sharing these! We're going to let some of them bake a little longer before listing them:\n\n");
         }
         for result in failed {
             body.push_str(&format!(
@@ -389,17 +395,30 @@ fn pr_comment_body(results: &[RepoResult], others: &[&str]) -> String {
                 result.problems.join("; ")
             ));
         }
-        body.push_str(&format!(
-            "\nWe list projects that are likely to still be around and working in six months. As a rough signal, that means at least {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or at least {MIN_STARS} stars, which shows other people already find it useful. This isn't a judgment of the project, and how it was built doesn't matter; AI-assisted projects are welcome. More in [Let it bake]({LET_IT_BAKE_URL}).\n\nWhile it bakes, the Ratatui Discord, forum, and r/RatatuiRust are good places to share it and find early users. If it already has real users or another reason to list it now, tell us in a comment and a maintainer will take a look. Otherwise, we measure age and activity when the pull request opens, so please open a new one once it's ready. We'd love to see it.\n"
-        ));
+        body.push_str(&baking_advice());
     }
     if !others.is_empty() {
         body.push_str("\nWe can't automatically check these non-GitHub links, so a maintainer will review them:\n");
         for url in others {
-            body.push_str(&format!("- {url}\n"));
+            // The link is the contributor's text, so show it as code. That stops it from
+            // mentioning people or adding its own formatting to a comment we post.
+            body.push_str(&format!("- `{}`\n", url.replace('`', "")));
         }
     }
     body
+}
+
+/// Explains why projects need to bake, how to ask for an exception, and when to
+/// come back. The longer version is in contributing.md.
+fn baking_advice() -> String {
+    formatdoc! {"
+
+        People use this list to find things they can use, build on or learn from, so we look for signs that a project will stick around. A script can't really tell, so it uses rough proxies: {MIN_AGE_DAYS} days old with commits on {MIN_ACTIVE_DAYS} different days, or {MIN_STARS} stars. It's not a verdict on your project or how you made it. [More about why]({LET_IT_BAKE_URL}).
+
+        **Think we've missed something?** Tell us here. Who uses it, what's new about it, or what others could learn from it all help, and a maintainer will take a look.
+
+        **Otherwise, please open a new pull request once it qualifies.** We measure age and activity when the pull request opens. In the meantime, the [Discord]({DISCORD_URL}), [forum]({FORUM_URL}) and [r/ratatui]({REDDIT_URL}) are good places to get feedback, meet people working on similar things, and maybe find someone to build with.
+    "}
 }
 
 /// Formats one result as a Markdown table row.
