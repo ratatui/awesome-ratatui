@@ -35,7 +35,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Check typos
-        uses: crate-ci/typos@v1.52.2
+        uses: crate-ci/typos@v1.53.0
 
   # Checks only the links on lines that the pull request adds or changes, so it can't
   # fail because of someone else's entry. links.yml checks every link daily.
