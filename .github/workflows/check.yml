@@ -38,8 +38,9 @@ jobs:
         uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888 # v1.52.2
 
   # Checks every link in the repository, so it can fail because of a site the pull
-  # request didn't touch. Admins can merge past that. links.yml runs the same check
-  # daily.
+  # request didn't touch. That's why `required` leaves it out. Server errors, rate
+  # limits and timeouts are usually temporary, so they pass here, and the daily run
+  # in links.yml reports the ones that last.
   links:
     name: Check links
     runs-on: ubuntu-latest
@@ -51,6 +52,10 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
         with:
+          args: >-
+            --verbose --no-progress
+            --accept '100..=103,200..=299,429,500..=599' --accept-timeouts
+            './**/*.md' './**/*.html' './**/*.rst'
           fail: true
           failIfEmpty: true
           jobSummary: true
@@ -82,7 +87,7 @@ jobs:
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, links, crate]
+    needs: [awesome-lint, typos, crate]
     runs-on: ubuntu-latest
     permissions: {}
     steps:
