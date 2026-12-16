@@ -19,6 +19,10 @@
     {
       "matchManagers": ["cargo"],
       "groupName": "Rust crates"
+    },
+    {
+      "matchManagers": ["mise"],
+      "groupName": "mise tools"
     }
   ]
 }

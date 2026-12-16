@@ -17,6 +17,7 @@ jobs:
   awesome-lint:
     name: Check awesome list
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -29,6 +30,7 @@ jobs:
   typos:
     name: Typos
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -42,6 +44,7 @@ jobs:
   links:
     name: Check new links
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       # HEAD is the merge of the pull request into main, or the new commit on main.
       # Either way, its first parent is main without the change.
@@ -72,6 +75,7 @@ jobs:
   crate:
     name: Run new entries check
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -88,11 +92,35 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+  # Checks the workflows for mistakes and security problems. mise installs the versions
+  # locked in mise.lock. To run it locally or fix a failure here, see
+  # docs/github-actions.md.
+  workflows:
+    name: Workflows
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.0
+        with:
+          version: 2026.12.3
+      # --online also asks GitHub about the actions, such as whether one has a published
+      # security advisory.
+      - name: Check workflows
+        run: jactionlint --online --format github
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
   # Checks that .github/workflows/actions.lock matches the workflows. To add or update
   # an action, or fix a failure here, see docs/github-actions.md.
   lockfile:
     name: Actions lockfile
     runs-on: ubuntu-slim
+    timeout-minutes: 10
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -110,8 +138,9 @@ jobs:
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, links, crate, lockfile]
+    needs: [awesome-lint, typos, links, crate, workflows, lockfile]
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions: {}
     steps:
       - name: Check that every job passed

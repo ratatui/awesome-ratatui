@@ -1,0 +1,14 @@
+# The tools that check this repo's workflows, for CI and local use. mise.lock records the
+# checksum of each download. See docs/github-actions.md before changing a version.
+
+# Older versions may not be able to read mise.lock.
+min_version = "2026.12.3"
+
+# Install only what mise.lock records. This applies to the tools below, not to the ones in your
+# global mise config.
+[tool_config]
+locked = true
+
+[tools]
+jactionlint = "2.7.1"
+shellcheck = "0.11.0" # jactionlint runs it on the scripts in `run:` steps
