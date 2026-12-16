@@ -1,8 +1,17 @@
 name: New entries
 
 # Checks projects added to README.md and leaves a friendly PR comment on
-# failure. This uses pull_request_target so it can comment, and checks out only
-# the trusted base branch; the check reads the PR diff through the GitHub API.
+# failure.
+#
+# This uses pull_request_target because pull requests from forks otherwise get a
+# read-only token, which can't comment. To keep that safe:
+# - Only code from the base branch is checked out and run. Never check out, build
+#   or run anything from the pull request here. The check reads its diff through
+#   the GitHub API and treats it as text.
+# - The token can only read the repository and write to pull requests.
+#
+# GitHub blocks this event by default on public repositories. An Actions policy in
+# the repository settings allows it for this file only.
 on:
   pull_request_target:
     branches: [main]
@@ -12,15 +21,15 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
-permissions:
-  contents: read
-  issues: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   check:
     name: Check new entries
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write # to comment on the pull request
     steps:
       # With no ref, pull_request_target checks out the latest base branch commit,
       # so pull requests opened before this code changed still work.
