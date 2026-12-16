@@ -16,6 +16,9 @@
 //! GITHUB_TOKEN=$(gh auth token) cargo run 591
 //! ```
 
+#[cfg(test)]
+mod tests;
+
 use std::collections::HashSet;
 use std::{env, fs};
 
@@ -106,35 +109,38 @@ async fn readme_patch(
 }
 
 /// Finds the links of the entries the patch adds and splits them into GitHub
-/// repositories (owner and repo) and other links. An entry whose link is both
-/// removed and added was moved or edited rather than added, so it is left out.
+/// repositories (owner and repo) and other links. An entry whose name or link is
+/// both removed and added was moved or edited rather than added, so it is left
+/// out. That covers updating the link of a project that was renamed.
 fn new_entries(patch: &str) -> (Vec<(&str, &str)>, Vec<&str>) {
     let mut added = Vec::new();
-    let mut removed = HashSet::new();
+    let mut removed_names = HashSet::new();
+    let mut removed_urls = HashSet::new();
     for line in patch.lines() {
-        if let Some(url) = line.strip_prefix('+').and_then(entry_url) {
-            added.push(url);
-        } else if let Some(url) = line.strip_prefix('-').and_then(entry_url) {
-            removed.insert(url);
+        if let Some(entry) = line.strip_prefix('+').and_then(parse_entry) {
+            added.push(entry);
+        } else if let Some((name, url)) = line.strip_prefix('-').and_then(parse_entry) {
+            removed_names.insert(name);
+            removed_urls.insert(url);
         }
     }
 
     added
         .into_iter()
-        .filter(|url| !removed.contains(url))
-        .partition_map(|url| match github_repo(url) {
+        .filter(|(name, url)| !removed_names.contains(name) && !removed_urls.contains(url))
+        .partition_map(|(_name, url)| match github_repo(url) {
             Some(repo) => Either::Left(repo),
             None => Either::Right(url),
         })
 }
 
-/// Reads the link from a list entry such as
+/// Reads the name and link from a list entry such as
 /// `- [name](https://github.com/owner/repo) - description.`.
-fn entry_url(line: &str) -> Option<&str> {
+fn parse_entry(line: &str) -> Option<(&str, &str)> {
     let entry = line.trim_start().strip_prefix("- [")?;
-    let (_name, rest) = entry.split_once("](")?;
+    let (name, rest) = entry.split_once("](")?;
     let (url, _description) = rest.split_once(')')?;
-    Some(url)
+    Some((name, url))
 }
 
 /// Reads the owner and repo from a link such as `https://github.com/owner/repo`,
@@ -271,11 +277,21 @@ fn list_problems(age_days: i64, active_days: i64, stars: u32) -> Vec<String> {
     problems
 }
 
-/// Writes the results as a Markdown table, with the rule underneath so a
-/// contributor whose check failed can see what's expected. Links that aren't
-/// on GitHub get a row asking for a manual check. In Actions it goes to the job
-/// summary; locally it is printed.
+/// Writes the summary of the results. In Actions it goes to the job summary;
+/// locally it is printed.
 fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
+    let summary = summary(results, others);
+    match env::var("GITHUB_STEP_SUMMARY") {
+        Ok(path) => fs::write(path, summary)?,
+        Err(_) => print!("{summary}"),
+    }
+    Ok(())
+}
+
+/// Formats the results as a Markdown table, with the rule underneath so a
+/// contributor whose check failed can see what's expected. Links that aren't
+/// on GitHub get a row asking for a manual check.
+fn summary(results: &[RepoResult], others: &[&str]) -> String {
     let has_failures = results.iter().any(|result| !result.problems.is_empty());
     let status = match (has_failures, others.is_empty()) {
         (true, _) => {
@@ -291,7 +307,7 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
         .iter()
         .map(|url| format!("| {url} | | | | ⚠️ not on GitHub, check by hand |\n"));
     let rows: String = checked.chain(unchecked).collect();
-    let summary = formatdoc! {"
+    formatdoc! {"
         ### New entries
 
         {status}
@@ -302,13 +318,7 @@ fn write_summary(results: &[RepoResult], others: &[&str]) -> Result<()> {
         Let it bake: projects need to be at least {MIN_AGE_DAYS} days old, with commits on at least
         {MIN_ACTIVE_DAYS} different days, when the pull request is opened, or have at
         least {MIN_STARS} stars. A maintainer can still merge an exception. See [Let it bake]({LET_IT_BAKE_URL}) for why.
-    "};
-
-    match env::var("GITHUB_STEP_SUMMARY") {
-        Ok(path) => fs::write(path, summary)?,
-        Err(_) => print!("{summary}"),
-    }
-    Ok(())
+    "}
 }
 
 /// Posts a friendly rejection comment, or updates the existing one when the
