@@ -13,6 +13,8 @@ name: New entries
 # GitHub blocks this event by default on public repositories. An Actions policy in
 # the repository settings allows it for this file only.
 on:
+  # Safe for the reasons above.
+  # zizmor: ignore[dangerous-triggers]
   pull_request_target:
     branches: [main]
     paths: [README.md]
@@ -27,6 +29,7 @@ jobs:
   check:
     name: Check new entries
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       contents: read
       pull-requests: write # to comment on the pull request

@@ -95,4 +95,9 @@ A maintainer will take a look.
 We'll adjust these thresholds as we learn what works. If you think they're wrong, open an issue;
 we'd like to hear it.
 
+## Changing the workflows
+
+You don't need any tools to add a project. If you're changing something in `.github/workflows`, see
+[GitHub Actions maintenance](docs/github-actions.md) for how to set up and run the checks.
+
 Thank you for your suggestion! 🧀

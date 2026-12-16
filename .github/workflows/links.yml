@@ -25,6 +25,9 @@ jobs:
   link-checker:
     name: Check links
     runs-on: ubuntu-latest
+    # Normally under 2 minutes, but it depends on hundreds of other sites, and timing out
+    # would lose the report.
+    timeout-minutes: 10
     outputs:
       exit_code: ${{ steps.lychee.outputs.exit_code }}
     permissions:
@@ -60,6 +63,7 @@ jobs:
     if: github.event_name == 'schedule' && needs.link-checker.outputs.exit_code != '0'
     needs: link-checker
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
       issues: write
     steps:
