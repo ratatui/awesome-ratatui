@@ -1,16 +1,10 @@
 # GitHub Actions maintenance
 
 This repo locks every GitHub Action its workflows use, so CI runs only the exact commits recorded
-in the repo. It also checks the workflows with [jactionlint](https://jactionlint.jdx.dev), which
-[mise](https://mise.jdx.dev) installs at a locked version. This guide covers what that means, and
-what to do when you change a workflow, review a Renovate PR, or see one of these checks fail.
-
-There are two lockfiles:
-
-| File | Locks | Written by | Checked by |
-| --- | --- | --- | --- |
-| `.github/workflows/actions.lock` | The commit behind each action | `gh actions-lock` | The `lockfile` job, and GitHub when a workflow runs |
-| `mise.lock` | The version, download URL and checksum of each tool in `mise.toml` | `mise lock` | mise, when it installs a tool |
+in the repo. It also checks the workflows with [jactionlint](https://jactionlint.jdx.dev).
+[mise](https://mise.jdx.dev) installs that and the other tools that check the repo at locked
+versions. This guide covers what that means, and what to do when you change a workflow, review a
+Renovate PR, or see one of these checks fail.
 
 ## Why
 
@@ -36,7 +30,7 @@ check that branch protection requires. It depends on every job that must pass, a
 any of them failed, was cancelled, or was skipped. To make a new job block merges, add it to
 `required`'s `needs:`. You don't need to change any repo settings.
 
-The `lockfile` job runs `gh actions-lock --verify`. It fails when the lockfile doesn't match the
+The `lockfile` job runs `gh-actions-lock --verify`. It fails when the lockfile doesn't match the
 workflows, or when a locked commit no longer checks out upstream.
 
 The `workflows` job runs jactionlint. It finds mistakes, such as a wrong input or a broken
@@ -48,43 +42,44 @@ so the repo doesn't run those as well. jactionlint's
 
 ## Setup
 
-You only need these to change the workflows, not to add a project to the list.
+You only need this to change the workflows or run the checks, not to add a project to the list.
 
 [Install mise](https://mise.jdx.dev/getting-started.html), then run these in the repo:
 
 ```sh
 mise trust
 mise install
-gh extension install github/gh-actions-lock --pin v0.5.1
 ```
 
 `mise.toml` sets `locked = true`, so mise installs these tools only as `mise.lock` records them. CI
 does the same.
 
-For `gh-actions-lock`, use the same version that the `lockfile` job pins, because a newer or older
-version may write a different lockfile. `ghActionsLock` in `renovate.json` needs to match too.
+`gh-actions-lock` uses your GitHub login, so run `gh auth login` if you haven't. The new entries
+check also needs [Rust](https://rustup.rs), and awesome-lint needs [Node.js](https://nodejs.org).
+mise doesn't install those here.
 
 ## Common tasks
 
-### Check the workflows
+### Run the checks
 
 ```sh
-mise exec -- jactionlint
+mise run check
 ```
 
-CI adds `--online`, which also asks GitHub about the actions, such as whether one has a published
-security advisory. To run those checks locally, log in with `gh auth login` and add `--online`.
+This runs the checks that CI requires, apart from two that need a PR or GitHub's data: the link
+check, and running the new entries check on a real PR. `mise tasks` lists the checks, so you can run
+one by itself, such as `mise run check:typos`.
 
-Every new job needs a `timeout-minutes`. The existing jobs use 10, and normally take under two
-minutes.
+Every new job needs a `timeout-minutes`. Use 5 unless the job needs longer. Most jobs take under a
+minute, and only the daily link check has a longer limit.
 
 ### Add or change an action
 
 1. Edit the `uses:` line. Use an exact release tag (`owner/action@v1.2.3`) when the action
    publishes one. Don't use major-only tags
    like `@v2`.
-2. Run `gh actions-lock`. It writes the new entry and doesn't change the existing ones.
-3. Run `mise exec -- jactionlint`.
+2. Run `mise run lock-actions`. It writes the new entry and doesn't change the existing ones.
+3. Run `mise run check`.
 4. Commit the workflow and `actions.lock` together. In the PR, say why you chose that ref.
 
 ### Change a tool version
@@ -93,28 +88,11 @@ Renovate normally does this. To do it by hand:
 
 1. Edit the version in `mise.toml`.
 2. Run `mise lock`. It updates `mise.lock` for every platform, not only yours.
-3. Run `mise install` and `mise exec -- jactionlint`, as a new version can add checks.
+3. Run `mise install` and `mise run check`, as a new version can add checks.
 4. Commit `mise.toml` and `mise.lock` together.
 
-The version of mise itself is set in two places: `version` in the `workflows` job, which is what CI
-runs, and `min_version` in `mise.toml`, which is the oldest version that works locally. Renovate
-only updates the first. Raise `min_version` if a newer mise changes the `lockfile_version` in
-`mise.lock`.
-
-### Move from jactionlint to arbitre
-
-jactionlint 2 is the last major version with that name. Version 3 will be called
-[arbitre](https://github.com/jdx/arbitre), and the `jactionlint` tool in mise stays on version 2, so
-Renovate won't propose the change. Once arbitre 3 is released:
-
-1. Replace `jactionlint` with `arbitre` and its version in `mise.toml`, then run `mise lock`.
-2. Replace the `jactionlint` command in `check.yml`, the `jactionlint ignore=` comment in
-   `new-entries.yml`, and the commands and links in this guide.
-3. Run `mise install` and `mise exec -- arbitre`. The rules and options stay the same, so it
-   should pass.
-
-The migration guide is part of the
-[pull request that renames it](https://github.com/jdx/arbitre/pull/428).
+For `gh-actions-lock`, also change `ghActionsLock` in `renovate.json`. Renovate uses that version to
+update `actions.lock`, and a different version may write a different file.
 
 ### Review a Renovate PR
 
@@ -135,32 +113,30 @@ The findings appear as annotations on the PR. Each one ends with the ID of its r
 rule exists and how to fix it, run `mise exec -- jactionlint --explain <rule>`. Some findings have
 an automatic fix: preview it with `--diff` and apply it with `--fix`.
 
-A finding can appear without a change to the workflows, because the online checks use GitHub's
-current data. If it's a security advisory for an action, update that action.
-
 If a finding doesn't apply, ignore it on that line only, and say why:
 
 ```yaml
   # Safe because <reason>.
-  # jactionlint ignore=<rule>
+  # zizmor: ignore[<rule>]
 ```
+
+jactionlint reads zizmor's ignore comments, so this also works for people with zizmor in their editor.
 
 The only one ignored today is `dangerous-triggers` in `new-entries.yml`. The comment at the top of
 that file explains why it needs `pull_request_target` and what keeps it safe. Read it before
 changing that workflow.
 
-If mise fails to install a tool because `mise.lock` has no entry for it, run `mise lock` and commit
-the result. If a checksum doesn't match, **stop.** The download changed after it was locked, so ask
-a maintainer.
+If mise reports that a checksum doesn't match, **stop.** The download changed after it was locked,
+so ask a maintainer.
 
 ### The lockfile check failed
 
-Run `gh actions-lock --verify` locally. Each finding links to its fix.
+Run `mise run check:actions-lock` locally. Each finding links to its fix.
 
 | Finding | Do |
 | --- | --- |
-| `not-pinned`, `stale`, `ref-changed`, `repo-renamed` | Run `gh actions-lock` and commit. |
-| `tag-commit-mismatch`, `incomplete-lockfile` | Read the upstream diff, then run `--relock` on the affected workflow. |
+| `not-pinned`, `stale`, `ref-changed`, `repo-renamed` | Run `mise run lock-actions` and commit. |
+| `tag-commit-mismatch`, `incomplete-lockfile` | Read the upstream diff, then run `mise exec -- gh-actions-lock --relock` on the affected workflow. |
 | `reachability-unknown`, `ancestry-unknown` | GitHub didn't respond. Re-run the job. |
 | `unreachable-pin`, `misleading-sha`, `repo-replaced` | **Stop.** Either upstream history was rewritten or this is an attack. Ask a maintainer. |
 
@@ -175,7 +151,7 @@ Warnings such as `ref-moved` don't fail the check.
   moved.
 
 To undo a bad lockfile change, restore the file from the default branch and run
-`gh actions-lock` again:
+`mise run lock-actions` again:
 
 ```sh
 jj restore --from 'trunk()' .github/workflows/actions.lock     # jj

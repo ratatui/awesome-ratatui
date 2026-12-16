@@ -29,7 +29,7 @@ jobs:
   check:
     name: Check new entries
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     permissions:
       contents: read
       pull-requests: write # to comment on the pull request
