@@ -11,7 +11,7 @@ anyhow = "1.0.104"
 chrono = { version = "0.4.45", default-features = false }
 indoc = "2.0.8"
 itertools = "0.15.0"
-octocrab = { version = "0.54.9", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
+octocrab = { version = "0.55.0", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
 tokio = { version = "1.54.1", features = ["macros", "rt"] }
 
 [dev-dependencies]
