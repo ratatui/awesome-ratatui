@@ -712,6 +712,8 @@ Resumable Google Drive terminal browser and rclone mount.
 - [brew-explorer](https://github.com/cosmincatalin/brew-explorer) - A TUI for exploring and managing your Homebrew packages with ease.
 - [caligula](https://github.com/ifd3f/caligula) - A user-friendly, lightweight TUI for disk imaging.
 - [dfdisk](https://github.com/tylerstyle/dfdisk) - Modern forensic disk imaging, damaged media rescue and evidence management.
+- [dfdu](https://github.com/jordond/dfdu) - Disk usage browser with treemap and cleanup.
+- [dotstate](https://github.com/serkanyersen/dotstate) - Secure dotfile manager.
 - [dua-cli](https://github.com/Byron/dua-cli) - View disk space usage and delete unwanted data, fast.
 - [lazyrsync](https://github.com/westpoint-io/lazyrsync) - A TUI for rsync: reusable profiles, a dry-run diff preview, and live run progress.
 - [lemurs](https://github.com/coastalwhite/lemurs) - A customizable TUI login manager for Linux and BSD.
@@ -719,11 +721,15 @@ Resumable Google Drive terminal browser and rclone mount.
 - [linux-boot-analyzer](https://github.com/06ergin06/linux_boot_analyzer_tui) - A TUI that analyses Linux boot time and manages systemd services, autostart entries, profiles and restore points.
 - [mirro-rs](https://github.com/rtkay123/mirro-rs) - An Arch Linux mirrorlist manager with a TUI.
 - [pacman-utils](https://github.com/ankur3-101106/pacman-utils) - A keyboard-driven Arch Linux system manager with pacman, AUR, and reflector tools.
+- [Pacsea](https://github.com/Firstp1ck/Pacsea) - Search and install pacman and AUR packages.
 - [parui](https://github.com/Vonr/parui) - A TUI frontend for Arch User Repository helpers such as paru and yay.
+- [rwx](https://github.com/vncsmnl/rwx) - Interactive Unix file permissions and ownership manager.
 - [settings-tui](https://github.com/ziuus/settings-tui) - Universal Linux Settings Center for your terminal (D-Bus, PipeWire, BlueZ, Hyprland, systemd).
 - [systemctl-tui](https://github.com/rgwood/systemctl-tui) - A fast, simple TUI for interacting with systemd services and their logs.
 - [systemd-manager-tui](https://github.com/matheus-git/systemd-manager-tui) - A program for managing systemd services through a TUI.
 - [systeroid](https://github.com/orhun/systeroid) - A terminal UI for reading and changing Linux kernel parameters.
+- [tray-tui](https://github.com/Levizor/tray-tui) - System tray for the terminal.
+- [tuigreet](https://github.com/tuigreet/tuigreet) - Graphical console greeter for greetd.
 
 #### Batch, Database, and Cluster Operations
 
