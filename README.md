@@ -739,6 +739,7 @@ Resumable Google Drive terminal browser and rclone mount.
 
 ### 🔌 Hardware and Embedded
 
+- [adsb_deku](https://github.com/rsadsb/adsb_deku) - ADS-B decoder with a radar display.
 - [blendr](https://github.com/dmtrKovalenko/blendr) - A terminal UI for browsing, connecting to, and inspecting Bluetooth Low Energy devices.
 - [bluetui](https://github.com/pythops/bluetui) - A TUI for managing Bluetooth devices.
 - [btlescan](https://github.com/ztroop/btlescan) - A terminal UI for scanning Bluetooth Low Energy devices and inspecting their services and characteristics.
@@ -758,7 +759,10 @@ Resumable Google Drive terminal browser and rclone mount.
 - [suzui-rs](https://github.com/thatdevsherry/suzui-rs) - A terminal viewer for Suzuki engine data over the Suzuki Serial Data Line.
 - [tegratop](https://github.com/pythops/tegratop) - TUI monitoring tool (top like) for Nvidia jetson boards.
 - [thinkfan-tui](https://github.com/karjonas/thinkfan-tui) - A terminal-based Linux application for fan control and temperature monitoring on ThinkPad laptops.
+- [usbtree](https://github.com/gnomeria/usbtree) - Live USB device tree that needs no root or libusb.
 - [v4l-tui](https://github.com/sermuns/v4l-tui) - Configure webcams on Linux via Video4Linux. TUI alternative to `v4l2-ctl`.
+- [workspace-climate-control](https://github.com/dmtrKovalenko/workspace-climate-control) - CO2 sensor dashboard for an open-source sensor.
+- [yap](https://github.com/nullstalgia/yap) - Friendly serial terminal.
 
 ### 🔐 Security and Identity
 
