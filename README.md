@@ -864,6 +864,9 @@ Resumable Google Drive terminal browser and rclone mount.
 ### 📚 Reading and Learning
 
 - [bbcli](https://github.com/hako/bbcli) - A terminal-based BBC News reader featuring a compact, numbered list interface with vim-like navigation.
+- [bulletty](https://github.com/crocidb/bulletty) - Feed reader that stores articles as Markdown.
+- [cargo-thesaurust](https://github.com/quietpigeon/cargo-thesaurust) - A terminal-based dictionary app.
+- [christ-cli](https://github.com/whoisyurii/christ-cli) - Bible reader.
 - [clavirio](https://github.com/alexylon/clavirio) - A touch-typing tutor with lessons for QWERTY, Dvorak and Colemak, an on-screen keyboard with finger hints, and drills of your weakest keys.
 - [eilmeldung](https://github.com/christo-auer/eilmeldung) - A TUI RSS reader based on the news_flash library inspired by Neovim and co.
 - [fastcards](https://github.com/indium114/fastcards) - A CLI spaced-repetition flashcard study tool.
@@ -873,13 +876,16 @@ Resumable Google Drive terminal browser and rclone mount.
 - [kanash](https://github.com/benoitlx/kanash) - Learn Kana in your terminal.
 - [keybr-tui](https://github.com/y0sif/keybr-tui) - Adaptive touch-typing practice that finds the keys slowing you down and drills them, a port of the keybr.com algorithm.
 - [kktypr](https://github.com/kk376/kktypr) - Terminal touch typing academy and developer code syntax trainer in pure Rust.
+- [leetcode-tui](https://github.com/akarsh1995/leetcode-tui) - Browse and solve LeetCode questions.
 - [leetrs](https://github.com/shadowmkj/leetrs) - A TUI for browsing, testing, and submitting LeetCode problems directly from your terminal.
 - [ostt](https://github.com/kristoferlund/ostt) - Open Speech-to-Text recording tool with real-time volume metering and transcription.
+- [Papr](https://github.com/AfrozSaqlain/Papr) - Find, download, and organize arXiv papers.
+- [repeater](https://github.com/shaankhosla/repeater) - Spaced-repetition flashcards.
 - [rsstig](https://github.com/indium114/rsstig) - An unconventional terminal RSS/Atom reader.
 - [scribe](https://github.com/programmersd21/scribe) - Offline, CPU-only speech-to-text in the terminal. Transcribe local audio files or URLs, stream transcripts, and export results.
 - [scriptor](https://github.com/giacomopiccinini/scriptor) - A (medieval) local speech-to-text TUI & CLI.
 - [synd](https://github.com/ymgyt/syndicationd) - A TUI feed viewer.
-- [cargo-thesaurust](https://github.com/quietpigeon/cargo-thesaurust) - A terminal-based dictionary app.
+- [thokr](https://github.com/jrnxf/thokr) - Typing test with visualized results and history.
 - [tts-tui](https://github.com/lesleyrs/tts-tui) - Text to speech app that reads from clipboard.
 - [ttyper](https://github.com/max-niederman/ttyper) - Terminal-based typing test.
 - [ttypr](https://github.com/tanciaku/ttypr) - (Archived) Terminal typing practice.
