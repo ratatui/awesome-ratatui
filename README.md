@@ -1039,18 +1039,27 @@ Resumable Google Drive terminal browser and rclone mount.
 ### 🔬 Science, Math, and Exploration
 
 - [fractouille](https://github.com/PottierLoic/Fractouille) - A simple fractal explorer running in your terminal.
+- [gsim-rs](https://github.com/navrajkalsi/gsim-rs) - G-code simulator with volumetric material cutting and machine state display.
 - [jOtter](https://github.com/samox73/jotter) - A fast Jupyter notebook TUI with vim keys, inline plots and rendered LaTeX.
 - [lpl](https://github.com/SOF3/lpl) - Command-line plotting for real-time CSV and JSON streams.
 - [meteo-tui](https://github.com/16arpi/meteo-tui) - French weather app in the command line.
 - [numr](https://github.com/nasedkinpv/numr) - A natural language calculator with unit/currency conversions and vim-style keybindings.
 - [oeis-tui](https://github.com/hako/oeis-tui) - A TUI and CLI for browsing the On-Line Encyclopedia of Integer Sequences (OEIS) in the terminal.
+- [ProteinView](https://github.com/001TMF/ProteinView) - Interactive 3D protein structure viewer.
 - [Raijin](https://github.com/MasonStooksbury/Raijin) - A free, simple weather TUI that pulls data without the need for an API key, account, or subscription.
+- [ratscad](https://github.com/qewer33/ratscad) - CAD tool for the terminal.
+- [Raven-RiscV](https://github.com/Gaok1/Raven-RiscV) - RISC-V simulator and IDE for learning assembly.
 - [rsfrac](https://github.com/SkwalExe/rsfrac) - Terminal based fractal explorer, including Mandelbrot, Burning Ship, and Julia.
+- [salti](https://github.com/Sam-Sims/salti) - A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal.
 - [sauva](https://github.com/lusingander/sauva) - Terminal Unicode Explorer.
 - [seqsizzle](https://github.com/ChangqingW/SeqSizzle) - A terminal pager for viewing and searching FASTA and FASTQ DNA sequence files.
 - [SeqTUI](https://github.com/ranwez-search/SeqTUI) - A terminal-based viewer and command-line toolkit for molecular sequences.
 - [tenki](https://github.com/ckaznable/tenki) - A tty-clock with weather effect.
 - [termCA](https://github.com/fabiooo4/termCA) - Interactive TUI Cellular Automata simulator.
+- [termrain](https://github.com/iorinu/termrain) - Weather forecast and rain radar.
 - [tgv](https://github.com/zeqianli/tgv) - A terminal genome browser with Vim-style navigation.
 - [tracker](https://github.com/ShenMian/tracker) - A terminal-based real-time satellite tracking and orbit prediction application.
-- [salti](https://github.com/Sam-Sims/salti) - A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal.
+- [trmt](https://github.com/cenonym/trmt) - 2D Turing machine (turmite) simulator.
+- [ttymap](https://github.com/Kohei-Wada/ttymap) - Pannable, tiltable 3D world map scriptable with Lua.
+- [tur](https://github.com/rezigned/tur) - Language and interpreter for defining and running Turing machines.
+- [txm](https://github.com/thatmagicalcat/txm) - Math expression rendering engine.
