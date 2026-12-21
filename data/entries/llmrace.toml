@@ -1,0 +1,4 @@
+name = "llmrace"
+url = "https://github.com/dfbustosus/llmrace"
+section = "usage-and-cost-tracking"
+description = "Head-to-head LLM benchmarking TUI for 26+ cloud and local providers with live TTFT, goodput, $/pass, and Welch's t-test CI regression gates."
