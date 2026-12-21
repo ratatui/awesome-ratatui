@@ -794,6 +794,7 @@ Resumable Google Drive terminal browser and rclone mount.
 - [atlassian](https://github.com/BiteFoundry/atlassian) - Unified Jira and Confluence TUI, CLI, HTTP API, and MCP server with local SQLite FTS5 search and inline image previews.
 - [aven](https://github.com/raine/aven) - A local-first task manager for power users and agents, with a keyboard-driven TUI and agent-first CLI.
 - [basilk](https://github.com/GabAlpha/basilk) - A TUI to manage your tasks with minimal kanban logic.
+- [flow](https://github.com/jsubroto/flow) - Keyboard-first Kanban board with local and Jira-backed boards.
 - [Jirust](https://github.com/Code-Militia/jirust) - A Jira TUI.
 - [judo](https://github.com/giacomopiccinini/judo) - A multi-database TUI for ToDo lists.
 - [kanban](https://github.com/kanban-rs/kanban) - TUI kanban board for projects management with sprint tracking and task prioritization.
@@ -804,9 +805,11 @@ Resumable Google Drive terminal browser and rclone mount.
 - [Rust-Kanban](https://github.com/yashs662/rust_kanban) - A kanban board for the terminal.
 - [sc-cli](https://github.com/lnds/sc-cli) - A TUI for Shortcut (formerly know as Clubhouse) a project management tool for teams.
 - [taskfinder](https://crates.io/crates/taskfinder) - Extract and display tasks from plain text files, hooking into your default terminal-based editor for editing.
+- [taskim](https://github.com/RohanAdwankar/taskim) - Task manager with a monthly calendar view and Vim-style motions.
 - [taskwarrior-tui](https://github.com/kdheepak/taskwarrior-tui) - TUI for the Taskwarrior command-line task manager.
 - [tatuin](https://github.com/panter-dsd/tatuin) - A terminal task manager that aggregates tasks from multiple providers.
 - [td](https://github.com/holly-hacker/td) - A graph-based TUI to-do app.
+- [tsk](https://github.com/smarzban/tsk) - Shared task board for you and your agents, with a TUI for you and a CLI for them.
 - [tuxedo](https://github.com/webstonehq/tuxedo) - A fast, keyboard-driven terminal UI for todo.txt.
 - [vault-tasks](https://github.com/louis-thevenet/vault-tasks) - TUI Markdown Task Manager.
 
