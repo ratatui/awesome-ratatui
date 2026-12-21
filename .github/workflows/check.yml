@@ -39,9 +39,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.1
         with:
-          version: 2026.12.3
+          version: 2026.12.7
           install_args: typos
       # typos doesn't write annotations itself, so the first run shows each typo on its line
       # in the pull request. The second writes the log and fails if there are any.
@@ -117,9 +117,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.1
         with:
-          version: 2026.12.3
+          version: 2026.12.7
           install_args: jactionlint shellcheck
       - name: Check workflows
         run: jactionlint --format github
@@ -138,9 +138,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.1
         with:
-          version: 2026.12.3
+          version: 2026.12.7
           install_args: github:github/gh-actions-lock
       - name: Verify lockfile
         run: gh-actions-lock --verify
