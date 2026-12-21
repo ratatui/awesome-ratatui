@@ -122,7 +122,10 @@ jobs:
           version: 2026.12.14
           install_args: arbitre shellcheck
       - name: Check workflows
-        run: arbitre --format github
+        run: arbitre --format github --online
+        env:
+          # read-only lookups of the actions the workflows use
+          GH_TOKEN: ${{ github.token }}
 
   # Checks that .github/workflows/actions.lock matches the workflows. To add or update
   # an action, or fix a failure here, see docs/github-actions.md.

@@ -39,6 +39,9 @@ It also runs [shellcheck](https://www.shellcheck.net) on the scripts in `run:` s
 what [actionlint](https://github.com/rhysd/actionlint) and [zizmor](https://docs.zizmor.sh) check,
 so the repo doesn't run those as well. arbitre's
 [comparison with zizmor](https://arbitre.jdx.dev/zizmor-parity) lists the differences.
+In CI it also runs the online checks, which ask GitHub about each action, for example whether a
+security advisory affects its version. `mise run check` skips those; run
+`mise exec -- arbitre --online` to include them.
 
 ## Setup
 
