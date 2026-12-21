@@ -506,7 +506,11 @@ Resumable Google Drive terminal browser and rclone mount.
 ### 🧰 Terminal Workflow
 
 - [absorb](https://github.com/kloki/absorb) - Quickly read a file without moving your eyes.
+- [alman](https://github.com/vaibhav-mattoo/alman) - Smart alias manager for shell aliases.
+- [amoxide-rs](https://github.com/sassman/amoxide-rs) - Manages shell aliases globally, per profile, or per project.
 - [atuin](https://github.com/atuinsh/atuin) - A shell history manager with fast search and optional sync.
+- [bmm](https://github.com/dhth/bmm) - Bookmark manager for getting to links quickly.
+- [dela](https://github.com/aleyan/dela) - Task runner that delegates work to other tools.
 - [exabind](https://github.com/junkdog/exabind) - An animated TUI for viewing KDE shortcuts.
 - [flyline](https://github.com/HalFrgrd/flyline) - A Bash plugin TUI for an enhanced command line writing experience.
 - [fsel](https://github.com/Mjoyufull/fsel) - A TUI app launcher and fuzzy finder for GNU/Linux and BSD.
@@ -514,16 +518,31 @@ Resumable Google Drive terminal browser and rclone mount.
 - [graph-tui](https://github.com/mixsoulgithub/graph-tui) - A terminal graph editor with an infinite canvas, orthogonal edge routing and vim-like keys.
 - [hwatch](https://github.com/blacknon/hwatch) - Alternative watch command with command history and diffs.
 - [kbt](https://github.com/bloznelis/kbt) - Keyboard tester in terminal.
+- [latuicon](https://github.com/coko7/latuicon) - Icon picker for emojis, kaomojis, Unicode and Nerd Font glyphs.
 - [matchmaker](https://github.com/Squirreljetpack/matchmaker) - A fast, configurable fuzzy searcher for terminal data.
 - [material](https://github.com/azorng/material) - A material design color palette for the terminal.
+- [nibble](https://github.com/Vaishnav-Sabari-Girish/nibble) - Quick inline TUI components for shell scripts.
 - [noble](https://github.com/MertSoylu/noble) - A HUD terminal workspace with tabs and splits, git projects, system sensors and AI coding quota in one screen.
+- [omp-manager](https://github.com/psmux/omp-manager) - Browses themes and configures fonts for Oh My Posh.
 - [p2pmux](https://github.com/pelazas/p2pmux) - A peer-to-peer terminal multiplexer for sharing sessions across machines.
+- [pipr](https://github.com/elkowar/pipr) - Writes shell pipelines interactively.
+- [ratspace](https://github.com/orhun/ratspace) - Desktop environment that is entirely a terminal.
+- [ratty](https://github.com/orhun/ratty) - GPU-rendered terminal emulator with inline 3D graphics.
+- [rmux](https://github.com/Helvesec/rmux) - Terminal multiplexer with a typed SDK for driving CLI and TUI apps.
+- [rura](https://github.com/tlipinski/rura) - Builds shell pipelines interactively.
 - [sigye](https://github.com/am2rican5/sigye) - A terminal clock with FIGlet fonts, customizable themes, and animated backgrounds.
+- [skim](https://github.com/skim-rs/skim) - Fuzzy finder written in Rust.
 - [snipt](https://github.com/snipt/snipt) - A text snippet expansion tool with a TUI for managing snippets.
 - [splashboard](https://github.com/unhappychoice/splashboard) - A customizable terminal splash rendered on shell startup or directory updates.
+- [ssh-portfolio](https://github.com/CompeyDev/ssh-portfolio) - Portfolio served as an app over SSH.
 - [suvadu](https://github.com/AppachiTech/suvadu) - Shell history for Zsh and Bash with a searchable TUI, AI coding agent sessions and an MCP server.
 - [television](https://github.com/alexpasmantier/television) - A blazingly fast general purpose fuzzy finder for your terminal.
+- [ThinkTerm](https://github.com/RoversX/ThinkTerm) - Terminal with a built-in multiplexer that keeps sessions running.
+- [tiza](https://github.com/luiscarlosjayk/tiza) - Draws on top of your terminal to explain and teach.
 - [trex](https://github.com/blackopsrepl/trex) - A fast tmux session manager with fuzzy finding, per session stats and AI Agent tracking.
+- [try-rs](https://github.com/tassiovirginio/try-rs) - Workspace manager for temporary experiments.
+- [upmd](https://github.com/rezigned/upmd) - Runs tasks and workflows defined in Markdown.
+- [viddy](https://github.com/sachaos/viddy) - Modern watch command with time-machine history and a pager.
 
 ### 🌐 Networking and Internet
 
