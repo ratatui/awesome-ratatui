@@ -649,25 +649,45 @@ Resumable Google Drive terminal browser and rclone mount.
 
 #### Monitoring, Diagnostics, and Logs
 
+- [amdtop](https://github.com/lhl/amdtop) - An nvitop-style monitor for AMD GPUs and NPUs.
 - [Aperture](https://github.com/stylebending/Aperture) - Diagnostic TUI for Windows power users.
 - [bottom](https://github.com/ClementTsang/bottom) - Cross-platform graphical process/system monitor.
 - [bpftop](https://github.com/jfernandez/bpftop) - A real-time monitor for Linux eBPF programs, showing runtime, event rate, and CPU usage.
 - [cpustate-tui](https://github.com/mkulke/cpustate-tui) - A bootable TUI for inspecting x86_64 CPU state.
+- [crashdump_viewer_cli](https://github.com/WhatsApp/crashdump_viewer_cli) - Viewer for Erlang/OTP crash dumps.
+- [dgxtop](https://github.com/DennySORA/dgxtop) - Monitor for NVIDIA GPUs on Linux and DGX Spark.
 - [diskwatch](https://github.com/matthart1983/diskwatch) - Single-host, read-only disk diagnostics TUI.
+- [eprofiler-tui](https://github.com/rogercoll/eprofiler-tui) - eBPF profiler flamegraph viewer.
 - [erldash](https://github.com/sile/erldash) - A simple, terminal-based Erlang dashboard.
 - [gentooplz](https://github.com/JustRoccat/gentooplz) - A live terminal dashboard for Gentoo package builds.
+- [grafatui](https://github.com/fedexist/grafatui) - Viewer for Prometheus metrics and Grafana dashboards.
+- [ibtop](https://github.com/JannikSt/ibtop) - Real-time monitor for InfiniBand networks.
+- [jolt](https://github.com/jordond/jolt) - Battery and energy monitor for macOS and Linux.
 - [journalview](https://github.com/codervijo/journalview) - A TUI for browsing and filtering systemd journal logs.
+- [kernwatch](https://github.com/matthart1983/kernwatch) - Linux kernel diagnostics for scheduling and memory.
 - [kmon](https://github.com/orhun/kmon) - Linux Kernel Manager and Activity Monitor.
+- [lazytail](https://github.com/raaymax/lazytail) - Log viewer for application development.
 - [logss](https://github.com/todoesverso/logss) - A simple cli for logs splitting.
+- [metropolis](https://github.com/5c0/metropolis) - Cyberpunk system monitor that renders kernel metrics as a city skyline.
 - [mobicat](https://github.com/yamamoto7/mobicat) - View one app's Android and iOS simulator logs with the same keys and filters, with crashes grouped with their stack traces.
 - [neboto](https://github.com/neboto/neboto-tui) - A read-only, keyboard-driven browser for AWS resources across services, regions and accounts, with search, jumps between related resources and CloudWatch metrics.
 - [orbit-tui](https://github.com/ziuus/orbit-tui) - Keyboard-driven terminal system dashboard (~3MB, 0.5% CPU) with CPU, memory, disk, network, GPU, processes, and audio visualizer.
+- [pik](https://github.com/jacek-kurlit/pik) - Interactive process killer.
+- [profile-bee](https://github.com/zz85/profile-bee) - eBPF CPU profiler with stack unwinding.
+- [pstop](https://github.com/psmux/pstop) - An htop-style monitor for Windows with per-core CPU bars and a tree view.
+- [rdmatop](https://github.com/uccl-project/rdmatop) - An htop-like monitor for RDMA networking.
 - [rigtop](https://github.com/akivajp/rigtop) - System monitor for workstations, laptops and NAS with storage health, per-process GPU memory and many hosts over SSH.
+- [rip](https://github.com/cesarferreira/rip) - Fuzzy finder for finding and killing processes.
+- [SEE](https://github.com/NustyFrozen/SEE) - Look up service logs and events.
+- [socktop](https://github.com/jasonwitty/socktop) - Remote system monitor.
+- [swaptop](https://github.com/luis-ota/swaptop) - Swap usage monitor.
+- [syswatch](https://github.com/matthart1983/syswatch) - System diagnostics for investigating resource use over time.
 - [toptop](https://github.com/ur-grue/toptop) - System monitor with a local-inference view: live tokens/sec, GPU compute-vs-bandwidth, VRAM-spill verdicts.
 - [tuistash](https://github.com/edmocosta/tuistash) - A TUI for monitoring Logstash.
 - [vector](https://github.com/vectordotdev/vector) - A high-performance observability data pipeline.
 - [vTUI](https://github.com/noclue/vtui) - Explore vSphere in style, with vCenter and ESXi both included.
 - [winproc-tui](https://github.com/TX230/winproc-tui) - Process monitoring tool with live metrics, time-series graphs, A/B comparison.
+- [wsltop](https://github.com/adachi6k/wsltop) - Unified Windows, WSL, and Docker monitor that shows what is using CPU behind VmmemWSL.
 - [zenith](https://github.com/bvaisvil/zenith) - Cross-platform monitoring tool for system stats.
 
 #### Containers and Orchestration
