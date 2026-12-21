@@ -73,7 +73,7 @@ jobs:
           name: lychee-report
           path: lychee
       - name: Create issue from report
-        uses: peter-evans/create-issue-from-file@v6.0.0
+        uses: peter-evans/create-issue-from-file@v6.1.0
         with:
           title: Link Checker Report
           content-filepath: ./lychee/out.md
