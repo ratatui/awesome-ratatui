@@ -261,18 +261,29 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [blogr](https://github.com/bahdotsh/blogr) - A terminal-based static site generator with a TUI editor for writing blog posts.
 - [blur](https://github.com/castlesp5/blur) - A Vim-inspired terminal text editor written in Rust.
 - [codemark](https://github.com/DanielCardonaRojas/codemark) - A semantic code bookmarking system for humans and agents.
+- [croft](https://github.com/vitali87/croft) - VS Code-style editor.
 - [declutter](https://github.com/NikolajMosbaek/declutter-diff) - A diff viewer for reviewing AI-written code that hides comments, tests, imports, logging and formatting changes with one key each.
+- [drift](https://github.com/tothalex/drift) - Reviews your working changes like a pull request.
+- [fresh](https://github.com/sinelaw/fresh) - Terminal IDE and text editor that is fast and easy to pick up.
 - [igrep](https://github.com/konradsz/igrep) - Interactive Grep.
 - [image-auditor](https://github.com/0franco/image-auditor) - A TUI for finding and fixing website image-performance issues such as layout shifts, lazy loading, WebP, and responsive images.
+- [lazyide](https://github.com/TysonLabs/lazyide) - IDE-style editor that works over SSH.
 - [lingora-tui](https://github.com/nigeleke/lingora) - Browse, compare and validate Fluent i18n files.
 - [Mitos](https://github.com/mitos-editor/mitos) - A selection-first modal text editor with multiple selections, built-in language server support, and Tree-sitter syntax highlighting.
-- [Rustlens](https://github.com/yashksaini-coder/Rustlens) - A TUI Rust codebase inspector to browse functions, structs, enums, traits, and more.
+- [omnidiff](https://github.com/ivankovic/omnidiff) - Fast and accurate diffing tool.
+- [oyo](https://github.com/ahkohd/oyo) - Code review tool.
+- [plannotator-tui](https://github.com/plannotator/plannotator-tui) - Annotates Markdown or diffs and sends review feedback.
 - [regect](https://github.com/kloki/regect) - A regex101 like tool for the cli.
+- [regexplain](https://github.com/kapilpokhrel/regexplain) - Explains and visualizes regular expressions.
 - [repgrep](https://github.com/acheronfail/repgrep) - An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line.
 - [rgx](https://github.com/brevity1swos/rgx) - A terminal regex debugger with real-time matching, 3 engines, capture group highlighting, replace mode, and plain-English explanations.
+- [runyte](https://github.com/runyte/runyte) - Terminal workspace built around a modal text editor.
+- [Rustlens](https://github.com/yashksaini-coder/Rustlens) - A TUI Rust codebase inspector to browse functions, structs, enums, traits, and more.
 - [scooter](https://github.com/thomasschafer/scooter) - Interactive find and replace in the terminal.
 - [Serpl](https://github.com/yassinebridi/serpl) - A simple terminal UI for search and replace, ala VS Code.
 - [termi](https://github.com/tuna4ll/termi) - A modal terminal code editor.
+- [termide](https://github.com/termide/termide) - Terminal workspace with an LSP-aware editor and file manager.
+- [tuicr](https://github.com/agavra/tuicr) - Code review tool with Vim keybindings.
 - [VLE](https://github.com/tuffy/vle) - A lightweight text editor.
 - [ygrep](https://github.com/yetidevworks/ygrep) - A fast, local, indexed code-search tool with a TUI for AI coding assistants.
 
