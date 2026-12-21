@@ -421,6 +421,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [clauth](https://github.com/uwuclxdy/clauth) - A Claude Code multi-account manager and usage monitor.
 - [LimitDeck](https://github.com/rockythink/limitdeck) - A compact, privacy-safe terminal dashboard for AI coding subscription limits.
 - [llm-cost-dashboard](https://github.com/Mattbusel/llm-cost-dashboard) - Prices every LLM API call from OpenAI, Anthropic and Claude Code logs, with a budget, a month-end forecast and cost spikes in a terminal dashboard.
+- [llmrace](https://github.com/dfbustosus/llmrace) - Head-to-head LLM benchmarking TUI for 26+ cloud and local providers with live TTFT, goodput, $/pass, and Welch's t-test CI regression gates.
 - [llmtrim](https://github.com/fkiene/llmtrim) - A local proxy that compresses large-language-model API requests to reduce token costs, with a dashboard for per-source costs and context usage.
 - [opencode stats](https://github.com/Cateds/opencode-stats) - A terminal dashboard for OpenCode usage statistics and cost breakdowns.
 - [token-monitor](https://github.com/xzy9565/token-monitor) - Terminal dashboard and rate-limit scheduler for AI coding subscriptions and token ledgers.
