@@ -983,8 +983,10 @@ Resumable Google Drive terminal browser and rclone mount.
 
 - [a-puzzle-a-day](https://github.com/mrbjarksen/a-puzzle-a-day) - Generate and browse all solutions to A-Puzzle-A-Day.
 - [astray](https://github.com/ekosachev/astray) - TUI-based space strategy game.
+- [BalatroTUI](https://github.com/Passeriform/BalatroTUI) - Clone of the card game Balatro.
 - [Battleship.rs](https://github.com/deepu105/battleship-rs) - Terminal-based Battleship game.
 - [bigbrainwordle](https://github.com/kloki/bigbrainwordle) - A tool to help you cheat with the daily wordle.
+- [binbreak](https://github.com/epic-64/binbreak) - Binary number guessing game.
 - [Blackjack](https://github.com/skharchikov/blackjack) - Multiplayer Blackjack with a WebSocket server and a terminal client.
 - [cgol-tui](https://github.com/jarjk/cgol-tui-rs) - Conway's Game of Life viewer with a TUI in Rust.
 - [CHAOS RPG](https://github.com/Mattbusel/chaos-rpg) - A roguelike where every hit, heal and loot drop is decided by chaining real math (Lorenz attractor, Mandelbrot set, Collatz) instead of a random number.
@@ -995,13 +997,17 @@ Resumable Google Drive terminal browser and rclone mount.
 - [crosstui](https://github.com/matrixfrog/crossword) - Terminal-based crossword puzzle player.
 - [DEADLINE](https://github.com/pinkpixel-dev/deadline) - A haunted late-90s BBS text adventure for your terminal.
 - [Dealve](https://github.com/kurama/dealve-tui) - Browse game deals across Steam, GOG, Humble Bundle, Epic Games, and more from your terminal.
+- [emux](https://github.com/cris-01000011/emux) - Emulator frontend.
 - [enimtui](https://codeberg.org/tranzystorekk/enimtui) - Terminal-based minesweeper knockoff.
 - [fishtanks](https://github.com/daniel-retamal/fishtanks) - An ASCII aquarium for the terminal. Go fishing, dungeon crawling, or gamble away.
 - [flip7](https://github.com/ilyichv/flip7) - Terminal-based Flip7 game.
+- [gameboy](https://github.com/raphamorim/gameboy) - Game Boy emulator that runs in the terminal, web, and desktop.
 - [gitlogue](https://github.com/unhappychoice/gitlogue) - A TUI screensaver that visualizes Git commit history in your terminal.
 - [GitType](https://github.com/unhappychoice/gittype) - A CLI code-typing game that turns your source code into typing challenges.
 - [Inertia](https://github.com/aclfe/inertia) - A 3D physics simulator in your terminal.
+- [lifecycler](https://github.com/cxreiff/lifecycler) - Terminal aquarium built for Bevy Game Jam.
 - [Maze TUI](https://github.com/agl-alexglopez/maze-tui) - Beautiful visualizations of common maze building and graph searching algorithms.
+- [metrocity](https://github.com/Itz-Agasta/metrocity) - Animated pixel-art idle scenes that take over your shell until a keypress.
 - [mlbt](https://github.com/mlb-rs/mlbt) - A tui for the MLB Statcast API. Watch a live game using Gameday, or check scores, standings, and stats.
 - [modder-rs](https://github.com/JayanAXHF/modder-rs) - A practical TUI to manage and install mods for Minecraft.
 - [oXySol](https://github.com/beoArcha/oXyFlow.Solitaire) - A solitaire collection with Klondike, Spider, FreeCell, Pyramid and more, playable by keyboard or mouse.
@@ -1010,6 +1016,8 @@ Resumable Google Drive terminal browser and rclone mount.
 - [poketex](https://github.com/ckaznable/poketex) - Simple Pokedex based on TUI.
 - [private_poker](https://github.com/theOGognf/private_poker) - A poker library, server, client, and TUI.
 - [Rebels in the sky](https://github.com/ricott1/rebels-in-the-sky) - P2P terminal game about spacepirates playing basketball across the galaxy.
+- [rotomdex](https://github.com/zdragg/rotomdex) - Pokédex with sprites.
+- [Setrixtui](https://github.com/Mjoyufull/Setrixtui) - Tetris-style falling sand game.
 - [sharad-ratatui](https://github.com/ProHaller/sharad_ratatui) - A text-based Shadowrun role-playing game.
 - [Snake](https://github.com/kriskw1999/ratatui-snake) - Simple terminal based snake game.
 - [ssHattrick](https://github.com/ricott1/sshattrick) - A multiplayer terminal version of the Hattrick football-management game, playable over SSH.
@@ -1019,6 +1027,7 @@ Resumable Google Drive terminal browser and rclone mount.
 - [termfarm](https://github.com/indium114/termfarm) - A simple idle farming game.
 - [terminal.pong](https://github.com/IshmamR/terminal.pong) - Terminal based ping pong game.
 - [tetris-tui](https://github.com/Axyl1410/tetris-tui) - Terminal Tetris following the Tetris Guideline.
+- [texaform](https://github.com/JoshuaPostel/texaform) - Factory game automated by your own code.
 - [Thardians](https://gitlab.com/thustle/thardians-rs) - Space Invaders for the terminal.
 - [theattyr](https://github.com/orhun/theattyr) - A terminal theater for playing VT100 text art and animations.
 - [tic-tac-toe](https://github.com/thomas-mauran/tic-tac-toe) - Terminal-based tic tac toe game.
