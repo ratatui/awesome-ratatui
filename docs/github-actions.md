@@ -1,7 +1,7 @@
 # GitHub Actions maintenance
 
 This repo locks every GitHub Action its workflows use, so CI runs only the exact commits recorded
-in the repo. It also checks the workflows with [jactionlint](https://jactionlint.jdx.dev).
+in the repo. It also checks the workflows with [arbitre](https://arbitre.jdx.dev).
 [mise](https://mise.jdx.dev) installs that and the other tools that check the repo at locked
 versions. This guide covers what that means, and what to do when you change a workflow, review a
 Renovate PR, or see one of these checks fail.
@@ -33,12 +33,12 @@ any of them failed, was cancelled, or was skipped. To make a new job block merge
 The `lockfile` job runs `gh-actions-lock --verify`. It fails when the lockfile doesn't match the
 workflows, or when a locked commit no longer checks out upstream.
 
-The `workflows` job runs jactionlint. It finds mistakes, such as a wrong input or a broken
+The `workflows` job runs arbitre. It finds mistakes, such as a wrong input or a broken
 expression, and security problems, such as script injection or a token with too many permissions.
 It also runs [shellcheck](https://www.shellcheck.net) on the scripts in `run:` steps. It covers
 what [actionlint](https://github.com/rhysd/actionlint) and [zizmor](https://docs.zizmor.sh) check,
-so the repo doesn't run those as well. jactionlint's
-[comparison with zizmor](https://jactionlint.jdx.dev/zizmor-parity) lists the differences.
+so the repo doesn't run those as well. arbitre's
+[comparison with zizmor](https://arbitre.jdx.dev/zizmor-parity) lists the differences.
 
 ## Setup
 
@@ -110,7 +110,7 @@ a maintainer. Before merging one, check:
 ### The workflows check failed
 
 The findings appear as annotations on the PR. Each one ends with the ID of its rule. To see why the
-rule exists and how to fix it, run `mise exec -- jactionlint --explain <rule>`. Some findings have
+rule exists and how to fix it, run `mise exec -- arbitre --explain <rule>`. Some findings have
 an automatic fix: preview it with `--diff` and apply it with `--fix`.
 
 If a finding doesn't apply, ignore it on that line only, and say why:
@@ -120,7 +120,7 @@ If a finding doesn't apply, ignore it on that line only, and say why:
   # zizmor: ignore[<rule>]
 ```
 
-jactionlint reads zizmor's ignore comments, so this also works for people with zizmor in their editor.
+arbitre reads zizmor's ignore comments, so this also works for people with zizmor in their editor.
 
 The only one ignored today is `dangerous-triggers` in `new-entries.yml`. The comment at the top of
 that file explains why it needs `pull_request_target` and what keeps it safe. Read it before
@@ -160,8 +160,8 @@ git checkout origin/HEAD -- .github/workflows/actions.lock     # git
 
 ## More
 
-- [jactionlint rules](https://jactionlint.jdx.dev/rules) and
-  [how to ignore a finding](https://jactionlint.jdx.dev/ignore)
+- [arbitre rules](https://arbitre.jdx.dev/rules) and
+  [how to ignore a finding](https://arbitre.jdx.dev/ignore)
 - [mise.lock](https://mise.jdx.dev/dev-tools/mise-lock.html)
 - [gh-actions-lock](https://github.com/github/gh-actions-lock) and its
   [troubleshooting guide](https://github.com/github/gh-actions-lock/blob/main/docs/troubleshooting.md)

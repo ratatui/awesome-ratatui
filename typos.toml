@@ -7,4 +7,4 @@ tage = "tage"
 mirro = "mirro"     # mirro-rs
 serie = "serie"
 reviewr = "reviewr"   # herdr-reviewr
-arbitre = "arbitre"   # the new name of jactionlint
+arbitre = "arbitre"   # workflow linter
