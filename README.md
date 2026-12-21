@@ -18,6 +18,10 @@ Here you will find a list of TUI crates and applications that are made for or us
 - [📦 Libraries](#-libraries)
   - [🏗️ Frameworks](#%EF%B8%8F-frameworks)
   - [🧩 Widgets](#-widgets)
+    - [Input, Navigation, and Layout](#input-navigation-and-layout)
+    - [Charts and Data Display](#charts-and-data-display)
+    - [Text, Images, and Terminals](#text-images-and-terminals)
+    - [Effects, Feedback, and Overlays](#effects-feedback-and-overlays)
   - [🔧 Utilities](#-utilities)
   - [🔗 Bindings](#-bindings)
 - [💻 Apps](#-apps)
@@ -89,60 +93,85 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 ### 🧩 Widgets
 
-- [boxmaid](https://crates.io/crates/boxmaid) - Renders Mermaid diagrams as Unicode or ASCII text with themed, scrollable Ratatui widgets.
-- [edtui](https://github.com/preiter93/edtui) - A Vim-inspired terminal editor.
-- [hyperrat](https://crates.io/crates/hyperrat) - Clickable terminal links.
-- [malevich](https://crates.io/crates/malevich) - A plotting widget: line, scatter, bar, histogram, heatmap, box plot, violin, and more, with automatic axes and millions of points.
+#### Input, Navigation, and Layout
+
+- [nucleo-picker](https://github.com/autobib/nucleo-picker) - A performant, Unicode-aware fuzzy picker.
 - [rat-widget](https://crates.io/crates/rat-widget) - Widgets for data-input (text-input, date- and number-input, text-area, checkbox, choice, radiobutton, slider, calendar), structural widgets (view, split, tabbed, multi-page), a table widget for large data-sets, a file-dialog, a menubar+sub-menus, a status-bar and some more. With builtin crossterm event-handling and focus-handling.
-- [Ratagrid](https://crates.io/crates/ratagrid) - A typed data grid with sorting, search, selection, column resizing, and client or external pagination.
 - [ratatui-cheese](https://crates.io/crates/ratatui-cheese) - Bubbletea-inspired widgets, including spinner, help, tree, paginator, and list.
-- [ratatui-code-editor](https://github.com/vipmax/ratatui-code-editor) - A code editor with syntax highlighting powered by tree-sitter.
 - [ratatui-comfy-tabs](https://crates.io/crates/ratatui-comfy-tabs) - A feature-rich tab navigation for TUI. Highly customizable.
-- [ratatui-comfy-toaster](https://crates.io/crates/ratatui-comfy-toaster) - An advanced toast-notification engine for terminal UI applications.
 - [ratatui-explorer](https://github.com/tatounee/ratatui-explorer) - A simple file-explorer library.
 - [ratatui-form](https://github.com/DavidLiedle/ratatui-form) - A form library.
+- [ratatui-hypertile](https://github.com/nikolic-milos/ratatui-hypertile) - Hyprland-inspired binary space partition tiling.
+- [ratcn](https://crates.io/crates/ratcn) - Copyable, themeable tables, dialogs, and form controls with keyboard and mouse input.
+- [ratiform](https://crates.io/crates/ratiform) - A stateful form widget with typed field identifiers, so your data model stays your own, not the library's.
+- [rustubble](https://crates.io/crates/rustubble) - A collection of ready-made components.
+- [scm-record](https://crates.io/crates/scm-record) - A component for interactively selecting changes to include in a commit.
+- [tui-additions](https://crates.io/crates/tui-additions) - Additions to the rust tui crate.
+- [tui-checkbox](https://crates.io/crates/tui-checkbox) - A customizable checkbox.
+- [tui-dialog](https://crates.io/crates/tui-dialog) - A widget for entering a single line of text in a dialog.
+- [tui-input](https://crates.io/crates/tui-input) - A headless input library for TUI apps.
+- [tui-menu](https://github.com/shuoli84/tui-menu) - A menu component.
+- [tui-prompts](https://crates.io/crates/tui-prompts) - A library for building interactive prompts.
+- [tui-scrollbar](https://crates.io/crates/tui-scrollbar) - A scrollbar widget for Ratatui.
+- [tui-scrollview](https://crates.io/crates/tui-scrollview) - A container that provides a scrolling view at a larger area.
+- [tui-slider](https://crates.io/crates/tui-slider) - A highly customizable slider widget for both horizontal and vertical orientations.
+- [tui-tabs](https://crates.io/crates/tui-tabs) - A tab navigation widget with individually bordered boxes and rounded corners.
+- [tui-tree-widget](https://crates.io/crates/tui-tree-widget) - A tree view.
+- [tui-widget-list](https://crates.io/crates/tui-widget-list) - A versatile list implementation.
+- [tui-widgets](https://crates.io/crates/tui-widgets) - A collection of useful widgets.
+
+#### Charts and Data Display
+
+- [malevich](https://crates.io/crates/malevich) - A plotting widget: line, scatter, bar, histogram, heatmap, box plot, violin, and more, with automatic axes and millions of points.
+- [plotters-ratatui-backend](https://github.com/SOF3/plotters-ratatui-backend) - Draws plotters charts in a Ratatui widget.
+- [rataflow](https://crates.io/crates/rataflow) - Interactive node-based graph editor widgets.
+- [Ratagrid](https://crates.io/crates/ratagrid) - A typed data grid with sorting, search, selection, column resizing, and client or external pagination.
+- [ratatui-3d](https://crates.io/crates/ratatui-3d) - A 3D software renderer.
+- [ratatui-braille-bar](https://crates.io/crates/ratatui-braille-bar) - Braille-style progress bars.
 - [ratatui-fretboard](https://crates.io/crates/ratatui-fretboard) - Displays musical note positions on a fretboard.
-- [ratatui-image](https://crates.io/crates/ratatui-image) - Displays images using Sixel graphics or Unicode half-blocks.
-- [ratatui-markdown](https://github.com/celestia-island/ratatui-markdown) - A Rust library providing markdown rendering, Mermaid diagrams, syntax highlighting, collapsible JSON/TOML tree views, and a rich hybrid scroll system.
-- [ratatui-splash-screen](https://github.com/orhun/ratatui-splash-screen) - Turns any image into a splash screen.
 - [ratatui-stacked-bar](https://github.com/zeqianli/ratatui-stacked-bar) - A stacked area chart.
-- [ratatui-textarea](https://crates.io/crates/ratatui-textarea) - A simple yet powerful editor; fork of [tui-textarea](https://crates.io/crates/tui-textarea).
-- [ratatui-toaster](https://crates.io/crates/ratatui-toaster) - An extremely lightweight toast engine.
 - [ratatui-tournament](https://github.com/philipgreat/ratatui-tournament) - A widget for rendering single-elimination tournament brackets in the terminal.
 - [ratatui-widgettable](https://crates.io/crates/ratatui-widgettable) - A table widget whose cells can contain arbitrary widgets.
 - [ratatui-wireframe](https://crates.io/crates/ratatui-wireframe) - A widget for rendering and rotating 3D wireframe models.
-- [ratcn](https://crates.io/crates/ratcn) - Copyable, themeable tables, dialogs, and form controls with keyboard and mouse input.
-- [ratiform](https://crates.io/crates/ratiform) - A stateful form widget with typed field identifiers, so your data model stays your own, not the library's.
-- [term-rustdoc](https://github.com/zjp-CN/term-rustdoc) - A TUI for Rust docs that aims to improve the UX on tree view and generic code.
-- [throbber-widgets-tui](https://crates.io/crates/throbber-widgets-tui) - A widget that displays throbber.
-- [tui-additions](https://crates.io/crates/tui-additions) - Additions to the rust tui crate.
 - [tui-bar-graph](https://crates.io/crates/tui-bar-graph) - A bar graph widget for Ratatui.
-- [tui-big-text](https://crates.io/crates/tui-big-text) - Displays big text using the `font8x8` crate.
-- [tui-box-text](https://crates.io/crates/tui-box-text) - Displays text surrounded by a box.
+- [tui-candlestick-chart](https://github.com/codingskynet/tui-candlestick-chart) - A candlestick chart widget.
 - [tui-cards](https://crates.io/crates/tui-cards) - Widgets for displaying cards.
 - [tui-equalizer](https://crates.io/crates/tui-equalizer) - An equalizer widget for Ratatui.
-- [tui-checkbox](https://crates.io/crates/tui-checkbox) - A customizable checkbox.
-- [tui-dialog](https://crates.io/crates/tui-dialog) - A widget for entering a single line of text in a dialog.
 - [tui-globe](https://github.com/d10n/tui-globe) - A 3D globe widget rendered in the terminal with Braille characters.
-- [tui-input](https://crates.io/crates/tui-input) - A headless input library for TUI apps.
-- [tui-logger](https://crates.io/crates/tui-logger) - A logger with a smart log viewer.
-- [tui-menu](https://github.com/shuoli84/tui-menu) - A menu component.
 - [tui-nodes](https://crates.io/crates/tui-nodes) - Visualize node graphs.
-- [tui-overlay](https://crates.io/crates/tui-overlay) - A composable overlay widget with drawers, modals, popovers, and toasts from a single configurable primitive.
 - [tui-piechart](https://crates.io/crates/tui-piechart) - A configurable, colorful piechart widget that comes in standard and high resolution.
-- [tui-popup](https://crates.io/crates/tui-popup) - A popup component.
-- [tui-prompts](https://crates.io/crates/tui-prompts) - A library for building interactive prompts.
+
+#### Text, Images, and Terminals
+
+- [boxmaid](https://crates.io/crates/boxmaid) - Renders Mermaid diagrams as Unicode or ASCII text with themed, scrollable Ratatui widgets.
+- [edtui](https://github.com/preiter93/edtui) - A Vim-inspired terminal editor.
+- [hyperrat](https://crates.io/crates/hyperrat) - Clickable terminal links.
+- [ratatui-binary-data-widget](https://github.com/EdJoPaTo/ratatui-binary-data-widget) - A hex-style binary data viewer.
+- [ratatui-code-editor](https://github.com/vipmax/ratatui-code-editor) - A code editor with syntax highlighting powered by tree-sitter.
+- [ratatui-image](https://crates.io/crates/ratatui-image) - Displays images using Sixel graphics or Unicode half-blocks.
+- [ratatui-markdown](https://github.com/celestia-island/ratatui-markdown) - A Rust library providing markdown rendering, Mermaid diagrams, syntax highlighting, collapsible JSON/TOML tree views, and a rich hybrid scroll system.
+- [ratatui-textarea](https://crates.io/crates/ratatui-textarea) - A simple yet powerful editor; fork of [tui-textarea](https://crates.io/crates/tui-textarea).
+- [term-rustdoc](https://github.com/zjp-CN/term-rustdoc) - A TUI for Rust docs that aims to improve the UX on tree view and generic code.
+- [tui-big-text](https://crates.io/crates/tui-big-text) - Displays big text using the `font8x8` crate.
+- [tui-box-text](https://crates.io/crates/tui-box-text) - Displays text surrounded by a box.
+- [tui-logger](https://crates.io/crates/tui-logger) - A logger with a smart log viewer.
 - [tui-qrcode](https://crates.io/crates/tui-qrcode) - A QR code widget for Ratatui.
+- [tui-term](https://crates.io/crates/tui-term) - Embeds interactive terminal sessions.
+
+#### Effects, Feedback, and Overlays
+
+- [ratatui-comfy-toaster](https://crates.io/crates/ratatui-comfy-toaster) - An advanced toast-notification engine for terminal UI applications.
+- [ratatui-splash-screen](https://github.com/orhun/ratatui-splash-screen) - Turns any image into a splash screen.
+- [ratatui-toaster](https://crates.io/crates/ratatui-toaster) - An extremely lightweight toast engine.
+- [throbber-widgets-tui](https://crates.io/crates/throbber-widgets-tui) - A widget that displays throbber.
+- [tui-confirm-dialog](https://crates.io/crates/tui_confirm_dialog) - A confirmation dialog popup with selectable buttons.
+- [tui-overlay](https://crates.io/crates/tui-overlay) - A composable overlay widget with drawers, modals, popovers, and toasts from a single configurable primitive.
+- [tui-popup](https://crates.io/crates/tui-popup) - A popup component.
 - [tui-rain](https://github.com/levilutz/tui-rain) - A widget to generate various rain effects.
-- [tui-scrollbar](https://crates.io/crates/tui-scrollbar) - A scrollbar widget for Ratatui.
-- [tui-scrollview](https://crates.io/crates/tui-scrollview) - A container that provides a scrolling view at a larger area.
+- [tui-shader](https://crates.io/crates/tui-shader) - A widget that computes styles at runtime using GPU shaders.
 - [tui-shimmer](https://github.com/vinhnx/tui-shimmer) - A shimmer text effect.
 - [tui-skeleton](https://crates.io/crates/tui-skeleton) - A library of placeholder widgets that pulse, sweep, or shimmer while your content loads.
-- [tui-slider](https://crates.io/crates/tui-slider) - A highly customizable slider widget for both horizontal and vertical orientations.
-- [tui-tabs](https://crates.io/crates/tui-tabs) - A tab navigation widget with individually bordered boxes and rounded corners.
-- [tui-term](https://crates.io/crates/tui-term) - Embeds interactive terminal sessions.
-- [tui-tree-widget](https://crates.io/crates/tui-tree-widget) - A tree view.
-- [tui-widget-list](https://crates.io/crates/tui-widget-list) - A versatile list implementation.
+- [tui-spinner](https://github.com/sorinirimies/tui-spinner) - Customizable spinner widgets with linear, braille ring, bar, and glyph styles.
 
 ### 🔧 Utilities
 
