@@ -13,8 +13,8 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
-# mise installs tools at the versions locked in mise.lock. Run `mise run check` for the same
-# checks locally. See docs/github-actions.md.
+# mise installs tools at the versions locked in .config/mise.lock. Run `mise run check` for the
+# same checks locally. See docs/github-actions.md.
 jobs:
   awesome-lint:
     name: Check awesome list

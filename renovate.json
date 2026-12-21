@@ -28,7 +28,7 @@
   ],
   "customManagers": [
     {
-      "description": "Keep ghActionsLock at the same version as gh-actions-lock in mise.toml",
+      "description": "Keep ghActionsLock at the same version as gh-actions-lock in .config/mise.toml",
       "customType": "regex",
       "managerFilePatterns": ["/^renovate\\.json$/"],
       "matchStrings": ["\"ghActionsLock\": \"(?<currentValue>v[^\"]+)\""],

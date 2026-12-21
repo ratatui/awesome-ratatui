@@ -19,7 +19,7 @@ The lockfile doesn't cover:
   SHA with a `# vX.Y.Z` comment.
 - container images. Pin those by `@sha256:` digest.
 - anything an action downloads while it runs. The exception is the tools that `jdx/mise-action`
-  installs, which `mise.lock` covers.
+  installs, which `.config/mise.lock` covers.
 - packages that a script downloads, such as `npx awesome-lint`.
 - the runner image.
 
@@ -54,8 +54,8 @@ mise trust
 mise install
 ```
 
-`mise.toml` sets `locked = true`, so mise installs these tools only as `mise.lock` records them. CI
-does the same.
+`.config/mise.toml` sets `locked = true`, so mise installs these tools only as `.config/mise.lock`
+records them. CI does the same.
 
 `gh-actions-lock` uses your GitHub login, so run `gh auth login` if you haven't. The new entries
 check also needs [Rust](https://rustup.rs), and awesome-lint needs [Node.js](https://nodejs.org).
@@ -89,25 +89,25 @@ minute, and only the daily link check has a longer limit.
 
 Renovate normally does this. To do it by hand:
 
-1. Edit the version in `mise.toml`.
-2. Run `mise lock`. It updates `mise.lock` for every platform, not only yours.
+1. Edit the version in `.config/mise.toml`.
+2. Run `mise lock`. It updates `.config/mise.lock` for every platform, not only yours.
 3. Run `mise install` and `mise run check`, as a new version can add checks.
-4. Commit `mise.toml` and `mise.lock` together.
+4. Commit `.config/mise.toml` and `.config/mise.lock` together.
 
 For `gh-actions-lock`, also change `ghActionsLock` in `renovate.json`. Renovate uses that version to
 update `actions.lock`, and a different version may write a different file.
 
 ### Review a Renovate PR
 
-Renovate updates the workflow and `actions.lock` in the same PR, and `mise.toml` and `mise.lock` in
-another. It merges minor and patch updates by itself once checks pass, and leaves major updates for
-a maintainer. Before merging one, check:
+Renovate updates the workflow and `actions.lock` in the same PR, and `.config/mise.toml` and
+`.config/mise.lock` in another. It merges minor and patch updates by itself once checks pass, and
+leaves major updates for a maintainer. Before merging one, check:
 
 - the release notes for the new version.
 - that only the commit for the action being bumped changed in `actions.lock`.
 - that `owner_id` and `repo_id` didn't change. If they did, the repository behind that name is a
   different one, so investigate before merging.
-- that in `mise.lock`, only the tool being bumped changed, and that its `url`, `backend` and
+- that in `.config/mise.lock`, only the tool being bumped changed, and that its `url`, `backend` and
   `signer` still point at the same project.
 
 ### The workflows check failed
@@ -147,7 +147,7 @@ Warnings such as `ref-moved` don't fail the check.
 
 ## Never
 
-- Edit `actions.lock` or `mise.lock` by hand.
+- Edit `actions.lock` or `.config/mise.lock` by hand.
 - Delete either one to make an error go away. Regenerating it from scratch accepts whatever is
   upstream today, and the record of what you reviewed is lost.
 - Run `--accept-moved` in CI or a script. Run it only after a person has checked why the commit
