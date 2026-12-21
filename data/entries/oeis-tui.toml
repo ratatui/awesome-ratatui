@@ -1,0 +1,4 @@
+name = "oeis-tui"
+url = "https://github.com/hako/oeis-tui"
+section = "science-math-and-exploration"
+description = "A TUI and CLI for browsing the On-Line Encyclopedia of Integer Sequences (OEIS) in the terminal."

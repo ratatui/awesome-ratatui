@@ -1,0 +1,4 @@
+name = "tui-rain"
+url = "https://github.com/levilutz/tui-rain"
+section = "effects-feedback-and-overlays"
+description = "A widget to generate various rain effects."

@@ -1,0 +1,4 @@
+name = "leetrs"
+url = "https://github.com/shadowmkj/leetrs"
+section = "reading-and-learning"
+description = "A TUI for browsing, testing, and submitting LeetCode problems directly from your terminal."

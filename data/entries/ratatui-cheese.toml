@@ -1,0 +1,4 @@
+name = "ratatui-cheese"
+url = "https://crates.io/crates/ratatui-cheese"
+section = "input-navigation-and-layout"
+description = "Bubbletea-inspired widgets, including spinner, help, tree, paginator, and list."

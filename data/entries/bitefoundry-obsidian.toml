@@ -1,0 +1,4 @@
+name = "bitefoundry-obsidian"
+url = "https://github.com/BiteFoundry/obsidian"
+section = "notes-and-journaling"
+description = "Local-first Obsidian vault TUI, CLI, HTTP API, and MCP server with an interactive Braille knowledge graph and SQLite FTS5 search."

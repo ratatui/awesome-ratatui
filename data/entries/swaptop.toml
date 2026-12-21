@@ -1,0 +1,4 @@
+name = "swaptop"
+url = "https://github.com/luis-ota/swaptop"
+section = "monitoring-diagnostics-and-logs"
+description = "Swap usage monitor."

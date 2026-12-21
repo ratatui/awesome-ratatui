@@ -1,0 +1,4 @@
+name = "hwatch"
+url = "https://github.com/blacknon/hwatch"
+section = "terminal-workflow"
+description = "Alternative watch command with command history and diffs."

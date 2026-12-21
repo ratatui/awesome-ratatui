@@ -1,0 +1,4 @@
+name = "blendr"
+url = "https://github.com/dmtrKovalenko/blendr"
+section = "hardware-and-embedded"
+description = "A terminal UI for browsing, connecting to, and inspecting Bluetooth Low Energy devices."

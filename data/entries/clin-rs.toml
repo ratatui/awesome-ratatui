@@ -1,0 +1,4 @@
+name = "clin-rs"
+url = "https://github.com/reekta92/clin-rs"
+section = "notes-and-journaling"
+description = "Feature-packed note manager inspired by Obsidian."

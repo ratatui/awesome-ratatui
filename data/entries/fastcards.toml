@@ -1,0 +1,4 @@
+name = "fastcards"
+url = "https://github.com/indium114/fastcards"
+section = "reading-and-learning"
+description = "A CLI spaced-repetition flashcard study tool."

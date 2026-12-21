@@ -1,0 +1,4 @@
+name = "tui-react"
+url = "https://crates.io/crates/tui-react"
+section = "frameworks"
+description = "TUI widgets using a react-like paradigm."

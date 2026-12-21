@@ -1,0 +1,4 @@
+name = "ComfyGit"
+url = "https://github.com/comfy-home/ComfyGit"
+section = "source-control-and-collaboration"
+description = "All-In-One: Centralised multi-project management, Changelog generator, Version bumper & CLI tool introducing a new ComfyGitFlow."

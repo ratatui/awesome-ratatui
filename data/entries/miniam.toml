@@ -1,0 +1,4 @@
+name = "miniam"
+url = "https://github.com/Wian1977/miniam"
+section = "players-and-streaming-clients"
+description = "Apple Music in the terminal with true-color album art and a live spectrum that follows each frequency band."

@@ -1,0 +1,4 @@
+name = "Rex"
+url = "https://github.com/TheRustyPickle/Rex"
+section = "finance-and-markets"
+description = "A TUI for managing Incomes and Expenses."

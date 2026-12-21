@@ -1,0 +1,4 @@
+name = "ratatui-3d"
+url = "https://crates.io/crates/ratatui-3d"
+section = "charts-and-data-display"
+description = "A 3D software renderer."

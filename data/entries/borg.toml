@@ -1,0 +1,4 @@
+name = "Borg"
+url = "https://github.com/adelphidata/borg"
+section = "assistants-chat-and-models"
+description = "A security-first personal AI assistant with a Ratatui chat TUI, long-term memory, scheduled tasks, and a self-healing daemon."

@@ -1,0 +1,4 @@
+name = "helius-finance-tracker"
+url = "https://github.com/Helius-Finance/helius-finance-tracker"
+section = "finance-and-markets"
+description = "Local-first finance tracker with budgets and recurring items."

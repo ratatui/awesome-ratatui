@@ -1,0 +1,4 @@
+name = "alman"
+url = "https://github.com/vaibhav-mattoo/alman"
+section = "terminal-workflow"
+description = "Smart alias manager for shell aliases."

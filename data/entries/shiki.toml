@@ -1,0 +1,4 @@
+name = "shiki"
+url = "https://github.com/sazardev/shiki"
+section = "notes-and-journaling"
+description = "Yazi-style note-taking app with git-backed notebooks."

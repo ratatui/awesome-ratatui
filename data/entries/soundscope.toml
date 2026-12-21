@@ -1,0 +1,4 @@
+name = "soundscope"
+url = "https://github.com/bananaofhappiness/soundscope"
+section = "audio-tools-and-production"
+description = "Real-time analysis of audio files, system audio, and microphone input."

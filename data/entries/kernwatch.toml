@@ -1,0 +1,4 @@
+name = "kernwatch"
+url = "https://github.com/matthart1983/kernwatch"
+section = "monitoring-diagnostics-and-logs"
+description = "Linux kernel diagnostics for scheduling and memory."

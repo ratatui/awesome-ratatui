@@ -1,0 +1,4 @@
+name = "kbt"
+url = "https://github.com/bloznelis/kbt"
+section = "terminal-workflow"
+description = "Keyboard tester in terminal."

@@ -1,0 +1,4 @@
+name = "Chess-tui"
+url = "https://github.com/thomas-mauran/chess-tui"
+section = "games-and-entertainment"
+description = "Terminal-based Chess game."

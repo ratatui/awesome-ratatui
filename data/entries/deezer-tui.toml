@@ -1,0 +1,4 @@
+name = "deezer-tui"
+url = "https://github.com/Tatayoyoh/deezer-tui"
+section = "players-and-streaming-clients"
+description = "Deezer music TUI with included background player."

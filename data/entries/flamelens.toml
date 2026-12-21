@@ -1,0 +1,4 @@
+name = "flamelens"
+url = "https://github.com/YS-L/flamelens"
+section = "build-packages-and-debugging"
+description = "Flamegraph viewer."

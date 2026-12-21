@@ -1,0 +1,4 @@
+name = "dfdisk"
+url = "https://github.com/tylerstyle/dfdisk"
+section = "os-storage-and-package-management"
+description = "Modern forensic disk imaging, damaged media rescue and evidence management."

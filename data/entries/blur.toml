@@ -1,0 +1,4 @@
+name = "blur"
+url = "https://github.com/castlesp5/blur"
+section = "code-search-editing-and-review"
+description = "A Vim-inspired terminal text editor written in Rust."

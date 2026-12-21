@@ -1,0 +1,4 @@
+name = "tui-scrollview"
+url = "https://crates.io/crates/tui-scrollview"
+section = "input-navigation-and-layout"
+description = "A container that provides a scrolling view at a larger area."

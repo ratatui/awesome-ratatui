@@ -1,0 +1,4 @@
+name = "nostui"
+url = "https://github.com/akiomik/nostui"
+section = "communications-and-social"
+description = "A TUI client for Nostr."

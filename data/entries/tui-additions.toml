@@ -1,0 +1,4 @@
+name = "tui-additions"
+url = "https://crates.io/crates/tui-additions"
+section = "input-navigation-and-layout"
+description = "Additions to the rust tui crate."

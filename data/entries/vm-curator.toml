@@ -1,0 +1,4 @@
+name = "vm-curator"
+url = "https://github.com/mroboff/vm-curator"
+section = "containers-and-orchestration"
+description = "Build and manage QEMU/KVM virtual machines."

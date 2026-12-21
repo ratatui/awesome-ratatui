@@ -1,0 +1,4 @@
+name = "zonetimeline-tui"
+url = "https://github.com/findyourexit/zonetimeline-tui"
+section = "focus-habits-and-time"
+description = "Visual time zone comparison with live timeline ribbons, working-hours overlap, and a world map view."

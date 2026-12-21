@@ -1,0 +1,4 @@
+name = "otree"
+url = "https://github.com/fioncat/otree"
+section = "files-data-and-documents"
+description = "A command line tool to view objects (JSON/YAML/TOML) in TUI tree widget."

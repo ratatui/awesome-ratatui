@@ -1,0 +1,4 @@
+name = "impala"
+url = "https://github.com/pythops/impala"
+section = "network-operations-and-infrastructure"
+description = "TUI for managing wifi on Linux."

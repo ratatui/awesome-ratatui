@@ -1,0 +1,4 @@
+name = "rvIRC"
+url = "https://github.com/KaraZajac/rvIRC"
+section = "communications-and-social"
+description = "A TUI client for IRC."

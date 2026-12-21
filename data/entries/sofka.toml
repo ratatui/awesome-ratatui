@@ -1,0 +1,4 @@
+name = "sofka"
+url = "https://github.com/nklmilojevic/sofka"
+section = "containers-and-orchestration"
+description = "Async Kubernetes TUI built on kube-rs."

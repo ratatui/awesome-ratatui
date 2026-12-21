@@ -1,0 +1,4 @@
+name = "v4l-tui"
+url = "https://github.com/sermuns/v4l-tui"
+section = "hardware-and-embedded"
+description = "Configure webcams on Linux via Video4Linux. TUI alternative to `v4l2-ctl`."

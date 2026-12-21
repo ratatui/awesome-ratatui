@@ -1,0 +1,4 @@
+name = "ratatui-textarea"
+url = "https://crates.io/crates/ratatui-textarea"
+section = "text-images-and-terminals"
+description = "A simple yet powerful editor; fork of [tui-textarea](https://crates.io/crates/tui-textarea)."

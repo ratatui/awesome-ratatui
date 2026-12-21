@@ -1,0 +1,4 @@
+name = "isw"
+url = "https://gitlab.com/thom-cameron/isw"
+section = "focus-habits-and-time"
+description = "A simple terminal stopwatch application for pomodoro etc."

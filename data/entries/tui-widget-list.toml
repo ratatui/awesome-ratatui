@@ -1,0 +1,4 @@
+name = "tui-widget-list"
+url = "https://crates.io/crates/tui-widget-list"
+section = "input-navigation-and-layout"
+description = "A versatile list implementation."

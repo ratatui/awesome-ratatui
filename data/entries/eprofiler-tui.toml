@@ -1,0 +1,4 @@
+name = "eprofiler-tui"
+url = "https://github.com/rogercoll/eprofiler-tui"
+section = "monitoring-diagnostics-and-logs"
+description = "eBPF profiler flamegraph viewer."

@@ -1,0 +1,4 @@
+name = "tts-tui"
+url = "https://github.com/lesleyrs/tts-tui"
+section = "reading-and-learning"
+description = "Text to speech app that reads from clipboard."

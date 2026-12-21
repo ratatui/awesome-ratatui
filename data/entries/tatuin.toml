@@ -1,0 +1,4 @@
+name = "tatuin"
+url = "https://github.com/panter-dsd/tatuin"
+section = "tasks-projects-and-calendars"
+description = "A terminal task manager that aggregates tasks from multiple providers."

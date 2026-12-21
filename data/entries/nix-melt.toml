@@ -1,0 +1,4 @@
+name = "nix-melt"
+url = "https://github.com/nix-community/nix-melt"
+section = "files-data-and-documents"
+description = "Ranger-like viewer for Nix flake.lock files."

@@ -1,0 +1,4 @@
+name = "cargo-thesaurust"
+url = "https://github.com/quietpigeon/cargo-thesaurust"
+section = "reading-and-learning"
+description = "A terminal-based dictionary app."

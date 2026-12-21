@@ -1,0 +1,4 @@
+name = "tegratop"
+url = "https://github.com/pythops/tegratop"
+section = "hardware-and-embedded"
+description = "TUI monitoring tool (top like) for Nvidia jetson boards."

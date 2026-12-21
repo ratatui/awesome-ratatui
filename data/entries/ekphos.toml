@@ -1,0 +1,4 @@
+name = "ekphos"
+url = "https://github.com/nostacks/ekphos"
+section = "notes-and-journaling"
+description = "Lightweight Markdown research tool inspired by Obsidian."

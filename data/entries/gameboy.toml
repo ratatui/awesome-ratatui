@@ -1,0 +1,4 @@
+name = "gameboy"
+url = "https://github.com/raphamorim/gameboy"
+section = "games-and-entertainment"
+description = "Game Boy emulator that runs in the terminal, web, and desktop."

@@ -1,0 +1,4 @@
+name = "tui-pantry"
+url = "https://crates.io/crates/tui-pantry"
+section = "utilities"
+description = "Component-driven development tool for ratatui widgets, similar to Storybook."

@@ -1,0 +1,4 @@
+name = "mousefood"
+url = "https://github.com/ratatui/mousefood"
+section = "frameworks"
+description = "An embedded-graphics backend for Ratatui."

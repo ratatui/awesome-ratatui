@@ -1,0 +1,4 @@
+name = "Ratagrid"
+url = "https://crates.io/crates/ratagrid"
+section = "charts-and-data-display"
+description = "A typed data grid with sorting, search, selection, column resizing, and client or external pagination."

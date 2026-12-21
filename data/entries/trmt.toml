@@ -1,0 +1,4 @@
+name = "trmt"
+url = "https://github.com/cenonym/trmt"
+section = "science-math-and-exploration"
+description = "2D Turing machine (turmite) simulator."

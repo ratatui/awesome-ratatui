@@ -1,0 +1,4 @@
+name = "Aperture"
+url = "https://github.com/stylebending/Aperture"
+section = "monitoring-diagnostics-and-logs"
+description = "Diagnostic TUI for Windows power users."

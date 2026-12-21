@@ -1,0 +1,4 @@
+name = "tuxedo"
+url = "https://github.com/webstonehq/tuxedo"
+section = "tasks-projects-and-calendars"
+description = "A fast, keyboard-driven terminal UI for todo.txt."

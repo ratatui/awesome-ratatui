@@ -1,0 +1,4 @@
+name = "seqsizzle"
+url = "https://github.com/ChangqingW/SeqSizzle"
+section = "science-math-and-exploration"
+description = "A terminal pager for viewing and searching FASTA and FASTQ DNA sequence files."

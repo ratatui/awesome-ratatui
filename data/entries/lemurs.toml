@@ -1,0 +1,4 @@
+name = "lemurs"
+url = "https://github.com/coastalwhite/lemurs"
+section = "os-storage-and-package-management"
+description = "A customizable TUI login manager for Linux and BSD."

@@ -1,0 +1,4 @@
+name = "termi"
+url = "https://github.com/tuna4ll/termi"
+section = "code-search-editing-and-review"
+description = "A modal terminal code editor."

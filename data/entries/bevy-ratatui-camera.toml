@@ -1,0 +1,4 @@
+name = "bevy_ratatui_camera"
+url = "https://github.com/cxreiff/bevy_ratatui_camera"
+section = "frameworks"
+description = "A bevy plugin for rendering your bevy app to the terminal using ratatui."

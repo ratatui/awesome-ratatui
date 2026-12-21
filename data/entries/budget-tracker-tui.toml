@@ -1,0 +1,4 @@
+name = "budget-tracker-tui"
+url = "https://github.com/Feromond/budget-tracker-tui"
+section = "finance-and-markets"
+description = "A fast, keyboard-driven TUI for tracking expenses, tracking investments, and analyzing your budget with ease."

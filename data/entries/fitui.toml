@@ -1,0 +1,4 @@
+name = "fitui"
+url = "https://github.com/ayanchavand/fitui"
+section = "finance-and-markets"
+description = "A terminal-based personal finance tracker and budgeting with TUI."

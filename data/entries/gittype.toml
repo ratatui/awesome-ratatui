@@ -1,0 +1,4 @@
+name = "GitType"
+url = "https://github.com/unhappychoice/gittype"
+section = "games-and-entertainment"
+description = "A CLI code-typing game that turns your source code into typing challenges."

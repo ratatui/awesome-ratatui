@@ -1,0 +1,4 @@
+name = "sabiql"
+url = "https://github.com/riii111/sabiql"
+section = "databases"
+description = "Fast, driverless, Vim-first database TUI with safe editing and ER diagrams."

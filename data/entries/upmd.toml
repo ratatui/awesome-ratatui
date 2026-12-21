@@ -1,0 +1,4 @@
+name = "upmd"
+url = "https://github.com/rezigned/upmd"
+section = "terminal-workflow"
+description = "Runs tasks and workflows defined in Markdown."

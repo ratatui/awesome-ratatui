@@ -1,0 +1,4 @@
+name = "ratatui-wireframe"
+url = "https://crates.io/crates/ratatui-wireframe"
+section = "charts-and-data-display"
+description = "A widget for rendering and rotating 3D wireframe models."

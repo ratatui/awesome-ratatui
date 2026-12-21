@@ -1,0 +1,4 @@
+name = "bmm"
+url = "https://github.com/dhth/bmm"
+section = "terminal-workflow"
+description = "Bookmark manager for getting to links quickly."

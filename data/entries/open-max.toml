@@ -1,0 +1,4 @@
+name = "Open Max"
+url = "https://github.com/Max17190/open-max"
+section = "coding-agents"
+description = "A minimal, high-performance Rust agent harness that runs in your terminal and can write a tool and call it on its very next step."

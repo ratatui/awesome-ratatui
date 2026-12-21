@@ -1,0 +1,4 @@
+name = "TSHTS"
+url = "https://github.com/SamuelSchlesinger/tshts"
+section = "files-data-and-documents"
+description = "A terminal based spreadsheet application."

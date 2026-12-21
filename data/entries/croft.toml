@@ -1,0 +1,4 @@
+name = "croft"
+url = "https://github.com/vitali87/croft"
+section = "code-search-editing-and-review"
+description = "VS Code-style editor."

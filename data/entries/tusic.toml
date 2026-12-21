@@ -1,0 +1,4 @@
+name = "tusic"
+url = "https://github.com/eminfedar/tusic"
+section = "players-and-streaming-clients"
+description = "Lightweight TUI Music Player. Play from YouTube or ~/Music folder easily."

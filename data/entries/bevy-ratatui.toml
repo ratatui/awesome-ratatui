@@ -1,0 +1,4 @@
+name = "bevy_ratatui"
+url = "https://github.com/ratatui/bevy_ratatui"
+section = "utilities"
+description = "A Rust crate to use Ratatui in a Bevy App."

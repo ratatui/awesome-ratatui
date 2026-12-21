@@ -1,0 +1,4 @@
+name = "claurst"
+url = "https://github.com/Kuberwastaken/claurst"
+section = "coding-agents"
+description = "A Rust coding agent."

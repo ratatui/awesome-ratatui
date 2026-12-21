@@ -1,0 +1,4 @@
+name = "TaskUI"
+url = "https://github.com/thmshmm/taskui"
+section = "build-packages-and-debugging"
+description = "Simple Terminal UI for Task / taskfile.dev."

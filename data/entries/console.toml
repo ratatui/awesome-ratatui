@@ -1,0 +1,4 @@
+name = "console"
+url = "https://github.com/tokio-rs/console"
+section = "build-packages-and-debugging"
+description = "Debugger for async Rust programs built on Tokio."

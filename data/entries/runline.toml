@@ -1,0 +1,4 @@
+name = "runline"
+url = "https://github.com/programmersd21/runline"
+section = "source-control-and-collaboration"
+description = "A keyboard-first terminal client for watching and acting on GitHub Actions runs."

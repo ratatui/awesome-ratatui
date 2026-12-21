@@ -1,0 +1,4 @@
+name = "ratatui-tournament"
+url = "https://github.com/philipgreat/ratatui-tournament"
+section = "charts-and-data-display"
+description = "A widget for rendering single-elimination tournament brackets in the terminal."

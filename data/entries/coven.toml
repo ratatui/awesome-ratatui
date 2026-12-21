@@ -1,0 +1,4 @@
+name = "coven"
+url = "https://github.com/OpenCoven/coven"
+section = "agent-sessions-and-orchestration"
+description = "Local-first runtime and TUI for running Codex, Claude Code, and other coding agents as project-scoped PTY sessions."

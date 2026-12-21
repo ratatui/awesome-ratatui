@@ -1,0 +1,4 @@
+name = "eipi.boo"
+url = "https://github.com/bytehunt/eipi.boo"
+section = "communications-and-social"
+description = "A 2D world of anonymous confession cards served over SSH."

@@ -1,0 +1,4 @@
+name = "rtg"
+url = "https://github.com/bercly0b/rtg"
+section = "communications-and-social"
+description = "Fast, vim-like Telegram TUI client, built on TDLib."

@@ -1,0 +1,4 @@
+name = "tiza"
+url = "https://github.com/luiscarlosjayk/tiza"
+section = "terminal-workflow"
+description = "Draws on top of your terminal to explain and teach."

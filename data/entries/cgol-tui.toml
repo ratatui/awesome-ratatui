@@ -1,0 +1,4 @@
+name = "cgol-tui"
+url = "https://github.com/jarjk/cgol-tui-rs"
+section = "games-and-entertainment"
+description = "Conway's Game of Life viewer with a TUI in Rust."

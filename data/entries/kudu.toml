@@ -1,0 +1,4 @@
+name = "kudu"
+url = "https://github.com/pythops/kudu"
+section = "containers-and-orchestration"
+description = "Create and manage virtual machines on Linux."

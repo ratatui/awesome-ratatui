@@ -1,0 +1,4 @@
+name = "LimitDeck"
+url = "https://github.com/rockythink/limitdeck"
+section = "usage-and-cost-tracking"
+description = "A compact, privacy-safe terminal dashboard for AI coding subscription limits."

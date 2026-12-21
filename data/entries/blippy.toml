@@ -1,0 +1,4 @@
+name = "blippy"
+url = "https://github.com/AksharP5/blippy"
+section = "source-control-and-collaboration"
+description = "A keyboard-first TUI for GitHub issues and pull requests."

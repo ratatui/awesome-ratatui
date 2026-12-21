@@ -1,0 +1,4 @@
+name = "asak"
+url = "https://github.com/chaosprint/asak"
+section = "audio-tools-and-production"
+description = "A cross-platform audio recording/playback CLI tool."

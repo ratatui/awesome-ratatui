@@ -1,0 +1,4 @@
+name = "Serpl"
+url = "https://github.com/yassinebridi/serpl"
+section = "code-search-editing-and-review"
+description = "A simple terminal UI for search and replace, ala VS Code."

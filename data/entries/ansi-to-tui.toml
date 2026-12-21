@@ -1,0 +1,4 @@
+name = "ansi-to-tui"
+url = "https://crates.io/crates/ansi-to-tui"
+section = "utilities"
+description = "A library to convert ansi color coded text into `ratatui::text::Text`."

@@ -1,0 +1,4 @@
+name = "ttymap"
+url = "https://github.com/Kohei-Wada/ttymap"
+section = "science-math-and-exploration"
+description = "Pannable, tiltable 3D world map scriptable with Lua."

@@ -1,0 +1,4 @@
+name = "streamtop"
+url = "https://github.com/Jorji49/streamtop"
+section = "network-operations-and-infrastructure"
+description = "A terminal monitor for live video streams with real-time health checks and metrics."

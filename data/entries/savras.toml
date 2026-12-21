@@ -1,0 +1,4 @@
+name = "savras"
+url = "https://github.com/Marijusaj/savras"
+section = "agent-sessions-and-orchestration"
+description = "A side panel that sees every Claude Code session you have running: which are waiting on you, working, or done, with their PRs and context used."

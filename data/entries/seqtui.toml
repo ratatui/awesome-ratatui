@@ -1,0 +1,4 @@
+name = "SeqTUI"
+url = "https://github.com/ranwez-search/SeqTUI"
+section = "science-math-and-exploration"
+description = "A terminal-based viewer and command-line toolkit for molecular sequences."

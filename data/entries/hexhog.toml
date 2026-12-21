@@ -1,0 +1,4 @@
+name = "hexhog"
+url = "https://github.com/DVDTSB/hexhog"
+section = "files-data-and-documents"
+description = "TUI Hex Editor/Viewer."

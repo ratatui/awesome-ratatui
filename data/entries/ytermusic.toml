@@ -1,0 +1,4 @@
+name = "ytermusic"
+url = "https://github.com/ccgauche/ytermusic"
+section = "players-and-streaming-clients"
+description = "A YouTube Music client."

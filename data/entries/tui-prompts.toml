@@ -1,0 +1,4 @@
+name = "tui-prompts"
+url = "https://crates.io/crates/tui-prompts"
+section = "input-navigation-and-layout"
+description = "A library for building interactive prompts."

@@ -1,0 +1,4 @@
+name = "tdl-next"
+url = "https://github.com/beautifulrem/tdl-next"
+section = "communications-and-social"
+description = "Resumable Telegram downloader, uploader, and exporter."

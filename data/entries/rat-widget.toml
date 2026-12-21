@@ -1,0 +1,4 @@
+name = "rat-widget"
+url = "https://crates.io/crates/rat-widget"
+section = "input-navigation-and-layout"
+description = "Widgets for data-input (text-input, date- and number-input, text-area, checkbox, choice, radiobutton, slider, calendar), structural widgets (view, split, tabbed, multi-page), a table widget for large data-sets, a file-dialog, a menubar+sub-menus, a status-bar and some more. With builtin crossterm event-handling and focus-handling."

@@ -1,0 +1,4 @@
+name = "pgterm"
+url = "https://github.com/pgrundev/pgterm"
+section = "databases"
+description = "An htop-style monitor for multiple PostgreSQL databases, with diagnostics, SQL editor and data browser."

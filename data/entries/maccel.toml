@@ -1,0 +1,4 @@
+name = "maccel"
+url = "https://github.com/Gnarus-G/maccel"
+section = "hardware-and-embedded"
+description = "A mouse acceleration driver for Linux, and a TUI to control some parameters."

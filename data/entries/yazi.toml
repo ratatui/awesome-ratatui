@@ -1,0 +1,4 @@
+name = "Yazi"
+url = "https://github.com/sxyazi/yazi"
+section = "files-data-and-documents"
+description = "Blazing fast terminal file manager written in Rust, based on async I/O."

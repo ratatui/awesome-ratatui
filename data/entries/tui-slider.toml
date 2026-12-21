@@ -1,0 +1,4 @@
+name = "tui-slider"
+url = "https://crates.io/crates/tui-slider"
+section = "input-navigation-and-layout"
+description = "A highly customizable slider widget for both horizontal and vertical orientations."

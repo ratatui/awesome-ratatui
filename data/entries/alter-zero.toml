@@ -1,0 +1,4 @@
+name = "alter-zero"
+url = "https://github.com/linuztx/alter-zero"
+section = "coding-agents"
+description = "A lightweight agent harness for coding and security work."

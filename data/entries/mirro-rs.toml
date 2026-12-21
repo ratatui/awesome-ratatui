@@ -1,0 +1,4 @@
+name = "mirro-rs"
+url = "https://github.com/rtkay123/mirro-rs"
+section = "os-storage-and-package-management"
+description = "An Arch Linux mirrorlist manager with a TUI."

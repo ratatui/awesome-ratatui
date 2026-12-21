@@ -1,0 +1,4 @@
+name = "ddv"
+url = "https://github.com/lusingander/ddv"
+section = "files-data-and-documents"
+description = "Terminal DynamoDB viewer."

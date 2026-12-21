@@ -1,0 +1,4 @@
+name = "tmail"
+url = "https://github.com/tuna4ll/tmail"
+section = "communications-and-social"
+description = "Email client with a spatial workspace."

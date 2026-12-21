@@ -1,0 +1,4 @@
+name = "late-sh"
+url = "https://github.com/mpiorowski/late-sh"
+section = "communications-and-social"
+description = "Cozy clubhouse with chat, games, and tech news served over SSH."

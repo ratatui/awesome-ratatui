@@ -1,0 +1,4 @@
+name = "rlt"
+url = "https://crates.io/crates/rlt"
+section = "frameworks"
+description = "A universal load testing framework for Rust, with real-time tui support."

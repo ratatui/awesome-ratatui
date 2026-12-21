@@ -1,0 +1,4 @@
+name = "ibtop"
+url = "https://github.com/JannikSt/ibtop"
+section = "monitoring-diagnostics-and-logs"
+description = "Real-time monitor for InfiniBand networks."

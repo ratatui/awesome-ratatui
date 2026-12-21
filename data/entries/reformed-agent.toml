@@ -1,0 +1,4 @@
+name = "Reformed Agent"
+url = "https://github.com/yungSNAT/reformed-agent"
+section = "coding-agents"
+description = "A Rust port of Hermes Agent that runs without Python or Node.js, with a terminal UI, a chat platform gateway, skills and subagents."

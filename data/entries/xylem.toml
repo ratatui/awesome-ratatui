@@ -1,0 +1,4 @@
+name = "Xylem"
+url = "https://github.com/andrelnfernandes/xylem"
+section = "files-data-and-documents"
+description = "An XTree/ZTreeWin-style file manager with a directory tree, tagging, batch operations, a built-in terminal and Git."

@@ -1,0 +1,4 @@
+name = "myx"
+url = "https://github.com/HaseebKhalid1507/Myx"
+section = "players-and-streaming-clients"
+description = "Modern Spotify player for the terminal. With reactive themes."

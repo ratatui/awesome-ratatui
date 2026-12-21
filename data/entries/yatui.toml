@@ -1,0 +1,4 @@
+name = "yatui"
+url = "https://github.com/yamusic/yamusic"
+section = "players-and-streaming-clients"
+description = "A Yandex Music client."

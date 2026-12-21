@@ -1,0 +1,4 @@
+name = "localix-cli"
+url = "https://github.com/localixai/localix-cli"
+section = "coding-agents"
+description = "A lightweight coding agent for the terminal, editor, and CI."

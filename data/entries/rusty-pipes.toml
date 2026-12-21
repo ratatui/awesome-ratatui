@@ -1,0 +1,4 @@
+name = "rusty-pipes"
+url = "https://github.com/dividebysandwich/rusty-pipes"
+section = "audio-tools-and-production"
+description = "Sample-based, MIDI-controlled virtual pipe organ instrument."

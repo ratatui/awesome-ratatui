@@ -1,0 +1,4 @@
+name = "alphai-tui"
+url = "https://github.com/makeev/alphai-tui"
+section = "finance-and-markets"
+description = "A stock dashboard with quotes, candlestick charts, AI-scored news and SEC Form 4 insider activity."

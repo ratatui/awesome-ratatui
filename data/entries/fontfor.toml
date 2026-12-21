@@ -1,0 +1,4 @@
+name = "fontfor"
+url = "https://github.com/7sDream/fontfor"
+section = "files-data-and-documents"
+description = "Finds fonts that can display a character and previews them."

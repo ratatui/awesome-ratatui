@@ -1,0 +1,4 @@
+name = "profile-bee"
+url = "https://github.com/zz85/profile-bee"
+section = "monitoring-diagnostics-and-logs"
+description = "eBPF CPU profiler with stack unwinding."

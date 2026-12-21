@@ -1,0 +1,4 @@
+name = "raclettui"
+url = "https://github.com/ishrut/raclettui"
+section = "frameworks"
+description = "A wayland layer shell window implementing the ratatui backend with cpu and wgpu rendering."

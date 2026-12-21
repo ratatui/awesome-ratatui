@@ -1,0 +1,4 @@
+name = "proxelar"
+url = "https://github.com/emanuele-em/proxelar"
+section = "api-clients-and-proxies"
+description = "Scriptable HTTP proxy for intercepting, replaying and rewriting traffic."

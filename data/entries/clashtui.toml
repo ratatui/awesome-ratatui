@@ -1,0 +1,4 @@
+name = "clashtui"
+url = "https://github.com/JohanChane/clashtui"
+section = "network-operations-and-infrastructure"
+description = "Client for Mihomo (Clash.Meta) and sing-box."

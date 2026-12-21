@@ -1,0 +1,4 @@
+name = "rat-commander"
+url = "https://github.com/dividebysandwich/rat-commander"
+section = "files-data-and-documents"
+description = "A fully-featured modern spiritual successor to Midnight-Commander with truecolor support and built-in process- and disk-explorer."

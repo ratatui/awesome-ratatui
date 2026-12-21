@@ -1,0 +1,4 @@
+name = "wptui"
+url = "https://github.com/Andiveli/wptui"
+section = "communications-and-social"
+description = "Keyboard-driven WhatsApp client."

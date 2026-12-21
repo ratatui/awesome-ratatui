@@ -1,0 +1,4 @@
+name = "material"
+url = "https://github.com/azorng/material"
+section = "terminal-workflow"
+description = "A material design color palette for the terminal."

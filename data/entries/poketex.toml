@@ -1,0 +1,4 @@
+name = "poketex"
+url = "https://github.com/ckaznable/poketex"
+section = "games-and-entertainment"
+description = "Simple Pokedex based on TUI."

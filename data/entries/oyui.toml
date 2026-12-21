@@ -1,0 +1,4 @@
+name = "oyui"
+url = "https://github.com/emilien-jegou/oyui"
+section = "source-control-and-collaboration"
+description = "Merge tool and interactive diff editor for Jujutsu and Git."

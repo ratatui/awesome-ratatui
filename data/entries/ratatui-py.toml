@@ -1,0 +1,4 @@
+name = "ratatui-py"
+url = "https://github.com/holo-q/ratatui-py"
+section = "bindings"
+description = "Python bindings for ratatui."

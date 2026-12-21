@@ -1,0 +1,4 @@
+name = "tui-input"
+url = "https://crates.io/crates/tui-input"
+section = "input-navigation-and-layout"
+description = "A headless input library for TUI apps."
