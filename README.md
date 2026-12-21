@@ -594,11 +594,15 @@ Resumable Google Drive terminal browser and rclone mount.
 - [JocalSend](https://git.kittencollective.com/nebkor/joecalsend) - Peer to peer local file and data transfer, compatible with [LocalSend](https://github.com/localsend/localsend)
 - [lazy-etherscan](https://github.com/woxjro/lazy-etherscan) - A Simple Terminal UI for the Ethereum Blockchain Explorer.
 - [nyaa](https://github.com/Beastwick18/nyaa) - A nyaa.si tui tool for browsing and downloading torrents.
+- [omnyssh](https://github.com/timhartmann7/omnyssh) - SSH client and server manager with a metrics dashboard, tabbed terminal, and SFTP.
+- [pikpaktui](https://github.com/Bengerthelorf/pikpaktui) - TUI and CLI client for PikPak cloud storage with multi-column browsing, image previews, and downloads.
 - [purple](https://github.com/erickochen/purple) - TUI SSH config manager & launcher with fuzzy search, tags, cloud provider sync, tunnels and command snippets for server management.
 - [ratclone](https://github.com/SyscallBrain/ratclone) - Browse rclone remotes in one or two panes, and copy or move between them with transfers that keep running in the background.
 - [rustmission](https://github.com/intuis/rustmission) - TUI for the Transmission daemon.
 - [slumber](https://github.com/LucasPickering/slumber) - Terminal-based HTTP/REST client.
 - [ssh-list](https://github.com/akinoiro/ssh-list) - SSH connection manager.
+- [sshs](https://github.com/quantumsheep/sshs) - Browse and connect to hosts from your ~/.ssh/config.
+- [superseedr](https://github.com/Jagalite/superseedr) - BitTorrent client with themes, BitTorrent v2, and VPN-aware Docker setups.
 - [terminusdm](https://github.com/sumoduduk/terminusdm) - Cross Platform Terminal Download Manager.
 - [TermiRs](https://github.com/caelansar/termirs) - A modern, async SSH terminal client.
 - [termscp](https://github.com/veeso/termscp) - A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB.
