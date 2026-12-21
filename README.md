@@ -551,6 +551,9 @@ Resumable Google Drive terminal browser and rclone mount.
 - [AdGuardian-Term](https://github.com/Lissy93/AdGuardian-Term) - Real-time traffic monitoring and statistics for AdGuard Home.
 - [adsb_deku/radar](https://github.com/wcampbell0x2a/adsb_deku#radar-tui) - A terminal radar for displaying aircraft positions from Automatic Dependent Surveillance–Broadcast (ADS-B) data.
 - [bandwhich](https://github.com/imsnif/bandwhich) - Displays network utilization by process.
+- [blip](https://github.com/picogeeks/blip) - Lightweight internet speed test.
+- [clashtui](https://github.com/JohanChane/clashtui) - Client for Mihomo (Clash.Meta) and sing-box.
+- [cloudflare-speed-cli](https://github.com/kavehtehrani/cloudflare-speed-cli) - Internet speed test using Cloudflare.
 - [discovery-rs](https://github.com/JustPretender/discovery-rs) - A TUI for discovering services on your local network.
 - [dnsglobe](https://github.com/514-labs/dnsglobe) - Global DNS propagation checker querying 34 resolvers worldwide, with a world map.
 - [dsnitch](https://github.com/infomaniac777/dsnitch) - Real-time network and DNS egress inspector TUI for Docker containers powered by eBPF.
@@ -562,6 +565,7 @@ Resumable Google Drive terminal browser and rclone mount.
 - [mqttui](https://github.com/EdJoPaTo/mqttui) - A terminal client for subscribing to and publishing messages over MQTT.
 - [mullvad-tui](https://github.com/d10n/mullvad-tui) - A TUI for Mullvad VPN.
 - [netscanner](https://github.com/Chleba/netscanner) - Network scanning tool.
+- [netwatch](https://github.com/matthart1983/netwatch) - Network diagnostics for inspecting traffic and connections.
 - [nordvpn-tui](https://github.com/Degra02/nordvpn-tui) - A TUI for NordVPN.
 - [oryx](https://github.com/pythops/oryx) - A TUI for sniffing network traffic using eBPF.
 - [procnetmon](https://github.com/DaCatBeam/procnetmon) - A TUI for monitoring real-time network stats on Linux systems.
@@ -571,11 +575,13 @@ Resumable Google Drive terminal browser and rclone mount.
 - [sensor-vision](https://github.com/jcfromsiberia/sensor-vision) - TUI Client for TeamViewer IoT MQTT API for managing IoT Sensors and Metrics.
 - [streamtop](https://github.com/Jorji49/streamtop) - A terminal monitor for live video streams with real-time health checks and metrics.
 - [trippy](https://github.com/fujiapple852/trippy) - Network diagnostic tool.
+- [ttl](https://github.com/lance0/ttl) - Traceroute with live per-hop stats and ASN/geo lookup.
 - [unifly](https://github.com/hyperb1iss/unifly) - CLI and TUI for Ubiquiti UniFi networks with live traffic charts, topology, firewall views, an offline demo fleet, and an agent skill.
 - [vortix](https://github.com/Harry-kp/vortix) - Terminal UI for WireGuard and OpenVPN with real-time telemetry, leak detection, and kill switch.
 - [wireguard-tui](https://github.com/JamilleJung/wireguard-tui) - A Linux TUI for managing WireGuard tunnels with live status, configuration editing, QR import, and backups.
 - [wiretui](https://github.com/robin-thoene/wiretui) - A minimal keyboard-driven TUI to manage WireGuard VPN connections.
 - [wtfi2](https://github.com/kanywst/wtfi2) - Live network-path diagnostic that pinpoints where your Wi-Fi connection breaks (link, gateway, DNS, WAN) and how to fix it.
+- [xfr](https://github.com/lance0/xfr) - An iperf3 alternative with QUIC support.
 - [yscan](https://github.com/yetidevworks/yscan) - A TUI-first network scanner with ARP, mDNS, and SSDP discovery.
 - [ytunnel](https://github.com/yetidevworks/ytunnel) - A TUI-first CLI for managing Cloudflare Tunnels with custom domains.
 
