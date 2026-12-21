@@ -28,7 +28,9 @@ Here you will find a list of TUI crates and applications that are made for or us
   - [⌨️ Development Tools](#%EF%B8%8F-development-tools)
     - [Source Control and Collaboration](#source-control-and-collaboration)
     - [Code Search, Editing, and Review](#code-search-editing-and-review)
-    - [APIs, Databases, Build, and Debugging](#apis-databases-build-and-debugging)
+    - [Databases](#databases)
+    - [API Clients and Proxies](#api-clients-and-proxies)
+    - [Build, Packages, and Debugging](#build-packages-and-debugging)
   - [🤖 AI and Agents](#-ai-and-agents)
   - [📁 Files, Data, and Documents](#-files-data-and-documents)
   - [🧰 Terminal Workflow](#-terminal-workflow)
@@ -287,31 +289,54 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [VLE](https://github.com/tuffy/vle) - A lightweight text editor.
 - [ygrep](https://github.com/yetidevworks/ygrep) - A fast, local, indexed code-search tool with a TUI for AI coding assistants.
 
-#### APIs, Databases, Build, and Debugging
+#### Databases
+
+- [datafusion-dft](https://github.com/datafusion-contrib/datafusion-dft) - Batteries-included CLI, TUI, and server for Apache DataFusion.
+- [datarig](https://github.com/DokaDev/datarig) - Keyboard-first client and SQL editor for Postgres, MySQL, SQLite and SQL Server.
+- [pgterm](https://github.com/pgrundev/pgterm) - An htop-style monitor for multiple PostgreSQL databases, with diagnostics, SQL editor and data browser.
+- [rainfrog](https://github.com/achristmascarl/rainfrog) - A database management TUI for Postgres.
+- [sabiql](https://github.com/riii111/sabiql) - Fast, driverless, Vim-first database TUI with safe editing and ER diagrams.
+- [sqv](https://github.com/mendrik-private/sqv) - Keyboard-first SQLite viewer and editor with foreign-key navigation, filters and export.
+- [tongo](https://github.com/drewzemke/tongo) - A TUI for MongoDB.
+- [tsql](https://github.com/fcoury/tsql) - Vim-style PostgreSQL and MongoDB client with completion, inline editing and a notebook workspace.
+
+#### API Clients and Proxies
+
+- [ATAC](https://github.com/Julien-cpsn/ATAC) - A feature-full TUI API client for your terminal.
+- [oha](https://github.com/hatoo/oha) - An HTTP load generator with a real-time terminal UI.
+- [openapi-tui](https://github.com/zaghaghi/openapi-tui) - A terminal UI for browsing and calling APIs from OpenAPI specifications.
+- [proxelar](https://github.com/emanuele-em/proxelar) - Scriptable HTTP proxy for intercepting, replaying and rewriting traffic.
+- [wireman](https://github.com/preiter93/wireman) - A terminal client for calling gRPC services.
+
+#### Build, Packages, and Debugging
 
 - [agx](https://github.com/brevity1swos/agx) - A step-through debugger for AI agent execution traces.
-- [ATAC](https://github.com/Julien-cpsn/ATAC) - A feature-full TUI API client for your terminal.
 - [BugStalker](https://github.com/godzie44/BugStalker) - Modern rust debugger for Linux x86-64.
+- [cargo-seek](https://github.com/tareqimbasher/cargo-seek) - Searches, adds and installs cargo crates.
 - [cargo-selector](https://github.com/lusingander/cargo-selector) - Cargo subcommand to select and execute binary/example targets.
+- [cargo-tree-tui](https://github.com/orhun/cargo-tree-tui) - Interactive tree view of your Rust dependency graph.
+- [console](https://github.com/tokio-rs/console) - Debugger for async Rust programs built on Tokio.
+- [crates-tui](https://github.com/ratatui/crates-tui) - Explores crates.io.
+- [debug-tui](https://github.com/dantleech/debug-tui) - Interactive PHP step debugger.
 - [depot-rs](https://github.com/quietpigeon/depot-rs) - A TUI for managing crates.
 - [deputui](https://github.com/twiddler/deputui) - Review and install JavaScript package updates from npm.
 - [desed](https://github.com/SoptikHa2/desed) - Debugging tool for sed scripts.
+- [dtui](https://github.com/Troels51/dtui) - Inspects D-Bus system and session state.
 - [envx](https://github.com/mikeleppane/envx) - Environment variable manager for developers, featuring an intuitive TUI.
+- [flamelens](https://github.com/YS-L/flamelens) - Flamegraph viewer.
 - [get_blessed_rs](https://github.com/josueBarretogit/get_blessed_rs) - Get the best crates for your rust projects, curated by blessed.rs.
+- [heretek](https://github.com/wcampbell0x2a/heretek) - GDB dashboard for reverse engineering.
+- [HexPatch](https://github.com/Etto48/HexPatch) - Binary patcher and hex editor.
 - [hotpath-rs](https://github.com/hotpath-rs/hotpath) - A Rust profiler for CPU, memory, async, SQL, I/O, and lock contention with a live TUI dashboard.
+- [hud](https://github.com/cong-or/hud) - eBPF tool for finding code that blocks Tokio workers.
 - [Maelstrom](https://github.com/maelstrom-software/maelstrom) - A fast test runner that runs every test in its own container locally or distributed.
-- [oha](https://github.com/hatoo/oha) - An HTTP load generator with a real-time terminal UI.
-- [openapi-tui](https://github.com/zaghaghi/openapi-tui) - A terminal UI for browsing and calling APIs from OpenAPI specifications.
-- [rainfrog](https://github.com/achristmascarl/rainfrog) - A database management TUI for Postgres.
 - [ratifact](https://github.com/adolfousier/ratifact) - Track and manage build artifacts from multiple programming languages.
 - [raygun](https://github.com/yetidevworks/raygun) - A terminal-based receiver for Spatie's Ray debugger, compatible with the Ray HTTP protocol used by PHP, Laravel, and Grav.
-- [sabiql](https://github.com/riii111/sabiql) - Fast, driverless, Vim-first database TUI with safe editing and ER diagrams.
+- [strace-tui](https://github.com/Rodrigodd/strace-tui) - Explores strace output.
 - [Surfpool](https://github.com/solana-foundation/surfpool) - A local-first Solana development environment with mainnet state, infrastructure as code and transaction debugging.
 - [TaskUI](https://github.com/thmshmm/taskui) - Simple Terminal UI for Task / taskfile.dev.
 - [therapist](https://github.com/M-Komorek/therapist) - A lightweight TUI log viewer for multi-GB files with vim keys, grep tabs and phrase highlights.
-- [tongo](https://github.com/drewzemke/tongo) - A TUI for MongoDB.
 - [tracexec](https://github.com/kxxt/tracexec) - A terminal tool for tracing which programs and commands are executed.
-- [wireman](https://github.com/preiter93/wireman) - A terminal client for calling gRPC services.
 - [zch](https://github.com/prsweet/zch) - A competitive programming dashboard that runs Codeforces samples with diffs and submits from the terminal.
 
 ### 🤖 AI and Agents
