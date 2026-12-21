@@ -1,0 +1,4 @@
+name = "xan"
+url = "https://github.com/medialab/xan"
+section = "files-data-and-documents"
+description = "A terminal tool for processing CSV files."

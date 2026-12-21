@@ -1,0 +1,4 @@
+name = "codex"
+url = "https://github.com/openai/codex"
+section = "coding-agents"
+description = "OpenAI's terminal-based coding agent."

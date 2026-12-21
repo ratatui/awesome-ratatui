@@ -1,0 +1,4 @@
+name = "rip"
+url = "https://github.com/cesarferreira/rip"
+section = "monitoring-diagnostics-and-logs"
+description = "Fuzzy finder for finding and killing processes."

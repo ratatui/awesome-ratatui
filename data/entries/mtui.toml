@@ -1,0 +1,4 @@
+name = "MTUI"
+url = "https://github.com/inowattio/mtui"
+section = "hardware-and-embedded"
+description = "A terminal client for Modbus industrial devices."

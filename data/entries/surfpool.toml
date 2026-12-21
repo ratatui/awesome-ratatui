@@ -1,0 +1,4 @@
+name = "Surfpool"
+url = "https://github.com/solana-foundation/surfpool"
+section = "build-packages-and-debugging"
+description = "A local-first Solana development environment with mainnet state, infrastructure as code and transaction debugging."

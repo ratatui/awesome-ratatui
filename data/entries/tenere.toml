@@ -1,0 +1,4 @@
+name = "tenere"
+url = "https://github.com/pythops/tenere"
+section = "assistants-chat-and-models"
+description = "A terminal chat interface for large language models, written in Rust."

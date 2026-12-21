@@ -1,0 +1,4 @@
+name = "scribe"
+url = "https://github.com/programmersd21/scribe"
+section = "reading-and-learning"
+description = "Offline, CPU-only speech-to-text in the terminal. Transcribe local audio files or URLs, stream transcripts, and export results."

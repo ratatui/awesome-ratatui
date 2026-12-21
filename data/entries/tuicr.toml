@@ -1,0 +1,4 @@
+name = "tuicr"
+url = "https://github.com/agavra/tuicr"
+section = "code-search-editing-and-review"
+description = "Code review tool with Vim keybindings."

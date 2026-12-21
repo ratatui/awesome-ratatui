@@ -1,0 +1,4 @@
+name = "try-rs"
+url = "https://github.com/tassiovirginio/try-rs"
+section = "terminal-workflow"
+description = "Workspace manager for temporary experiments."

@@ -1,0 +1,4 @@
+name = "trollstov"
+url = "https://github.com/hikikones/troll"
+section = "players-and-streaming-clients"
+description = "A music player for the terminal where your files and their metadata are all you need."

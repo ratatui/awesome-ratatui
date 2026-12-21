@@ -1,0 +1,4 @@
+name = "schemaui"
+url = "https://github.com/YuniqueUnic/schemaui"
+section = "frameworks"
+description = "Turn JSON Schemas into TUIs and web UIs with real-time validation."

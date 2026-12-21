@@ -1,0 +1,4 @@
+name = "doxx"
+url = "https://github.com/bgreenwell/doxx"
+section = "files-data-and-documents"
+description = "Document viewer for Microsoft Word files."

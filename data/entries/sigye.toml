@@ -1,0 +1,4 @@
+name = "sigye"
+url = "https://github.com/am2rican5/sigye"
+section = "terminal-workflow"
+description = "A terminal clock with FIGlet fonts, customizable themes, and animated backgrounds."

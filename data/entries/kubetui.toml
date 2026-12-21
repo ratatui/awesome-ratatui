@@ -1,0 +1,4 @@
+name = "kubetui"
+url = "https://github.com/sarub0b0/kubetui"
+section = "containers-and-orchestration"
+description = "TUI for real-time monitoring of Kubernetes resources."

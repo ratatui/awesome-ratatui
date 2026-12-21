@@ -1,0 +1,4 @@
+name = "viddy"
+url = "https://github.com/sachaos/viddy"
+section = "terminal-workflow"
+description = "Modern watch command with time-machine history and a pager."

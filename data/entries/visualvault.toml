@@ -1,0 +1,4 @@
+name = "visualvault"
+url = "https://github.com/mikeleppane/visualvault"
+section = "books-video-and-creative-media"
+description = "A TUI for organizing media files."

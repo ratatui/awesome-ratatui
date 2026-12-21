@@ -1,0 +1,4 @@
+name = "sensor-vision"
+url = "https://github.com/jcfromsiberia/sensor-vision"
+section = "network-operations-and-infrastructure"
+description = "TUI Client for TeamViewer IoT MQTT API for managing IoT Sensors and Metrics."

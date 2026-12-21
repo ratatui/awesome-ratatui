@@ -1,0 +1,4 @@
+name = "bookokrat"
+url = "https://github.com/bugzmanov/bookokrat"
+section = "books-video-and-creative-media"
+description = "A full-featured EPUB / PDF e-book reader with Vim keybindings."

@@ -1,0 +1,4 @@
+name = "miditui"
+url = "https://github.com/pinkpixel-dev/miditui"
+section = "audio-tools-and-production"
+description = "A terminal MIDI player and multi-track piano roll visualizer with SoundFont synthesis."

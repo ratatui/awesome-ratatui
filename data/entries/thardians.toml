@@ -1,0 +1,4 @@
+name = "Thardians"
+url = "https://gitlab.com/thustle/thardians-rs"
+section = "games-and-entertainment"
+description = "Space Invaders for the terminal."

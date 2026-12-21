@@ -1,0 +1,4 @@
+name = "lifecycler"
+url = "https://github.com/cxreiff/lifecycler"
+section = "games-and-entertainment"
+description = "Terminal aquarium built for Bevy Game Jam."

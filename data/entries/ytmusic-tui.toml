@@ -1,0 +1,4 @@
+name = "ytmusic-tui"
+url = "https://github.com/WakaTaira/ytmusic-tui"
+section = "players-and-streaming-clients"
+description = "A TUI client for YouTube Music with Vim-style navigation and desktop media-control integration."

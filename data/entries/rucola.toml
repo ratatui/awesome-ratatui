@@ -1,0 +1,4 @@
+name = "rucola"
+url = "https://github.com/Linus-Mussmaecher/rucola"
+section = "notes-and-journaling"
+description = "Terminal-based markdown note manager."

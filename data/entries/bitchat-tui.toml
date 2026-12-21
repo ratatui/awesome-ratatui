@@ -1,0 +1,4 @@
+name = "bitchat-tui"
+url = "https://github.com/vaibhav-mattoo/bitchat-tui"
+section = "communications-and-social"
+description = "Peer-to-peer Bluetooth encrypted chat."

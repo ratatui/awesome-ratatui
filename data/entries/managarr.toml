@@ -1,0 +1,4 @@
+name = "managarr"
+url = "https://github.com/Dark-Alex-17/managarr"
+section = "books-video-and-creative-media"
+description = "A TUI and CLI for managing Sonarr, Radarr, and other Servarr applications."

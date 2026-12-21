@@ -1,0 +1,4 @@
+name = "exabind"
+url = "https://github.com/junkdog/exabind"
+section = "terminal-workflow"
+description = "An animated TUI for viewing KDE shortcuts."

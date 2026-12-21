@@ -1,0 +1,4 @@
+name = "omaro"
+url = "https://github.com/Rolv-Apneseth/omaro"
+section = "communications-and-social"
+description = "TUI for the lobste.rs website."

@@ -1,0 +1,4 @@
+name = "tui-piechart"
+url = "https://crates.io/crates/tui-piechart"
+section = "charts-and-data-display"
+description = "A configurable, colorful piechart widget that comes in standard and high resolution."

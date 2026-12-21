@@ -1,0 +1,4 @@
+name = "blogr"
+url = "https://github.com/bahdotsh/blogr"
+section = "code-search-editing-and-review"
+description = "A terminal-based static site generator with a TUI editor for writing blog posts."

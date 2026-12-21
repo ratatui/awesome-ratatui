@@ -1,0 +1,4 @@
+name = "clauth"
+url = "https://github.com/uwuclxdy/clauth"
+section = "usage-and-cost-tracking"
+description = "A Claude Code multi-account manager and usage monitor."

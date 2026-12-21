@@ -1,0 +1,4 @@
+name = "fractouille"
+url = "https://github.com/PottierLoic/Fractouille"
+section = "science-math-and-exploration"
+description = "A simple fractal explorer running in your terminal."

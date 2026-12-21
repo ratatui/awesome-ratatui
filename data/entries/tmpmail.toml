@@ -1,0 +1,4 @@
+name = "tmpmail"
+url = "https://github.com/qorvyx/tmpmail"
+section = "communications-and-social"
+description = "Disposable email in the terminal, with live mail and one-key verification codes."

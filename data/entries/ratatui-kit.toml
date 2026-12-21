@@ -1,0 +1,4 @@
+name = "ratatui-kit"
+url = "https://github.com/yexiyue/ratatui-kit"
+section = "frameworks"
+description = "A React-style component framework for Ratatui with hooks, routing, async state, input layers, and reusable components."

@@ -1,0 +1,4 @@
+name = "longbridge-terminal"
+url = "https://github.com/longbridge/longbridge-terminal"
+section = "finance-and-markets"
+description = "Client for the Longbridge trading platform with real-time market data."

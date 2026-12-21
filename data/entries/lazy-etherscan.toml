@@ -1,0 +1,4 @@
+name = "lazy-etherscan"
+url = "https://github.com/woxjro/lazy-etherscan"
+section = "remote-access-apis-and-file-transfer"
+description = "A Simple Terminal UI for the Ethereum Blockchain Explorer."

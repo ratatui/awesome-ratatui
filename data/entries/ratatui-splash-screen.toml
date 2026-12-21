@@ -1,0 +1,4 @@
+name = "ratatui-splash-screen"
+url = "https://github.com/orhun/ratatui-splash-screen"
+section = "effects-feedback-and-overlays"
+description = "Turns any image into a splash screen."

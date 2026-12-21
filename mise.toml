@@ -23,6 +23,14 @@ depends = ["check:*"]
 description = "Check the format of README.md"
 run = "npx --yes awesome-lint"
 
+[tasks."check:readme"]
+description = "Check that README.md matches the files in data/"
+run = "cargo run --locked --bin readme -- --check"
+
+[tasks.readme]
+description = "Generate README.md from the files in data/"
+run = "cargo run --locked --bin readme"
+
 [tasks."check:typos"]
 description = "Check spelling"
 run = "typos"

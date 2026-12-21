@@ -1,0 +1,4 @@
+name = "ratatui-hypertile"
+url = "https://github.com/nikolic-milos/ratatui-hypertile"
+section = "input-navigation-and-layout"
+description = "Hyprland-inspired binary space partition tiling."

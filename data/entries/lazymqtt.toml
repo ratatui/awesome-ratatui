@@ -1,0 +1,4 @@
+name = "LazyMQTT"
+url = "https://github.com/ScottFelder/lazymqtt"
+section = "network-operations-and-infrastructure"
+description = "A keyboard-driven terminal client for browsing and publishing messages over the MQTT messaging protocol."

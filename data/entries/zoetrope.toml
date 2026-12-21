@@ -1,0 +1,4 @@
+name = "zoetrope"
+url = "https://github.com/furkankly/zoetrope"
+section = "agent-sessions-and-orchestration"
+description = "Watches a Claude Code or Codex session as a live flow graph."

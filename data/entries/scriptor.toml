@@ -1,0 +1,4 @@
+name = "scriptor"
+url = "https://github.com/giacomopiccinini/scriptor"
+section = "reading-and-learning"
+description = "A (medieval) local speech-to-text TUI & CLI."

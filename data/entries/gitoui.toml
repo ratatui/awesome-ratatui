@@ -1,0 +1,4 @@
+name = "gitoui"
+url = "https://github.com/NayJi7/gitoui"
+section = "source-control-and-collaboration"
+description = "Git client with a rich commit graph."

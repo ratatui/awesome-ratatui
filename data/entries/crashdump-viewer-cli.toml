@@ -1,0 +1,4 @@
+name = "crashdump_viewer_cli"
+url = "https://github.com/WhatsApp/crashdump_viewer_cli"
+section = "monitoring-diagnostics-and-logs"
+description = "Viewer for Erlang/OTP crash dumps."

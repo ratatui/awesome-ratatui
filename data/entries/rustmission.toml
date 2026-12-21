@@ -1,0 +1,4 @@
+name = "rustmission"
+url = "https://github.com/intuis/rustmission"
+section = "remote-access-apis-and-file-transfer"
+description = "TUI for the Transmission daemon."

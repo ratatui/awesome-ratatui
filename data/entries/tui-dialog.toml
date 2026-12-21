@@ -1,0 +1,4 @@
+name = "tui-dialog"
+url = "https://crates.io/crates/tui-dialog"
+section = "input-navigation-and-layout"
+description = "A widget for entering a single line of text in a dialog."

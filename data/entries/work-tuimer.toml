@@ -1,0 +1,4 @@
+name = "work-tuimer"
+url = "https://github.com/Kamyil/work-tuimer"
+section = "focus-habits-and-time"
+description = "A TUI for easier time tracking each day, task-per-task with summaries."

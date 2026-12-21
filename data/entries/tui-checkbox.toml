@@ -1,0 +1,4 @@
+name = "tui-checkbox"
+url = "https://crates.io/crates/tui-checkbox"
+section = "input-navigation-and-layout"
+description = "A customizable checkbox."

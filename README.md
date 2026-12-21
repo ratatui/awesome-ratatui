@@ -1,4 +1,5 @@
 <!--lint disable awesome-git-repo-age-->
+<!-- Generated from data/ by `cargo run --bin readme`. Edit the files there, not this one. -->
 
 # Awesome Ratatui [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/sindresorhus/awesome)
 
@@ -394,10 +395,10 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [crmux](https://github.com/maedana/crmux) - A TUI viewer for monitoring and managing multiple Claude Code sessions in tmux.
 - [dot-agent-deck](https://github.com/vfarcic/dot-agent-deck) - Runs Claude Code, Codex, and OpenCode agents in parallel.
 - [fast-resume](https://github.com/angristan/fast-resume) - Search and resume past coding agent sessions.
+- [herdr](https://github.com/herdrdev/herdr) - A runtime and multiplexer for running and supervising terminal coding agents.
 - [herdr-board](https://github.com/nelsonPires5/herdr-board) - A Kanban board whose cards dispatch prompts to AI agents.
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) - A code-review pane for coding agents.
 - [herdr-sidebar](https://github.com/alexarthurs/herdr-sidebar) - A file explorer and Git source control sidebar plugin for herdr.
-- [herdr](https://github.com/herdrdev/herdr) - A runtime and multiplexer for running and supervising terminal coding agents.
 - [ilmari](https://github.com/bnomei/ilmari) - A tmux popup dashboard for monitoring AI coding agents.
 - [iris](https://github.com/itzenata/iris-tui) - Live supervisor for every active Claude Code session - status, tokens, estimated cost, and one-pane approval of tool calls.
 - [LangSpan](https://github.com/Langspan/LangSpan.dev) - A terminal interface for coordinating Claude Code and Codex agents in one Git checkout.

@@ -1,0 +1,4 @@
+name = "Absotui"
+url = "https://github.com/pdwaldrop/absotui"
+section = "books-video-and-creative-media"
+description = "A fast, keyboard-driven TUI client for Audiobookshelf (self-hosted audiobook/podcast server)."

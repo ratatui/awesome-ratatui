@@ -1,0 +1,4 @@
+name = "sprout"
+url = "https://github.com/kb019/sprout"
+section = "focus-habits-and-time"
+description = "A terminal habit tracker with GitHub-style activity heatmap, streak tracking and goal management."

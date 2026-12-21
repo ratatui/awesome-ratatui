@@ -1,0 +1,4 @@
+name = "CNMPlayer"
+url = "https://github.com/professor-lee/CNMPlayer"
+section = "players-and-streaming-clients"
+description = "A cross-platform Netease Cloud Music player with audio visualization."

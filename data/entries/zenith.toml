@@ -1,0 +1,4 @@
+name = "zenith"
+url = "https://github.com/bvaisvil/zenith"
+section = "monitoring-diagnostics-and-logs"
+description = "Cross-platform monitoring tool for system stats."

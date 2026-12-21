@@ -1,0 +1,4 @@
+name = "lstr"
+url = "https://github.com/bgreenwell/lstr"
+section = "files-data-and-documents"
+description = "Fast, minimalist directory tree viewer."

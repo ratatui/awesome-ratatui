@@ -1,0 +1,4 @@
+name = "ffdash"
+url = "https://github.com/bcherb2/ffdash"
+section = "books-video-and-creative-media"
+description = "A batch AV1 and VP9 video encoding dashboard."

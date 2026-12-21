@@ -1,0 +1,4 @@
+name = "kmon"
+url = "https://github.com/orhun/kmon"
+section = "monitoring-diagnostics-and-logs"
+description = "Linux Kernel Manager and Activity Monitor."

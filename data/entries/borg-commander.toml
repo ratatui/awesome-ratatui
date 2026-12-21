@@ -1,0 +1,4 @@
+name = "Borg Commander"
+url = "https://github.com/0xcd21h/borg-commander"
+section = "files-data-and-documents"
+description = "Two-panel file manager with a built-in shell, plus Docker, process, network and startup views, linked remote machines, and MCP access for AI agents."

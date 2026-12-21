@@ -1,0 +1,4 @@
+name = "Maze TUI"
+url = "https://github.com/agl-alexglopez/maze-tui"
+section = "games-and-entertainment"
+description = "Beautiful visualizations of common maze building and graph searching algorithms."

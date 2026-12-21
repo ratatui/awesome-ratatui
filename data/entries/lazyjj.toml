@@ -1,0 +1,4 @@
+name = "lazyjj"
+url = "https://github.com/Cretezy/lazyjj"
+section = "source-control-and-collaboration"
+description = "A TUI for the Jujutsu version-control system."

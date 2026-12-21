@@ -1,0 +1,4 @@
+name = "pomodoro-time-chamber"
+url = "https://github.com/andersondanilo/pomodoro-time-chamber"
+section = "focus-habits-and-time"
+description = "Pomodoro timer that helps you estimate better, with Lua plugins."

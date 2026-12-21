@@ -1,0 +1,4 @@
+name = "ghgrab"
+url = "https://github.com/abhixdd/ghgrab"
+section = "source-control-and-collaboration"
+description = "Browses and downloads files from GitHub, GitLab, and Codeberg repositories."

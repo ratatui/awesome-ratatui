@@ -1,0 +1,4 @@
+name = "prt"
+url = "https://github.com/rekurt/prt"
+section = "network-operations-and-infrastructure"
+description = "A TUI for monitoring network ports, inspecting owning processes, and managing SSH tunnels."

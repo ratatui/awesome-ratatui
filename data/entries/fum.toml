@@ -1,0 +1,4 @@
+name = "fum"
+url = "https://github.com/qxb3/fum"
+section = "players-and-streaming-clients"
+description = "A fully ricable tui-based music client."

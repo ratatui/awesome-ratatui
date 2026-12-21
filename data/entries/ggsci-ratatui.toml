@@ -1,0 +1,4 @@
+name = "ggsci-ratatui"
+url = "https://github.com/nanxstats/ggsci-rs"
+section = "utilities"
+description = "Scientific and sci-fi color palettes from ggsci as Ratatui colors and styles, in truecolor or ANSI-256 mode."

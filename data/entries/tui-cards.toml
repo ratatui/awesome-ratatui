@@ -1,0 +1,4 @@
+name = "tui-cards"
+url = "https://crates.io/crates/tui-cards"
+section = "charts-and-data-display"
+description = "Widgets for displaying cards."

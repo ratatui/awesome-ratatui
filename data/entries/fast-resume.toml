@@ -1,0 +1,4 @@
+name = "fast-resume"
+url = "https://github.com/angristan/fast-resume"
+section = "agent-sessions-and-orchestration"
+description = "Search and resume past coding agent sessions."

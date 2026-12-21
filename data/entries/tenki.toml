@@ -1,0 +1,4 @@
+name = "tenki"
+url = "https://github.com/ckaznable/tenki"
+section = "science-math-and-exploration"
+description = "A tty-clock with weather effect."

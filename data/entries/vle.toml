@@ -1,0 +1,4 @@
+name = "VLE"
+url = "https://github.com/tuffy/vle"
+section = "code-search-editing-and-review"
+description = "A lightweight text editor."

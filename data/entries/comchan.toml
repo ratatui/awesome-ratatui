@@ -1,0 +1,4 @@
+name = "ComChan"
+url = "https://github.com/Vaishnav-Sabari-Girish/ComChan"
+section = "hardware-and-embedded"
+description = "A minimal serial monitor with plotter TUI."

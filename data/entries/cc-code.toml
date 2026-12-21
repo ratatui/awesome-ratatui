@@ -1,0 +1,4 @@
+name = "cc-code"
+url = "https://github.com/cc-claws/cc-code"
+section = "coding-agents"
+description = "Fast, lightweight Claude Code alternative built in Rust with Ratatui TUI, ACP protocol support, and multi-model compatibility."

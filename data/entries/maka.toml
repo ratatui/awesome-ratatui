@@ -1,0 +1,4 @@
+name = "maka"
+url = "https://github.com/apache/maka"
+section = "agent-sessions-and-orchestration"
+description = "An agent workspace that keeps a complete record of agent sessions."

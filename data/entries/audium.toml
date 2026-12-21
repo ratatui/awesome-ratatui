@@ -1,0 +1,4 @@
+name = "audium"
+url = "https://github.com/takashialpha/audium"
+section = "players-and-streaming-clients"
+description = "A keyboard-driven music app for people who live in the terminal."

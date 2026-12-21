@@ -1,0 +1,4 @@
+name = "sqv"
+url = "https://github.com/mendrik-private/sqv"
+section = "databases"
+description = "Keyboard-first SQLite viewer and editor with foreign-key navigation, filters and export."

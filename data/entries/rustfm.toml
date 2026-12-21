@@ -1,0 +1,4 @@
+name = "rustfm"
+url = "https://github.com/CanReader/rustfm"
+section = "files-data-and-documents"
+description = "Terminal file manager with a sidebar, multiple panels, live preview, and a task queue for file operations."

@@ -1,0 +1,4 @@
+name = "claude-tmux"
+url = "https://github.com/nielsgroen/claude-tmux"
+section = "agent-sessions-and-orchestration"
+description = "A tmux popup for managing Claude Code sessions."

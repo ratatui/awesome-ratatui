@@ -1,0 +1,4 @@
+name = "gpg-tui"
+url = "https://github.com/orhun/gpg-tui"
+section = "security-and-identity"
+description = "A TUI for managing GnuPG encryption keys."

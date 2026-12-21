@@ -1,0 +1,4 @@
+name = "a-puzzle-a-day"
+url = "https://github.com/mrbjarksen/a-puzzle-a-day"
+section = "games-and-entertainment"
+description = "Generate and browse all solutions to A-Puzzle-A-Day."

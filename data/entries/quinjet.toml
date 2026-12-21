@@ -1,0 +1,4 @@
+name = "quinjet"
+url = "https://github.com/pulkitxm/quinjet"
+section = "source-control-and-collaboration"
+description = "Keyboard-first Git source control with syntax-highlighted diffs."

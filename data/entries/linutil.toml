@@ -1,0 +1,4 @@
+name = "linutil"
+url = "https://github.com/ChrisTitusTech/linutil"
+section = "os-storage-and-package-management"
+description = "A distro-agnostic toolbox designed to simplify everyday Linux tasks."

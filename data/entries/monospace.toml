@@ -1,0 +1,4 @@
+name = "Monospace"
+url = "https://github.com/andresmoschini/monospace"
+section = "files-data-and-documents"
+description = "Interactive editor for ASCII and Unicode diagrams with boxes, lines, labels, and self-routing connectors."

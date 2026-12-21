@@ -1,0 +1,4 @@
+name = "settings-tui"
+url = "https://github.com/ziuus/settings-tui"
+section = "os-storage-and-package-management"
+description = "Universal Linux Settings Center for your terminal (D-Bus, PipeWire, BlueZ, Hyprland, systemd)."

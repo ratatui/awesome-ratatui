@@ -1,0 +1,4 @@
+name = "OpenBitFun"
+url = "https://github.com/openBitFun/OpenBitFun"
+section = "coding-agents"
+description = "An open-source desktop workspace for general-purpose AI agents."

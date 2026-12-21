@@ -1,0 +1,4 @@
+name = "terminput"
+url = "https://crates.io/crates/terminput"
+section = "utilities"
+description = "An abstraction over various backends that provide input events."

@@ -1,0 +1,4 @@
+name = "orbit-cli"
+url = "https://github.com/dwaddle/orbit-cli"
+section = "coding-agents"
+description = "An autonomous AI coding agent and Model Context Protocol (MCP) client powered by OpenRouter, featuring a split-pane TUI, Vim modal editing, AST compile guards, and multi-agent DAG workflows."

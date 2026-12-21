@@ -1,0 +1,4 @@
+name = "gitty"
+url = "https://github.com/VedangP57/gitty"
+section = "source-control-and-collaboration"
+description = "A terminal Git client with the GitHub Desktop experience: history, line staging, fetch, pull and push."

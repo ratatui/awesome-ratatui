@@ -1,0 +1,4 @@
+name = "ostt"
+url = "https://github.com/kristoferlund/ostt"
+section = "reading-and-learning"
+description = "Open Speech-to-Text recording tool with real-time volume metering and transcription."

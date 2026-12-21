@@ -1,0 +1,4 @@
+name = "tui-logger"
+url = "https://crates.io/crates/tui-logger"
+section = "text-images-and-terminals"
+description = "A logger with a smart log viewer."

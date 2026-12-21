@@ -1,0 +1,4 @@
+name = "matrix-rat"
+url = "https://github.com/tylerstyle/matrix-rat"
+section = "communications-and-social"
+description = "A mouse-friendly, end-to-end encrypted Matrix client for the terminal, built with Ratatui. The same UI runs in the browser and on phones."

@@ -1,0 +1,4 @@
+name = "ipatool-rs"
+url = "https://github.com/Kosthi/ipatool-rs"
+section = "remote-access-apis-and-file-transfer"
+description = "Search, purchase, and download iOS App Store IPA files (including older app versions) with an interactive TUI and CLI."

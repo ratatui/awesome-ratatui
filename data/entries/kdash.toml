@@ -1,0 +1,4 @@
+name = "kdash"
+url = "https://github.com/kdash-rs/kdash"
+section = "containers-and-orchestration"
+description = "A simple and fast dashboard for Kubernetes."

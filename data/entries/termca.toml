@@ -1,0 +1,4 @@
+name = "termCA"
+url = "https://github.com/fabiooo4/termCA"
+section = "science-math-and-exploration"
+description = "Interactive TUI Cellular Automata simulator."

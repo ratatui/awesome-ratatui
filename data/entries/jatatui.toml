@@ -1,0 +1,4 @@
+name = "jatatui"
+url = "https://github.com/oyvindberg/jatatui"
+section = "bindings"
+description = "A Java port of ratatui."

@@ -1,0 +1,4 @@
+name = "ratatui-minecraft"
+url = "https://github.com/janTatesa/ratatui-minecraft"
+section = "frameworks"
+description = "A Ratatui backend for rendering terminal UIs inside Minecraft via [valence-screens](https://github.com/White-145/valence-screens)."

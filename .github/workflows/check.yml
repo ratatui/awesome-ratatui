@@ -98,6 +98,8 @@ jobs:
         uses: Swatinem/rust-cache@v2.9.3
       - name: Run tests
         run: cargo test --locked
+      - name: Check README.md matches data/
+        run: cargo run --locked --bin readme -- --check
       # A merged pull request whose project is ready, so this doesn't change any
       # labels or comments. The token here can only read.
       - name: Check a known good pull request

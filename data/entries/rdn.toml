@@ -1,0 +1,4 @@
+name = "rdn"
+url = "https://github.com/apatrushev/rdn"
+section = "files-data-and-documents"
+description = "Rust port of well known old Dos Navigator."

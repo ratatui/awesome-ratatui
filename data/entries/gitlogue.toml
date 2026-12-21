@@ -1,0 +1,4 @@
+name = "gitlogue"
+url = "https://github.com/unhappychoice/gitlogue"
+section = "games-and-entertainment"
+description = "A TUI screensaver that visualizes Git commit history in your terminal."

@@ -1,0 +1,4 @@
+name = "mindfork"
+url = "https://github.com/vshylov/mindfork-rs"
+section = "assistants-chat-and-models"
+description = "A terminal AI chat with a memory and a self-model, on local models through llama.cpp or Ollama, or in the cloud."

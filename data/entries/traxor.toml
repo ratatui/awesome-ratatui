@@ -1,0 +1,4 @@
+name = "traxor"
+url = "https://github.com/kristoferssolo/traxor"
+section = "remote-access-apis-and-file-transfer"
+description = "A TUI for managing Transmission torrents."

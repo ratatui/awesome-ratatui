@@ -1,0 +1,4 @@
+name = "etop"
+url = "https://github.com/paradigmxyz/etop"
+section = "finance-and-markets"
+description = "An htop-like monitor for Ethereum and other EVM chains."

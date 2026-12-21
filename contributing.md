@@ -7,27 +7,23 @@
     with commits on 5 different days, or have at least 50 stars.
   - If your project doesn't qualify yet, please wait to open the pull request until it does.
 
-- Use the following format while adding your project to the list:
+- Add your project as a new file in [`data/entries/`](data/entries), named after the project in
+  lowercase with hyphens, such as `data/entries/bevy-ratatui-camera.toml`:
 
-  ```
-  - [name](link) - [description ...][punctuation]
-  ^   ^     ^    ^        ^               ^
-  │   │     │    │        │               │
-  │   │     │    │        │               └---- a punctuation (usually ".")
-  │   │     │    │        └---- A short, crisp description of your project
-  │   │     │    └---- dash separator ("-")
-  │   │     └---- link to your project
-  │   └---- name of your project
-  └---- dash for the list
+  ```toml
+  name = "bevy_ratatui_camera"
+  url = "https://github.com/cxreiff/bevy_ratatui_camera"
+  section = "frameworks"
+  description = "A bevy plugin for rendering your bevy app to the terminal using ratatui."
   ```
 
-  For example:
+  - `section` is the `id` of a section in [`data/sections.toml`](data/sections.toml).
+  - `description` is a short, crisp description that ends with punctuation (usually ".").
 
-  ```md
-  - [bevy_ratatui_camera](https://github.com/cxreiff/bevy_ratatui_camera) - A bevy plugin for rendering your bevy app to the terminal using ratatui.
-  ```
+- README.md is generated from `data/`, so don't edit it directly. After adding your file, run
+  `cargo run --bin readme` and commit the updated README.md. CI checks that it's up to date.
 
-- Make sure you put your project in the appropriate category.
+- Make sure you put your project in the appropriate section.
 - Consider using the [crates.io](https://crates.io) link for libraries and widgets.
 - Check your spelling and grammar.
 - Make sure your text editor is set to remove trailing whitespace.

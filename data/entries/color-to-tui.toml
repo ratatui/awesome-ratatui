@@ -1,0 +1,4 @@
+name = "color-to-tui"
+url = "https://crates.io/crates/color-to-tui"
+section = "utilities"
+description = "Parse colors and convert them to `ratatui::style::Colors`."

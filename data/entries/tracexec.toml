@@ -1,0 +1,4 @@
+name = "tracexec"
+url = "https://github.com/kxxt/tracexec"
+section = "build-packages-and-debugging"
+description = "A terminal tool for tracing which programs and commands are executed."

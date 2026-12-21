@@ -1,0 +1,4 @@
+name = "amoxide-rs"
+url = "https://github.com/sassman/amoxide-rs"
+section = "terminal-workflow"
+description = "Manages shell aliases globally, per profile, or per project."

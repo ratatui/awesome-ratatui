@@ -1,0 +1,4 @@
+name = "Ratatui.cs"
+url = "https://github.com/holo-q/Ratatui.cs"
+section = "bindings"
+description = "C# bindings for ratatui."

@@ -1,0 +1,4 @@
+name = "rsstig"
+url = "https://github.com/indium114/rsstig"
+section = "reading-and-learning"
+description = "An unconventional terminal RSS/Atom reader."

@@ -1,0 +1,4 @@
+name = "tur"
+url = "https://github.com/rezigned/tur"
+section = "science-math-and-exploration"
+description = "Language and interpreter for defining and running Turing machines."

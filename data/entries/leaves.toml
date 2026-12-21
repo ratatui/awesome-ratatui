@@ -1,0 +1,4 @@
+name = "leaves"
+url = "https://github.com/patonw/leaves"
+section = "files-data-and-documents"
+description = "Disk usage visualizer."

@@ -1,0 +1,4 @@
+name = "MDDock"
+url = "https://mddock.com"
+section = "notes-and-journaling"
+description = "Local-first Markdown notes app with a full ratatui TUI (live rendering, mermaid, grep) and an MCP server so AI agents read the same notes."

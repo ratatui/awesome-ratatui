@@ -1,0 +1,4 @@
+name = "vTUI"
+url = "https://github.com/noclue/vtui"
+section = "monitoring-diagnostics-and-logs"
+description = "Explore vSphere in style, with vCenter and ESXi both included."

@@ -1,0 +1,4 @@
+name = "sqwatch"
+url = "https://github.com/fedonman/sqwatch"
+section = "batch-database-and-cluster-operations"
+description = "A live SLURM queue dashboard."

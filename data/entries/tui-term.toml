@@ -1,0 +1,4 @@
+name = "tui-term"
+url = "https://crates.io/crates/tui-term"
+section = "text-images-and-terminals"
+description = "Embeds interactive terminal sessions."

@@ -1,0 +1,4 @@
+name = "tetris-tui"
+url = "https://github.com/Axyl1410/tetris-tui"
+section = "games-and-entertainment"
+description = "Terminal Tetris following the Tetris Guideline."

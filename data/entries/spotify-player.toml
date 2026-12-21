@@ -1,0 +1,4 @@
+name = "spotify-player"
+url = "https://github.com/aome510/spotify-player"
+section = "players-and-streaming-clients"
+description = "An independently developed Spotify player with full feature parity."

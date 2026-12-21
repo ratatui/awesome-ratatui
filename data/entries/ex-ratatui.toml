@@ -1,0 +1,4 @@
+name = "ex_ratatui"
+url = "https://github.com/mcass19/ex_ratatui"
+section = "bindings"
+description = "Elixir bindings for ratatui."

@@ -1,0 +1,4 @@
+name = "treemd"
+url = "https://github.com/Epistates/treemd"
+section = "files-data-and-documents"
+description = "Markdown viewer that browses documents by outline."

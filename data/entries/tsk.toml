@@ -1,0 +1,4 @@
+name = "tsk"
+url = "https://github.com/smarzban/tsk"
+section = "tasks-projects-and-calendars"
+description = "Shared task board for you and your agents, with a TUI for you and a CLI for them."

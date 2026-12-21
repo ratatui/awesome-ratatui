@@ -1,0 +1,4 @@
+name = "tui-syntax-highlight"
+url = "https://github.com/aschey/tui-syntax-highlight"
+section = "utilities"
+description = "Syntax highlighting for code blocks."

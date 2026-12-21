@@ -1,0 +1,4 @@
+name = "hark"
+url = "https://github.com/junaydirfan/hark"
+section = "players-and-streaming-clients"
+description = "A light terminal podcast player for any public RSS feed, with its own audio engine, chapters and OPML import."

@@ -1,0 +1,4 @@
+name = "music-tui"
+url = "https://github.com/WindustH/music-tui"
+section = "players-and-streaming-clients"
+description = "An MPD-backed music player with covers, synced lyrics, and a visualizer."

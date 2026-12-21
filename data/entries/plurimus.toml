@@ -1,0 +1,4 @@
+name = "plurimus"
+url = "https://github.com/SlightlyFunnyDeal/plurimus"
+section = "frameworks"
+description = "A Bevy-native terminal renderer: cameras, widgets, and 2d/3d pipelines drawn to terminal cells."

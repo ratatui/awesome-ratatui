@@ -1,0 +1,4 @@
+name = "md-tui"
+url = "https://github.com/henriklovhaug/md-tui"
+section = "files-data-and-documents"
+description = "Markdown renderer in the terminal."

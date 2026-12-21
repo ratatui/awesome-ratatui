@@ -1,0 +1,4 @@
+name = "llmtrim"
+url = "https://github.com/fkiene/llmtrim"
+section = "usage-and-cost-tracking"
+description = "A local proxy that compresses large-language-model API requests to reduce token costs, with a dashboard for per-source costs and context usage."

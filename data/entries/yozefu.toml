@@ -1,0 +1,4 @@
+name = "Yozefu"
+url = "https://github.com/MAIF/yozefu/"
+section = "batch-database-and-cluster-operations"
+description = "A TUI for exploring data of a Kafka cluster."
