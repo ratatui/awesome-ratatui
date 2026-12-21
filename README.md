@@ -831,8 +831,12 @@ Resumable Google Drive terminal browser and rclone mount.
 
 - [alphai-tui](https://github.com/makeev/alphai-tui) - A stock dashboard with quotes, candlestick charts, AI-scored news and SEC Form 4 insider activity.
 - [budget-tracker-tui](https://github.com/Feromond/budget-tracker-tui) - A fast, keyboard-driven TUI for tracking expenses, tracking investments, and analyzing your budget with ease.
+- [etop](https://github.com/paradigmxyz/etop) - An htop-like monitor for Ethereum and other EVM chains.
 - [fitui](https://github.com/ayanchavand/fitui) - A terminal-based personal finance tracker and budgeting with TUI.
+- [helius-finance-tracker](https://github.com/Helius-Finance/helius-finance-tracker) - Local-first finance tracker with budgets and recurring items.
 - [invoicepilot](https://github.com/adolfousier/invoicepilot) - A TUI for automating invoice and bank statement fetching from Gmail to Google Drive.
+- [longbridge-terminal](https://github.com/longbridge/longbridge-terminal) - Client for the Longbridge trading platform with real-time market data.
+- [portfolio_rs](https://github.com/MarkusZoppelt/portfolio_rs) - Financial investment portfolio manager.
 - [Rex](https://github.com/TheRustyPickle/Rex) - A TUI for managing Incomes and Expenses.
 - [tickrs](https://github.com/tarkah/tickrs) - Stock market ticker in the terminal.
 - [vaultbook-lite](https://github.com/franvault/vaultbook-lite) - Pure-Rust, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow simulator, and local SQLite audit logger with compile-time egress host allowlisting.
