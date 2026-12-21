@@ -411,17 +411,29 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [dead-ringer](https://github.com/ztroop/dead-ringer) - A binary diff tool for comparing files in hexadecimal and ASCII.
 - [doxx](https://github.com/bgreenwell/doxx) - Document viewer for Microsoft Word files.
 - [edamame](https://github.com/mijowi/edamame) - A Terminal Markdown editor that stays rendered while you edit.
+- [elio](https://github.com/elio-fm/elio) - Snappy, batteries-included file manager.
 - [ff](https://github.com/anthonyamaro15/file-finder-rust) - A terminal file finder.
 - [FileSSH](https://github.com/JayanAXHF/filessh) - A TUI-based file explorer for remote servers.
 - [FileView](https://github.com/Hiro-Chiba/fileview) - A terminal file browser with image previews, Git status, search, and an MCP server.
 - [flerp](https://github.com/Huseynteymurzade28/flerp) - A TUI for exploring and analyzing text files, PDFs and images.
+- [fontfor](https://github.com/7sDream/fontfor) - Finds fonts that can display a character and previews them.
+- [hazelnut](https://github.com/ricardodantas/hazelnut) - Automated file organizer inspired by Hazel.
+- [heh](https://github.com/ndd7xv/heh) - Hex editor that edits by the nibble.
 - [hexhog](https://github.com/DVDTSB/hexhog) - TUI Hex Editor/Viewer.
 - [joshuto](https://github.com/kamiyaa/joshuto) - Ranger-like terminal file manager written in Rust.
+- [leaf](https://github.com/RivoLink/leaf) - Markdown previewer with a GUI-like experience.
+- [leaves](https://github.com/patonw/leaves) - Disk usage visualizer.
+- [lstr](https://github.com/bgreenwell/lstr) - Fast, minimalist directory tree viewer.
+- [mandible](https://github.com/AS-FOSS/mandible) - Universal manual viewer for CLI tools.
 - [md-tui](https://github.com/henriklovhaug/md-tui) - Markdown renderer in the terminal.
+- [mdfried](https://github.com/benjajaja/mdfried) - Markdown viewer that renders images and big headers.
 - [Monospace](https://github.com/andresmoschini/monospace) - Interactive editor for ASCII and Unicode diagrams with boxes, lines, labels, and self-routing connectors.
 - [nfd2nfc](https://github.com/elgar328/nfd2nfc) - A macOS background service and TUI that converts NFD filenames to NFC in watched folders.
+- [nix-melt](https://github.com/nix-community/nix-melt) - Ranger-like viewer for Nix flake.lock files.
 - [norte](https://github.com/compilando/norte) - Two-pane file manager on one Rust core: terminal, native window, CLI and MCP server for AI agents with scoped permissions.
+- [nothing-less](https://github.com/mpryor/nothing-less) - Pager with advanced tabular data support.
 - [otree](https://github.com/fioncat/otree) - A command line tool to view objects (JSON/YAML/TOML) in TUI tree widget.
+- [projclean](https://github.com/sigoden/projclean) - Cleanup tool for project dependencies and build artifacts.
 - [rada](https://github.com/FormikaDesk/rada-fm) - A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery.
 - [rat-commander](https://github.com/dividebysandwich/rat-commander) - A fully-featured modern spiritual successor to Midnight-Commander with truecolor support and built-in process- and disk-explorer.
 - [rdn](https://github.com/apatrushev/rdn) - Rust port of well known old Dos Navigator.
@@ -429,12 +441,17 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [sheetsui](https://github.com/zaphar/sheetsui) - A terminal based spreadsheet application.
 - [stu](https://github.com/lusingander/stu) - A TUI for AWS S3.
 - [tabiew](https://github.com/shshemi/tabiew) - A lightweight TUI app to view and query CSV files.
+- [tdf](https://github.com/itsjunetime/tdf) - PDF viewer.
 - [Texo](https://github.com/hexaquarks/texo) - A LaTeX resume editor with live PDF preview and optional AI assistance.
 - [traceview](https://github.com/javaLux/traceview) - Tracing and viewing your files and resource landscape.
+- [treemd](https://github.com/Epistates/treemd) - Markdown viewer that browses documents by outline.
 - [TSHTS](https://github.com/SamuelSchlesinger/tshts) - A terminal based spreadsheet application.
+- [twig](https://github.com/workdone0/twig) - JSON and YAML viewer for large files.
+Resumable Google Drive terminal browser and rclone mount.
 - [vib](https://github.com/ayanchavand/vib) - A terminal file browser with LocalSend built in, for managing, organizing and transferring files across devices.
 - [wiper](https://github.com/ikebastuz/wiper) - Disk space analyzer and cleanup tool.
 - [xan](https://github.com/medialab/xan) - A terminal tool for processing CSV files.
+- [xleak](https://github.com/bgreenwell/xleak) - Excel viewer with search and formula display.
 - [xplr](https://github.com/sayanarijit/xplr) - Hackable, minimal, and fast TUI file explorer.
 - [Xylem](https://github.com/andrelnfernandes/xylem) - An XTree/ZTreeWin-style file manager with a directory tree, tagging, batch operations, a built-in terminal and Git.
 - [Yazi](https://github.com/sxyazi/yazi) - Blazing fast terminal file manager written in Rust, based on async I/O.
