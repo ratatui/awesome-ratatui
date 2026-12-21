@@ -812,7 +812,11 @@ Resumable Google Drive terminal browser and rclone mount.
 
 #### Notes and Journaling
 
+- [basalt](https://github.com/erikjuhani/basalt) - Obsidian note manager.
 - [bitefoundry-obsidian](https://github.com/BiteFoundry/obsidian) - Local-first Obsidian vault TUI, CLI, HTTP API, and MCP server with an interactive Braille knowledge graph and SQLite FTS5 search.
+- [clin-rs](https://github.com/reekta92/clin-rs) - Feature-packed note manager inspired by Obsidian.
+- [ekphos](https://github.com/nostacks/ekphos) - Lightweight Markdown research tool inspired by Obsidian.
+- [emeraldian](https://github.com/iamrohithrnair/emeraldian) - Obsidian vault client with live-preview notes and backlinks.
 - [glues](https://github.com/gluesql/glues) - A sync-enabled TUI note-taking app with Git, CSV, and JSON support.
 - [kimün](https://github.com/nico2sh/kimun) - A terminal-based Markdown note taking app that combines an interactive TUI with a scriptable CLI for automation.
 - [MDDock](https://mddock.com) - Local-first Markdown notes app with a full ratatui TUI (live rendering, mermaid, grep) and an MCP server so AI agents read the same notes.
