@@ -836,9 +836,11 @@ Resumable Google Drive terminal browser and rclone mount.
 
 #### Focus, Habits, and Time
 
+- [clock-tui](https://github.com/race604/clock-tui) - Clock with a timer and stopwatch.
 - [focusd](https://github.com/bibekbhusal0/focusd) - A terminal pomodoro timer with daemon, stats, history, streak, and nice interface.
-- [isw](https://gitlab.com/thom-cameron/isw) - A simple terminal stopwatch application for pomodoro etc.
 - [hustle-tracker](https://github.com/adolfousier/hustle-tracker) - A privacy-first TUI to track what apps you use and how long you spend on them.
+- [isw](https://gitlab.com/thom-cameron/isw) - A simple terminal stopwatch application for pomodoro etc.
+- [pomodoro-time-chamber](https://github.com/andersondanilo/pomodoro-time-chamber) - Pomodoro timer that helps you estimate better, with Lua plugins.
 - [Respire](https://github.com/ElevenJune/respire) - A breathing app to take a break directly from your terminal.
 - [rusty-krab-manager](https://github.com/aryakaul/rusty-krab-manager) - A terminal time-management TUI inspired by the Pomodoro technique.
 - [sprout](https://github.com/kb019/sprout) - A terminal habit tracker with GitHub-style activity heatmap, streak tracking and goal management.
@@ -846,6 +848,7 @@ Resumable Google Drive terminal browser and rclone mount.
 - [Tomatui](https://github.com/Hiro-Chiba/tomatui) - A terminal Pomodoro timer with a one-line mode, a full-screen display, and local focus statistics.
 - [void](https://github.com/p6laris/Void) - A focus app with built-in task management, streak tracking, and customizable break schedules.
 - [work-tuimer](https://github.com/Kamyil/work-tuimer) - A TUI for easier time tracking each day, task-per-task with summaries.
+- [zonetimeline-tui](https://github.com/findyourexit/zonetimeline-tui) - Visual time zone comparison with live timeline ribbons, working-hours overlap, and a world map view.
 
 ### 📚 Reading and Learning
 
