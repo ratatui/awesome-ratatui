@@ -67,6 +67,8 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [crepuscularity](https://github.com/softwarecorporation/crepuscularity) - One UI codebase for desktop, web, mobile, terminal, browser extensions, and embedded devices. Write React JSX or our lightweight DSL, get GPUI, Ratatui, SwiftUI, LVGL, and more. Batteries included.
 - [dumo](https://github.com/iddey/dumo) - An embedded-graphics backend that is built on [mplusfonts](https://github.com/iddey/mplusfonts) and has kanji support.
 - [egui-ratatui](https://github.com/gold-silver-copper/egui_ratatui) - A ratatui backend that is also an egui widget. Deploy on web with WebAssembly or ship natively with bevy, macroquad, or eframe.
+- [eye-declare](https://github.com/atuinsh/eye-declare) - Declarative inline TUI rendering with Elm-style update and view, markdown, spinners, and streaming async tasks.
+- [modalkit-ratatui](https://crates.io/crates/modalkit-ratatui) - Vim-style modal editing widgets for building editors and apps such as iamb.
 - [mousefood](https://github.com/ratatui/mousefood) - An embedded-graphics backend for Ratatui.
 - [plurimus](https://github.com/SlightlyFunnyDeal/plurimus) - A Bevy-native terminal renderer: cameras, widgets, and 2d/3d pipelines drawn to terminal cells.
 - [raclettui](https://github.com/ishrut/raclettui) - A wayland layer shell window implementing the ratatui backend with cpu and wgpu rendering.
