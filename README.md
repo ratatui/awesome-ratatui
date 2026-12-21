@@ -465,6 +465,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [FileView](https://github.com/Hiro-Chiba/fileview) - A terminal file browser with image previews, Git status, search, and an MCP server.
 - [flerp](https://github.com/Huseynteymurzade28/flerp) - A TUI for exploring and analyzing text files, PDFs and images.
 - [fontfor](https://github.com/7sDream/fontfor) - Finds fonts that can display a character and previews them.
+- [gdirect](https://github.com/mizorewww/gdirect) - A resumable Google Drive browser with an rclone mount.
 - [hazelnut](https://github.com/ricardodantas/hazelnut) - Automated file organizer inspired by Hazel.
 - [heh](https://github.com/ndd7xv/heh) - Hex editor that edits by the nibble.
 - [hexhog](https://github.com/DVDTSB/hexhog) - TUI Hex Editor/Viewer.
@@ -495,7 +496,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [treemd](https://github.com/Epistates/treemd) - Markdown viewer that browses documents by outline.
 - [TSHTS](https://github.com/SamuelSchlesinger/tshts) - A terminal based spreadsheet application.
 - [twig](https://github.com/workdone0/twig) - JSON and YAML viewer for large files.
-Resumable Google Drive terminal browser and rclone mount.
 - [vib](https://github.com/ayanchavand/vib) - A terminal file browser with LocalSend built in, for managing, organizing and transferring files across devices.
 - [wiper](https://github.com/ikebastuz/wiper) - Disk space analyzer and cleanup tool.
 - [xan](https://github.com/medialab/xan) - A terminal tool for processing CSV files.
