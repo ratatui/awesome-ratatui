@@ -607,29 +607,38 @@ Resumable Google Drive terminal browser and rclone mount.
 
 #### Communications and Social
 
+- [bitchat-tui](https://github.com/vaibhav-mattoo/bitchat-tui) - Peer-to-peer Bluetooth encrypted chat.
 - [Chat-gRPC](https://github.com/Atheer2104/chat-grpc) - A Real-time Chat Microservice built in Rust using gRPC, including a TUI client.
 - [concord](https://github.com/chojs23/concord) - A TUI client for Discord.
+- [eipi.boo](https://github.com/bytehunt/eipi.boo) - A 2D world of anonymous confession cards served over SSH.
 - [faro](https://github.com/harababurel/faro) - An unofficial Signal client for the terminal, built for tmux and SSH.
 - [Franking](https://github.com/blackopsrepl/Franking) - A TUI email client with an app-owned IMAP/SMTP engine, PGP and S/MIME, and a local maildir backend.
 - [heatsync-tui](https://github.com/mellen9999/heatsync-tui) - Twitch, Kick and YouTube live chat in the terminal, with real emotes and vim keys.
 - [hnr](https://github.com/prasanthj/hnr) - A terminal UI for Hacker News — browse feeds, read threaded comments, vote, reply, search, and bookmark.
 - [hopchat](https://github.com/bahdotsh/hopchat) - Offline, end-to-end encrypted chat for your local network, with no server, internet or accounts.
 - [iamb](https://github.com/ulyssa/iamb) - A matrix chat client with vim keybindings.
+- [late-sh](https://github.com/mpiorowski/late-sh) - Cozy clubhouse with chat, games, and tech news served over SSH.
 - [lobtui](https://github.com/pythops/lobtui) - TUI for lobste.rs website.
 - [matrix-rat](https://github.com/tylerstyle/matrix-rat) - A mouse-friendly, end-to-end encrypted Matrix client for the terminal, built with Ratatui. The same UI runs in the browser and on phones.
 - [mxr](https://github.com/planetaryescape/mxr) - Local-first email client with Vim-style navigation, multi-account sync, and full-text search.
 - [nostui](https://github.com/akiomik/nostui) - A TUI client for Nostr.
 - [omaro](https://github.com/Rolv-Apneseth/omaro) - TUI for the lobste.rs website.
+- [perch](https://github.com/ricardodantas/perch) - Social client for Mastodon and Bluesky.
 - [rail](https://github.com/vitosans/rail) - A local-first terminal mail client for Gmail and Microsoft 365.
 - [rtg](https://github.com/bercly0b/rtg) - Fast, vim-like Telegram TUI client, built on TDLib.
 - [rvIRC](https://github.com/KaraZajac/rvIRC) - A TUI client for IRC.
+- [siggy](https://github.com/johnsideserf/siggy) - Signal messenger client with Vim keybindings.
+- [tdl-next](https://github.com/beautifulrem/tdl-next) - Resumable Telegram downloader, uploader, and exporter.
 - [teams](https://github.com/BiteFoundry/teams) - A terminal UI, CLI, local HTTP API, and MCP server for Microsoft Teams with inline terminal images and SQLite FTS5 search.
+- [termtastic](https://github.com/acelot/termtastic) - Meshtastic console client.
 - [tgt](https://github.com/FedericoBruzzone/tgt) - A TUI for Telegram written in Rust.
 - [tincan](https://github.com/bilalyazicioglu/tincan-cli) - Peer-to-peer voice and text chat with no server.
+- [tmail](https://github.com/tuna4ll/tmail) - Email client with a spatial workspace.
 - [tmpmail](https://github.com/qorvyx/tmpmail) - Disposable email in the terminal, with live mail and one-key verification codes.
 - [tsuchita](https://github.com/kamiyaa/tsuchita) - A client-server notification center for desktop notifications on Linux.
 - [tuisky](https://github.com/sugyan/tuisky) - TUI client for Bluesky.
 - [twitch-tui](https://github.com/Xithrius/twitch-tui) - Twitch chat in the terminal.
+- [wptui](https://github.com/Andiveli/wptui) - Keyboard-driven WhatsApp client.
 - [youtube-chat-rs](https://github.com/efekrskl/youtube-chat-rs) - A terminal UI for viewing YouTube live chat.
 
 ### 👨‍💻 System Administration
