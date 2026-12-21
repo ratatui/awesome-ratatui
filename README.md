@@ -56,7 +56,8 @@ Here you will find a list of TUI crates and applications that are made for or us
     - [Focus, Habits, and Time](#focus-habits-and-time)
   - [📚 Reading and Learning](#-reading-and-learning)
   - [🎵 Music and Media](#-music-and-media)
-    - [Music and Audio](#music-and-audio)
+    - [Players and Streaming Clients](#players-and-streaming-clients)
+    - [Audio Tools and Production](#audio-tools-and-production)
     - [Books, Video, and Creative Media](#books-video-and-creative-media)
   - [🎮 Games and Entertainment](#-games-and-entertainment)
   - [🔬 Science, Math, and Exploration](#-science-math-and-exploration)
@@ -892,49 +893,68 @@ Resumable Google Drive terminal browser and rclone mount.
 
 ### 🎵 Music and Media
 
-#### Music and Audio
+#### Players and Streaming Clients
 
-- [angry-duiker](https://gitlab.com/fizzizist/angry-duiker-2) - A TUI for streaming music from network media servers using DLNA.
 - [almavorn](https://github.com/Molten-Zharr/Almavorn) - A customizable music player for both desktop and terminal - choose GUI or TUI version. Streaming services, local files, statistics, lyrics and more.
-- [asak](https://github.com/chaosprint/asak) - A cross-platform audio recording/playback CLI tool.
+- [angry-duiker](https://gitlab.com/fizzizist/angry-duiker-2) - A TUI for streaming music from network media servers using DLNA.
 - [audium](https://github.com/takashialpha/audium) - A keyboard-driven music app for people who live in the terminal.
-- [bytebeat-rs](https://github.com/chaosprint/bytebeat-rs) - A terminal tool for generating music from bytebeat expressions.
 - [classfi](https://github.com/carmiac/classfi) - A focused streaming music player for classical music.
 - [cloofy](https://github.com/parda21/cloofy) - Spotify and YouTube Music client that plays on its own, with Home, Spotify's DJ, synced lyrics and real cover art.
+- [CNMPlayer](https://github.com/professor-lee/CNMPlayer) - A cross-platform Netease Cloud Music player with audio visualization.
 - [deezer-tui](https://github.com/Tatayoyoh/deezer-tui) - Deezer music TUI with included background player.
+- [Feather](https://github.com/13unk0wn/Feather) - A lightweight YouTube Music client.
 - [fum](https://github.com/qxb3/fum) - A fully ricable tui-based music client.
-- [glicol-cli](https://github.com/glicol/glicol-cli) - Cross-platform music live coding in terminal.
 - [gtm](https://github.com/craftty-org/gtm) - Feature rich audio player built for terminal enthusiasts.
 - [hark](https://github.com/junaydirfan/hark) - A light terminal podcast player for any public RSS feed, with its own audio engine, chapters and OPML import.
-- [lrxed](https://github.com/LunaPresent/lrxed) - A TUI application for synchronizing lyrics.
-- [miditui](https://github.com/pinkpixel-dev/miditui) - A terminal MIDI player and multi-track piano roll visualizer with SoundFont synthesis.
+- [jellyfin-tui](https://github.com/dhonus/jellyfin-tui) - A music streaming client for Jellyfin.
 - [miniam](https://github.com/Wian1977/miniam) - Apple Music in the terminal with true-color album art and a live spectrum that follows each frequency band.
+- [music-tui](https://github.com/WindustH/music-tui) - An MPD-backed music player with covers, synced lyrics, and a visualizer.
 - [myx](https://github.com/HaseebKhalid1507/Myx) - Modern Spotify player for the terminal. With reactive themes.
 - [NoctaVox](https://github.com/Jaxx497/noctavox) - A lightweight, customizable TUI music player for local files.
-- [oosc-rs](https://github.com/karasikq/oosc-rs) - A terminal synthesizer that builds sounds from layered waveforms.
+- [nori](https://github.com/norifm/nori) - A Navidrome, YouTube Music, and SoundCloud player.
 - [Oscilla](https://github.com/Noven-Signal/Oscilla) - A lightweight TUI music player for local audio playback, featuring smooth 60 FPS visualizations.
-- [O₂](https://github.com/coignard/o2) - Rust port of the ORCΛ esoteric programming language and terminal livecoding environment.
 - [pova](https://github.com/P0r0ro/pova) - YouTube Music in the terminal with a btop-style layout, a cava-based visualizer, synced lyrics and album art.
+- [qobine](https://github.com/SofusA/qobine) - A Qobuz player with TUI, web, and RFID interfaces.
+- [ratune](https://github.com/acmagn/ratune) - A customizable Subsonic music client.
+- [rmpc](https://github.com/mierak/rmpc) - A configurable MPD client with album art via terminal image protocols.
 - [roon-tui](https://github.com/TheAppgineer/roon-tui) - Roon Remote for the terminal.
 - [rs-pug](https://github.com/JustRoccat/rs-pug) - A Neovim-inspired asynchronous music player with a reactive audio visualizer.
 - [rustune](https://github.com/dzulfikar08/rustune) - A terminal music player with YouTube search, synced lyrics, Internet radio and Winamp skins.
-- [rusty-pipes](https://github.com/dividebysandwich/rusty-pipes) - Sample-based, MIDI-controlled virtual pipe organ instrument.
-- [scope-tui](https://github.com/alemidev/scope-tui) - A terminal audio scope with waveform, vector, and frequency views.
 - [serenIT](https://github.com/ElevenJune/serenIT) - An ambient sound player directly from your terminal.
-- [sgram-tui](https://github.com/arian-shamaei/sgram-tui) - A calibrated spectrogram analyzer for live mic or audio files, with labeled PNG figure export and a headless render mode.
 - [smyx](https://github.com/ayanchavand/Smyx) - A sleek, beautiful music player for Navidrome / OpenSubsonic with dynamic themes.
 - [sonora-tui](https://github.com/ColinTenaguillo/sonora-tui) - A terminal music player for TIDAL, Spotify, Apple Music, Deezer, YouTube Music, Subsonic and local files, with hi-res playback, synced lyrics and scrobbling.
 - [sparkplayer](https://github.com/dividebysandwich/sparkplayer/tree/main) - A fun terminal based media player with album art and video support.
 - [spotatui](https://github.com/LargeModGames/spotatui) - Spotify client with native streaming, synced lyrics, and audio visualization. A direct fork of spotify-tui with continued development and new features.
 - [spotify-player](https://github.com/aome510/spotify-player) - An independently developed Spotify player with full feature parity.
+- [tonus](https://github.com/lekspa/tonus) - Minimal terminal music player for offline playback.
 - [trill](https://github.com/junaydirfan/trill) - A lean Spotify client that plays through Spotify's own player, with synced lyrics, an EQ and local suggestions.
 - [trollstov](https://github.com/hikikones/troll) - A music player for the terminal where your files and their metadata are all you need.
-- [Tuitar](https://github.com/orhun/tuitar) - A portable guitar training tool.
 - [tusic](https://github.com/eminfedar/tusic) - Lightweight TUI Music Player. Play from YouTube or ~/Music folder easily.
+- [yatui](https://github.com/yamusic/yamusic) - A Yandex Music client.
 - [Youta](https://github.com/vitaly-zdanevich/youta) - An audio player for YouTube, Yandex Music, podcasts, audiobooks, radio, and local files.
+- [ytermusic](https://github.com/ccgauche/ytermusic) - A YouTube Music client.
+- [ytkew](https://github.com/dtDhruv/ytkew) - A YouTube Music player inspired by kew.
 - [ytmusic-tui](https://github.com/WakaTaira/ytmusic-tui) - A TUI client for YouTube Music with Vim-style navigation and desktop media-control integration.
 - [ytui-music](https://github.com/sudipghimire533/ytui-music) - Listen to music from YouTube in the terminal.
-- [tonus](https://github.com/lekspa/tonus) - Minimal terminal music player for offline playback.
+
+#### Audio Tools and Production
+
+- [asak](https://github.com/chaosprint/asak) - A cross-platform audio recording/playback CLI tool.
+- [bytebeat-rs](https://github.com/chaosprint/bytebeat-rs) - A terminal tool for generating music from bytebeat expressions.
+- [glicol-cli](https://github.com/glicol/glicol-cli) - Cross-platform music live coding in terminal.
+- [lrxed](https://github.com/LunaPresent/lrxed) - A TUI application for synchronizing lyrics.
+- [miditui](https://github.com/pinkpixel-dev/miditui) - A terminal MIDI player and multi-track piano roll visualizer with SoundFont synthesis.
+- [oosc-rs](https://github.com/karasikq/oosc-rs) - A terminal synthesizer that builds sounds from layered waveforms.
+- [O₂](https://github.com/coignard/o2) - Rust port of the ORCΛ esoteric programming language and terminal livecoding environment.
+- [rusty-pipes](https://github.com/dividebysandwich/rusty-pipes) - Sample-based, MIDI-controlled virtual pipe organ instrument.
+- [scope-tui](https://github.com/alemidev/scope-tui) - A terminal audio scope with waveform, vector, and frequency views.
+- [sgram-tui](https://github.com/arian-shamaei/sgram-tui) - A calibrated spectrogram analyzer for live mic or audio files, with labeled PNG figure export and a headless render mode.
+- [sotf](https://github.com/pierreaubert/sotf) - An audio toolkit that optimizes the sound of headphones and speakers.
+- [soundscope](https://github.com/bananaofhappiness/soundscope) - Real-time analysis of audio files, system audio, and microphone input.
+- [termixer](https://github.com/l00sed/termixer) - A two-deck mixer with sample pads and a sequencer.
+- [tui-wave](https://github.com/biomassa/tui-wave) - An audio file editor.
+- [Tuitar](https://github.com/orhun/tuitar) - A portable guitar training tool.
+- [wiremix](https://github.com/tsowell/wiremix) - A simple audio mixer for PipeWire.
 
 #### Books, Video, and Creative Media
 
