@@ -665,10 +665,14 @@ Resumable Google Drive terminal browser and rclone mount.
 - [kftui](https://github.com/hcavarsan/kftray/blob/main/README.md#kftui) - A TUI to manage multiple kubectl port-forward commands, with support for UDP and Kubernetes proxy.
 - [kubectl-watch](https://github.com/imuxin/kubectl-watch) - A kubectl plugin to provide a pretty delta change view of being watched Kubernetes resources.
 - [kubetui](https://github.com/sarub0b0/kubetui) - TUI for real-time monitoring of Kubernetes resources.
+- [kudu](https://github.com/pythops/kudu) - Create and manage virtual machines on Linux.
 - [oxker](https://github.com/mrjackwills/oxker) - Simple TUI to view & control Docker containers.
 - [reeve](https://github.com/yetidevworks/reeve) - Manages a local web stack as per-user services: Caddy, Apache or nginx, per-vhost PHP-FPM versions, databases, local SSL, and wildcard DNS.
+- [sofka](https://github.com/nklmilojevic/sofka) - Async Kubernetes TUI built on kube-rs.
 - [stevedore](https://github.com/takumiymd/stevedore) - A fast, keyboard-driven terminal UI for managing Docker containers and Compose stacks.
+- [talos-pilot](https://github.com/Handfish/talos-pilot) - Talos node monitoring, log streaming, and etcd health.
 - [virsh-tui](https://github.com/SyscallBrain/virsh-tui) - Manage libvirt virtual machines with Vim keys and live CPU, memory, disk and network graphs, showing the virsh command behind every action.
+- [vm-curator](https://github.com/mroboff/vm-curator) - Build and manage QEMU/KVM virtual machines.
 
 #### OS, Storage, and Package Management
 
