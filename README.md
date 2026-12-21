@@ -763,6 +763,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Phone-OS](https://github.com/Julien-cpsn/Phone-OS) - A modern Phone OS for ESP32 CYD (Cheap Yellow Display).
 - [qmassa!](https://github.com/ulissesf/qmassa) - Displays GPU devices usage stats on Linux.
 - [quokka](https://github.com/dutradotdev/quokka) - A TUI to inspect and tidy a USB-connected iPhone from macOS: storage, apps, media, syslog viewer.
+- [sdrtop](https://github.com/musithang/sdrtop) - Monitor for SDR hardware.
 - [suzui-rs](https://github.com/thatdevsherry/suzui-rs) - A terminal viewer for Suzuki engine data over the Suzuki Serial Data Line.
 - [tegratop](https://github.com/pythops/tegratop) - TUI monitoring tool (top like) for Nvidia jetson boards.
 - [thinkfan-tui](https://github.com/karjonas/thinkfan-tui) - A terminal-based Linux application for fan control and temperature monitoring on ThinkPad laptops.
@@ -827,6 +828,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [quick-note](https://github.com/daniel-valencia-ts/quick-note) - A simple note-taking tool.
 - [revw](https://github.com/rlelf/revw) - A vim-like TUI for managing notes and resources.
 - [rucola](https://github.com/Linus-Mussmaecher/rucola) - Terminal-based markdown note manager.
+- [shiki](https://github.com/sazardev/shiki) - Yazi-style note-taking app with git-backed notebooks.
 - [Shoin](https://github.com/nol00p/Shoin) - A distraction-free Markdown editor with Vim keys, live preview, math and Mermaid diagrams.
 - [tmmpr](https://github.com/tanciaku/tmmpr) - (Archived) Terminal mind mapper.
 - [tui-journal](https://github.com/AmmarAbouZor/tui-journal) - Journaling/Notes-taking terminal-based app.
@@ -883,6 +885,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Papr](https://github.com/AfrozSaqlain/Papr) - Find, download, and organize arXiv papers.
 - [repeater](https://github.com/shaankhosla/repeater) - Spaced-repetition flashcards.
 - [rsstig](https://github.com/indium114/rsstig) - An unconventional terminal RSS/Atom reader.
+- [russ](https://github.com/ckampfe/russ) - RSS reader with vim-like controls.
 - [scribe](https://github.com/programmersd21/scribe) - Offline, CPU-only speech-to-text in the terminal. Transcribe local audio files or URLs, stream transcripts, and export results.
 - [scriptor](https://github.com/giacomopiccinini/scriptor) - A (medieval) local speech-to-text TUI & CLI.
 - [synd](https://github.com/ymgyt/syndicationd) - A TUI feed viewer.
