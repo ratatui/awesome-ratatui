@@ -181,31 +181,46 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 #### Source Control and Collaboration
 
 - [blippy](https://github.com/AksharP5/blippy) - A keyboard-first TUI for GitHub issues and pull requests.
+- [clove](https://github.com/pierre-borckmans/clove) - Copy-on-write Git worktrees with dependencies preinstalled.
 - [ComfyGit](https://github.com/comfy-home/ComfyGit) - All-In-One: Centralised multi-project management, Changelog generator, Version bumper & CLI tool introducing a new ComfyGitFlow.
 - [deadbranch](https://github.com/armgabrielyan/deadbranch) - A TUI for cleaning stale Git branches safely.
 - [diffler](https://github.com/matheusfillipe/diffler) - A magit-style git TUI where you stage, review pull requests and CI, and leave comments in the diff for your coding agent to answer.
 - [drydock](https://github.com/yetidevworks/drydock) - A live dashboard for a fleet of Git repos, showing what's uncommitted, unpushed, and unreleased across all of them.
 - [Forge TUI](https://github.com/creature-studio/forge) - Terminal file manager, Git client, code search, and integrated terminal with mouse and keyboard support.
 - [forgetop](https://github.com/magna-nz/forgetop) - Pull requests, work items, and CI pipelines from GitHub, GitLab, Azure DevOps, Bitbucket, Linear, and Jira in one queue.
+- [ghgrab](https://github.com/abhixdd/ghgrab) - Browses and downloads files from GitHub, GitLab, and Codeberg repositories.
 - [giff](https://github.com/bahdotsh/giff) - A TUI for Git diffs with interactive rebase support.
 - [gimoji](https://github.com/zeenix/gimoji) - Makes it easy to add emojis to your Git commit messages.
 - [git-barber](https://github.com/rekurt/git-barber) - A TUI for cleaning up merged Git branches, including squash and rebase merges.
+- [git-mq](https://github.com/stefanpenner/git-mq) - Local PRs, stacked worktrees and a merge queue in Git refs.
+- [git-plumber](https://github.com/ejiektpobehuk/git-plumber) - Explores Git internals.
 - [git-time-machine](https://github.com/dinakars777/git-time-machine) - Visual Git reflog TUI for undoing Git mistakes.
+- [gitoui](https://github.com/NayJi7/gitoui) - Git client with a rich commit graph.
+- [gitpane](https://github.com/affromero/gitpane) - Multi-repo Git dashboard.
 - [Gitside](https://github.com/dev-bhaskar8/gitside) - A responsive, mouse-friendly Git source-control TUI for full terminals and narrow tmux panes.
 - [gitty](https://github.com/VedangP57/gitty) - A terminal Git client with the GitHub Desktop experience: history, line staging, fetch, pull and push.
 - [gitui](https://github.com/gitui-org/gitui) - Terminal UI for Git.
 - [gitv](https://github.com/jayanaxhf/gitv) - A beautiful, feature-rich and performant terminal client for GitHub issues.
+- [gitwig](https://github.com/tareqmy/gitwig) - Fast, keyboard-driven multi-repo Git client.
 - [glab-tui](https://github.com/rcieri/glab-tui) - A TUI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, pipelines, and releases.
 - [glim](https://github.com/junkdog/glim) - Monitor GitLab continuous integration and delivery pipelines and projects.
 - [gwm](https://github.com/kbrdn1/gwm-cli) - A Git worktree manager: CLI and TUI in one binary, native libgit2, per-repo declarative bootstrap, and AI agent session tracking.
 - [Invocra](https://github.com/dsszs3333/invocra) - A terminal dashboard for GitLab CI across projects and servers, with per-project branch selection, searchable logs, and job actions.
+- [jjfx](https://github.com/Jarvvski/jjfx) - Jujutsu workspace manager that also drives coding agents.
+- [jk](https://github.com/joshka/jk) - Log-first interface for Jujutsu.
+- [keifu](https://github.com/trasta298/keifu) - Git commit graph navigator.
+- [lazydiff](https://github.com/Ataraxy-Labs/lazydiff) - Git diff reviewer with annotations for coding agents.
 - [lazyjj](https://github.com/Cretezy/lazyjj) - A TUI for the Jujutsu version-control system.
 - [Livediff](https://github.com/SoCkEt7/Livediff) - Real-time terminal file diff monitoring TUI.
+- [lumen](https://github.com/jnsahaj/lumen) - Git diff viewer with AI-generated commit messages and change summaries.
+- [oyui](https://github.com/emilien-jegou/oyui) - Merge tool and interactive diff editor for Jujutsu and Git.
+- [quinjet](https://github.com/pulkitxm/quinjet) - Keyboard-first Git source control with syntax-highlighted diffs.
 - [Rivet Git](https://github.com/ririv/rvgit) - A terminal dashboard for multiple Git repositories that lets you search and run the Git actions available for the selected repo.
 - [rootle](https://github.com/rootledev/rootle) - A modal TUI for browsing GitHub and other source-control services with column views and syntax-highlighted previews.
 - [runline](https://github.com/programmersd21/runline) - A keyboard-first terminal client for watching and acting on GitHub Actions runs.
 - [serie](https://github.com/lusingander/serie) - A rich Git commit graph in your terminal.
 - [tuitree](https://github.com/8thlyr/tuitree) - A dashboard for Git worktrees and their GitHub PRs, built for running several coding agents in parallel.
+- [whathaveidone](https://github.com/heroheman/whathaveidone) - Summarizes your Git history for daily standups.
 - [wrkflw](https://github.com/bahdotsh/wrkflw) - A TUI for validating and executing GitHub Actions workflows locally.
 
 #### Code Search, Editing, and Review
