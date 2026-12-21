@@ -940,11 +940,14 @@ Resumable Google Drive terminal browser and rclone mount.
 
 - [Absotui](https://github.com/pdwaldrop/absotui) - A fast, keyboard-driven TUI client for Audiobookshelf (self-hosted audiobook/podcast server).
 - [bookokrat](https://github.com/bugzmanov/bookokrat) - A full-featured EPUB / PDF e-book reader with Vim keybindings.
+- [ffdash](https://github.com/bcherb2/ffdash) - A batch AV1 and VP9 video encoding dashboard.
 - [Grimoire](https://github.com/kelsierbot/GrimoireTUI) - A cozy writing desk for novels.
+- [live-ascii](https://github.com/Arcelyth/live-ascii) - Renders Live2D Cubism models with face tracking.
 - [mal-cli](https://github.com/L4z3x/mal-cli) - A terminal client for MyAnimeList.
 - [managarr](https://github.com/Dark-Alex-17/managarr) - A TUI and CLI for managing Sonarr, Radarr, and other Servarr applications.
 - [manga-tui](https://github.com/josueBarretogit/manga-tui) - Terminal-based manga reader and downloader with image support.
 - [MovieBox-TUI](https://github.com/mesamirh/MovieBox-Tui) - Terminal client for discovering and downloading movies and series, with playback in mpv, VLC, or IINA.
+- [petiglyph](https://github.com/petipoua/petiglyph) - Turns images and videos into custom font glyphs.
 - [ratslate](https://github.com/azihsoyn/ratslate) - An infinite-canvas whiteboard driven by the mouse.
 - [readio](https://github.com/hrhrng/readio) - A terminal ebook reader for EPUB, PDF, Markdown, and plain text with optional local text-to-speech.
 - [red-table](https://github.com/volker-schukai/red-table) - A keyboard-driven terminal image browser for inspecting, comparing, and selecting photos.
@@ -953,6 +956,7 @@ Resumable Google Drive terminal browser and rclone mount.
 - [tubetui](https://github.com/polblancoo/tubetui) - A YouTube client with tabs, subscriptions, and video embedded in kitty via mpv.
 - [tui-slides](https://github.com/Chleba/tui-slides) - Terminal presentation program with modern TUI.
 - [visualvault](https://github.com/mikeleppane/visualvault) - A TUI for organizing media files.
+- [youtube-tui](https://github.com/Siriusmart/youtube-tui) - An aesthetically pleasing YouTube client.
 - [ytsub](https://github.com/sarowish/ytsub) - A subscriptions only TUI YouTube client.
 
 ### 🎮 Games and Entertainment
