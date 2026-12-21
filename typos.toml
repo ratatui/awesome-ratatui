@@ -8,3 +8,4 @@ mirro = "mirro"     # mirro-rs
 serie = "serie"
 reviewr = "reviewr"   # herdr-reviewr
 arbitre = "arbitre"   # workflow linter
+maka = "maka"   # apache/maka
