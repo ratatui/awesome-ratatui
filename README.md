@@ -707,13 +707,15 @@ Resumable Google Drive terminal browser and rclone mount.
 
 #### Batch, Database, and Cluster Operations
 
+- [flowrs](https://github.com/jvanbuel/flowrs) - A k9s-style TUI for monitoring and managing Apache Airflow DAGs, runs, tasks and logs.
 - [lazyslurm](https://github.com/hill/lazyslurm) - A lazygit-style terminal UI for Slurm. Monitor jobs, tail logs, and inspect nodes and partitions.
 - [pgmon](https://github.com/nbari/pgmon) - A TUI for monitoring PostgreSQL databases.
 - [pgtui](https://codeberg.org/kdwarn/pgtui) - A PostgreSQL TUI client that uses your terminal editor for inserts and updates.
+- [redis-rover](https://github.com/danik-tro/redis-rover) - A keyboard-driven Redis TUI for browsing keys, editing values, and monitoring live server metrics with safety.
 - [slurmer](https://github.com/wjwei-handsome/Slurmer) - A TUI for monitoring and managing SLURM jobs.
 - [sqwatch](https://github.com/fedonman/sqwatch) - A live SLURM queue dashboard.
+- [turm](https://github.com/karimknaebel/turm) - A TUI for the Slurm Workload Manager to view, tail logs, and cancel jobs.
 - [Yozefu](https://github.com/MAIF/yozefu/) - A TUI for exploring data of a Kafka cluster.
-- [redis-rover](https://github.com/danik-tro/redis-rover) - A keyboard-driven Redis TUI for browsing keys, editing values, and monitoring live server metrics with safety.
 
 ### 🔌 Hardware and Embedded
 
