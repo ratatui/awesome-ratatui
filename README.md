@@ -627,6 +627,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [mxr](https://github.com/planetaryescape/mxr) - Local-first email client with Vim-style navigation, multi-account sync, and full-text search.
 - [nostui](https://github.com/akiomik/nostui) - A TUI client for Nostr.
 - [omaro](https://github.com/Rolv-Apneseth/omaro) - TUI for the lobste.rs website.
+- [outlook](https://github.com/BiteFoundry/outlook) - Terminal UI, CLI, local HTTP API, and MCP server for Microsoft Outlook mail, calendar, contacts, and To Do with offline SQLite FTS5 search.
 - [perch](https://github.com/ricardodantas/perch) - Social client for Mastodon and Bluesky.
 - [rail](https://github.com/vitosans/rail) - A local-first terminal mail client for Gmail and Microsoft 365.
 - [rtg](https://github.com/bercly0b/rtg) - Fast, vim-like Telegram TUI client, built on TDLib.
