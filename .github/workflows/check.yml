@@ -98,8 +98,14 @@ jobs:
         uses: Swatinem/rust-cache@v2.9.3
       - name: Run tests
         run: cargo test --locked
+      # README.md is generated from data/. Contributors who edit it by hand, or forget to
+      # regenerate it, get an annotation on the file saying how to fix it.
       - name: Check README.md matches data/
-        run: cargo run --locked --bin readme -- --check
+        run: |
+          if ! cargo run --locked --bin readme -- --check; then
+            echo "::error file=README.md::README.md is generated from data/. Run \`cargo run --bin readme\` and commit the result. See contributing.md."
+            exit 1
+          fi
       # A merged pull request whose project is ready, so this doesn't change any
       # labels or comments. The token here can only read.
       - name: Check a known good pull request
