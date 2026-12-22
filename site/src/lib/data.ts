@@ -101,10 +101,30 @@ function loadEntries(stats: Record<string, Stats>): Entry[] {
       const raw = parse(readFileSync(join(dir, file), "utf8")) as Omit<Entry, "slug" | "stats">;
       return { ...raw, slug, stats: stats[slug] ?? {}, image: screenshot(slug) };
     })
-    .sort((a, b) => a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
+    .sort(byStars);
 }
 
-export const sections = loadSections();
+// Within a section the best-known projects lead; ties and unmeasured ones go A–Z.
+function byStars(a: Entry, b: Entry): number {
+  const stars = (b.stats.stars ?? 0) - (a.stats.stars ?? 0);
+  return stars || a.name.toLowerCase().localeCompare(b.name.toLowerCase());
+}
+
+// The site opens with Apps, which make a stronger first impression than Libraries. README.md keeps
+// the order in sections.toml.
+const SITE_ORDER = ["apps", "libraries"];
+
+function siteOrder(all: Section[]): Section[] {
+  const top = (section: Section) => (section.level === 2 ? section.id : section.parents[0]);
+  const rank = (section: Section) => {
+    const index = SITE_ORDER.indexOf(top(section));
+    return index === -1 ? SITE_ORDER.length : index;
+  };
+  // Array.prototype.sort is stable, so sections keep their order within each top-level group.
+  return [...all].sort((a, b) => rank(a) - rank(b));
+}
+
+export const sections = siteOrder(loadSections());
 const stats = await loadStats();
 export const entries = loadEntries(stats);
 
@@ -121,6 +141,25 @@ export function entriesIn(sectionId: string): Entry[] {
 export function children(sectionId: string): Section[] {
   return sections.filter((section) => section.parents.at(-1) === sectionId);
 }
+
+/**
+ * The featured row: the most-starred projects that have a screenshot, at most one from each
+ * second-level section so a single category doesn't fill it.
+ */
+export const featured: Entry[] = (() => {
+  const picked: Entry[] = [];
+  const used = new Set<string>();
+  for (const entry of entries) {
+    if (!entry.image || entry.stats.archived) continue;
+    const section = sectionById.get(entry.section)!;
+    const group = section.level === 2 ? section.id : (section.parents[1] ?? section.id);
+    if (used.has(group)) continue;
+    used.add(group);
+    picked.push(entry);
+    if (picked.length === 8) break;
+  }
+  return picked;
+})();
 
 export const topSections = sections.filter((section) => section.level === 2);
 
