@@ -25,29 +25,12 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
   </section>
 
   <div class="wrap layout">
-    <aside class="sidebar">
-      <SectionNav />
-    </aside>
-
-    <div class="content">
-      <div class="toolbar" role="search">
-        <label class="search">
-          <span class="visually-hidden">Search projects</span>
-          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"
-            ><path
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              d="m21 21-4.3-4.3M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z"></path></svg
-          >
-          <input id="q" type="search" placeholder={`Search ${entries.length} projects`} autocomplete="off" />
-          <kbd>/</kbd>
-        </label>
+    <aside class="sidebar" id="sidebar">
+      <div class="view">
         <div class="sort" role="radiogroup" aria-label="Order">
-          <label><input type="radio" name="sort" value="section" checked /><span>By section</span></label>
-          <label><input type="radio" name="sort" value="stars" /><span>Most stars</span></label>
-          <label><input type="radio" name="sort" value="pushed" /><span>Recently active</span></label>
+          <label><input type="radio" name="sort" value="section" checked /><span>Sections</span></label>
+          <label><input type="radio" name="sort" value="stars" /><span>Stars</span></label>
+          <label><input type="radio" name="sort" value="pushed" /><span>Updated</span></label>
         </div>
         <label class="jump">
           <span class="visually-hidden">Jump to section</span>
@@ -65,7 +48,10 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
         </label>
         <p class="count" id="count" aria-live="polite"></p>
       </div>
+      <SectionNav />
+    </aside>
 
+    <div class="content">
       <div id="grouped">
         {
           sections.map((section) => {
@@ -114,6 +100,10 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
   const flat = document.querySelector<HTMLElement>("#flat")!;
   const empty = document.querySelector<HTMLElement>("#empty")!;
   const count = document.querySelector<HTMLElement>("#count")!;
+  const sidebar = document.querySelector<HTMLElement>("#sidebar")!;
+  const results = document.querySelector<HTMLElement>(".content")!;
+  // The search box lives in the site header; on this page it filters in place.
+  query.form!.addEventListener("submit", (event) => event.preventDefault());
   const cards = [...document.querySelectorAll<HTMLElement>("[data-card]")];
   const groups = [...document.querySelectorAll<HTMLElement>("[data-group]")];
 
@@ -155,8 +145,10 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
       grouped.hidden = true;
     }
 
+    // The section list only describes the grouped view.
+    sidebar.classList.toggle("flat-view", sort !== "section");
     empty.hidden = visible.length > 0;
-    count.textContent = terms.length ? `${visible.length} of ${cards.length}` : "";
+    count.textContent = terms.length ? `${visible.length} of ${cards.length} match` : "";
     syncUrl(terms.join(" "), sort);
   }
 
@@ -177,44 +169,55 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
   if (initialSort) initialSort.checked = true;
 
   const jump = document.querySelector<HTMLSelectElement>("#jump")!;
+  // Going to a section needs the grouped, unfiltered view, or the target may be hidden.
+  function showSections() {
+    const radio = document.querySelector<HTMLInputElement>('input[name="sort"][value="section"]')!;
+    if (radio.checked && !query.value) return;
+    radio.checked = true;
+    query.value = "";
+    render();
+  }
+
   jump.addEventListener("change", () => {
     if (!jump.value) return;
-    const radio = document.querySelector<HTMLInputElement>('input[name="sort"][value="section"]')!;
-    if (!radio.checked || query.value) {
-      radio.checked = true;
-      query.value = "";
-      render();
-    }
+    showSections();
     location.hash = jump.value;
     jump.value = "";
   });
 
-  query.addEventListener("input", render);
+  for (const link of document.querySelectorAll<HTMLAnchorElement>(".section-nav a")) {
+    link.addEventListener("click", showSections);
+  }
+
+  // Results start at the top of the list; don't leave the reader scrolled past them.
+  query.addEventListener("input", () => {
+    render();
+    if (results.getBoundingClientRect().top < stuckBottom()) results.scrollIntoView();
+  });
+  // A new order starts from its first card, so go back to the top of the list.
   for (const radio of document.querySelectorAll('input[name="sort"]')) {
-    radio.addEventListener("change", render);
+    radio.addEventListener("change", () => {
+      render();
+      if (results.getBoundingClientRect().top < stuckBottom()) results.scrollIntoView();
+    });
   }
   document.addEventListener("keydown", (event) => {
-    if (event.key === "/" && document.activeElement !== query) {
-      event.preventDefault();
-      query.focus();
-    } else if (event.key === "Escape" && document.activeElement === query) {
+    if (event.key === "Escape" && document.activeElement === query) {
       query.value = "";
       render();
     }
   });
   if (query.value || currentSort() !== "section") render();
 
-  // Section headings stick just under the toolbar, whose height changes as it wraps.
-  // Measured where the toolbar sits once stuck (its sticky top plus its height), not where it
-  // happens to be now.
-  const toolbar = document.querySelector<HTMLElement>(".toolbar")!;
-  const stuckBottom = () => parseFloat(getComputedStyle(toolbar).top) + toolbar.offsetHeight;
+  // Section headings stick just under the site header, whose height can change as it wraps.
+  const header = document.querySelector<HTMLElement>(".site-header")!;
+  const stuckBottom = () => header.offsetHeight;
   const stickTop = () =>
     document.documentElement.style.setProperty("--stick-top", `${stuckBottom()}px`);
-  new ResizeObserver(stickTop).observe(toolbar);
+  new ResizeObserver(stickTop).observe(header);
 
   // Highlights the sidebar link for the section being read: the last heading above a line
-  // just under the sticky header and toolbar.
+  // just under the sticky header.
   const navLinks = new Map(
     [...document.querySelectorAll<HTMLAnchorElement>(".section-nav a")].map((link) => [
       link.hash.slice(1),

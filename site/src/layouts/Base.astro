@@ -50,6 +50,19 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <img class="logo logo-dark" src="/logo-dark.png" alt="" width="160" height="20" />
           <img class="logo logo-light" src="/logo-light.png" alt="" width="160" height="20" />
         </a>
+        <form class="search header-search" action="/" method="get" role="search">
+          <label class="visually-hidden" for="q">Search projects</label>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"
+            ><path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              d="m21 21-4.3-4.3M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z"></path></svg
+          >
+          <input id="q" name="q" type="search" placeholder="Search projects" autocomplete="off" />
+          <kbd>/</kbd>
+        </form>
         <nav class="header-links">
           <a href="https://ratatui.rs">ratatui.rs</a>
           <a href="https://github.com/ratatui/awesome-ratatui/blob/main/contributing.md">Add a project</a>
@@ -112,6 +125,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       });
       systemLight.addEventListener("change", label);
       label();
+
+      // "/" focuses search from anywhere; off the home page, searching goes back to the list.
+      const search = document.querySelector<HTMLInputElement>("#q")!;
+      document.addEventListener("keydown", (event) => {
+        const typing = event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement;
+        if (event.key !== "/" || typing) return;
+        event.preventDefault();
+        search.focus();
+      });
     </script>
   </body>
 </html>

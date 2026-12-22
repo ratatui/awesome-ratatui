@@ -45,7 +45,7 @@ const search = [entry.name, plainText(entry.description), section?.name].join(" 
       <h3>{entry.name}</h3>
       <p class="desc">{plainText(entry.description)}</p>
       <p class="meta">
-        {stars !== undefined && <span title={`${stars} stars`}>★ {compact(stars)}</span>}
+        {stars !== undefined && <span title={`${stars} stars`}><span class="star" aria-hidden="true">★</span> {compact(stars)}</span>}
         {downloads !== undefined && <span title={`${downloads} downloads`}>↓ {compact(downloads)}</span>}
         {pushed && <span title={`Last push ${pushed}`}>{ago(pushed)}</span>}
         {archived && <span class="tag">archived</span>}

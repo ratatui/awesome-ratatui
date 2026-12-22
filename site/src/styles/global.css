@@ -17,7 +17,7 @@
   --sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono Variable", ui-monospace, "SF Mono", Menlo, monospace;
   --radius: 10px;
-  --wrap: 1360px;
+  --wrap: 1520px;
   --gutter: clamp(16px, 3vw, 32px);
   color-scheme: dark;
 }
@@ -67,7 +67,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
-  scroll-padding-top: calc(var(--stick-top, 118px) + 8px);
+  scroll-padding-top: calc(var(--stick-top, 56px) + 8px);
 }
 
 body {
@@ -272,8 +272,8 @@ kbd {
 /* Hero */
 /* The hero nods to ratatui.rs: a faint dot grid, a monospace title and a block cursor. */
 .hero {
-  padding-top: clamp(40px, 8vw, 88px);
-  padding-bottom: clamp(32px, 5vw, 56px);
+  padding-top: clamp(24px, 4vw, 40px);
+  padding-bottom: clamp(20px, 3vw, 32px);
   position: relative;
 }
 
@@ -291,12 +291,26 @@ kbd {
   position: relative;
 }
 
+/* On wide screens the tagline sits beside the title rather than under it. */
+@media (min-width: 1100px) {
+  .hero .wrap {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .hero h1 {
+    flex: none;
+    margin: 0;
+  }
+}
+
 .hero h1 {
   font-family: var(--mono);
-  font-size: clamp(36px, 6.4vw, 72px);
+  font-size: clamp(28px, 4vw, 44px);
   line-height: 1.05;
   letter-spacing: -0.04em;
-  margin: 0 0 18px;
+  margin: 0 0 10px;
   font-weight: 700;
 }
 
@@ -327,7 +341,7 @@ kbd {
 }
 
 .lede {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(15px, 1.6vw, 17px);
   color: var(--text-muted);
   max-width: 40em;
   margin: 0;
@@ -346,15 +360,69 @@ kbd {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  /* No room for the sidebar: keep its view switch and a section menu as one row. */
   .sidebar {
+    position: static;
+    max-height: none;
+    padding-bottom: 0;
+  }
+
+  .sidebar .section-nav,
+  .view .nav-title {
+    display: none;
+  }
+
+  .view {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 14px;
+    margin: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .header-links a:not([aria-label]) {
+    display: none;
+  }
+
+  .header-search {
+    margin-left: 0;
+  }
+
+  .search kbd,
+  .brand-awesome {
     display: none;
   }
 }
 
+/* View switch at the top of the sidebar */
+.view {
+  margin-bottom: 18px;
+}
+
+.view .sort {
+  display: flex;
+}
+
+.view .sort label {
+  flex: 1;
+  text-align: center;
+}
+
+.view .count {
+  margin-top: 8px;
+}
+
+.flat-view .section-nav {
+  opacity: 0.4;
+}
+
+/* Sticks at the same offset as the section headings so the view switch stays level with them. */
 .sidebar {
   position: sticky;
-  top: 76px;
-  max-height: calc(100vh - 96px);
+  top: var(--stick-top, 56px);
+  max-height: calc(100vh - var(--stick-top, 56px) - 20px);
   overflow-y: auto;
   scrollbar-width: thin;
   padding-bottom: 24px;
@@ -445,23 +513,14 @@ kbd {
   color: var(--text-faint);
 }
 
-/* Toolbar */
-.toolbar {
-  position: sticky;
-  top: 56px;
-  z-index: 10;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 14px;
-  padding: 12px 0;
-  margin-bottom: 8px;
-  background: var(--bg);
-  border-bottom: 1px solid var(--line);
+/* Search, in the site header */
+.header-search {
+  flex: 0 1 420px;
+  margin-right: auto;
+  margin-left: 16px;
 }
 
 .search {
-  flex: 1 1 260px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -484,7 +543,8 @@ kbd {
   background: transparent;
   color: var(--text);
   font: inherit;
-  padding: 9px 0;
+  font-size: 14px;
+  padding: 6px 0;
 }
 
 .search kbd {
@@ -562,11 +622,11 @@ kbd {
   padding: 40px 0;
 }
 
-/* Section groups. Each heading shows its full path on one line and sticks under the toolbar
-   while its cards scroll past. */
+/* Section groups. Each heading shows its full path on one line and sticks under the site
+   header while its cards scroll past. The toolbar scrolls away to keep the pinned chrome small. */
 .group-title {
   position: sticky;
-  top: var(--stick-top, 118px);
+  top: var(--stick-top, 56px);
   z-index: 5;
   display: flex;
   align-items: baseline;
@@ -622,7 +682,7 @@ kbd {
 /* Card grid */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
   gap: 16px;
 }
 
@@ -827,7 +887,7 @@ kbd {
 }
 
 .detail-desc {
-  font-size: clamp(17px, 2vw, 20px);
+  font-size: clamp(15px, 1.6vw, 17px);
   color: var(--text-muted);
   max-width: 44em;
   margin: 0 0 22px;
@@ -925,5 +985,59 @@ kbd {
 
   .card:hover {
     transform: none;
+  }
+}
+
+/* JetBrains Mono's star is tiny; draw it from the text font, larger. */
+.star {
+  font-family: var(--sans);
+  font-size: 1.4em;
+  line-height: 1;
+  vertical-align: -0.1em;
+}
+
+/* Keep the view switch in sight while the section list scrolls inside the sidebar. */
+@media (min-width: 981px) {
+  .view {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding-bottom: 12px;
+    background: var(--bg);
+  }
+}
+
+.header-search {
+  min-width: 0;
+}
+
+.count:empty {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .layout {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .header-inner {
+    gap: 10px;
+  }
+
+  .header-links {
+    gap: 10px;
+  }
+}
+
+#grouped > .group:first-of-type .group-title {
+  margin-top: 0;
+}
+
+/* Without a label, the switch lines up with the first section heading beside it. */
+@media (min-width: 981px) {
+  .view .sort {
+    margin-top: 6px;
   }
 }
