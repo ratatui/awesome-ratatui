@@ -1,0 +1,5 @@
+name = "fast-folder"
+url = "https://github.com/cristocola/fast-folder"
+section = "tasks-projects-and-calendars"
+description = "A terminal tool that creates project folders from templates and finds them again by ID, name or tag."
+screenshot = "https://fastf.argyrolabs.com/img/fastf-library.png"
