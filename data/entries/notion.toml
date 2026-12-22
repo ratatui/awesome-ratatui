@@ -1,0 +1,4 @@
+name = "notion"
+url = "https://github.com/BiteFoundry/notion"
+section = "notes-and-journaling"
+description = "Terminal UI, CLI, local HTTP API, and MCP server for Notion workspaces with block editing, database queries, inline images, and local SQLite FTS5 search."
