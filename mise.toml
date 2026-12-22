@@ -31,6 +31,10 @@ run = "cargo run --locked --bin readme -- --check"
 description = "Generate README.md from the files in data/"
 run = "cargo run --locked --bin readme"
 
+[tasks.stats]
+description = "Fetch stars and downloads into data/stats.json (needs GITHUB_TOKEN)"
+run = "cargo run --locked --bin stats"
+
 [tasks."check:typos"]
 description = "Check spelling"
 run = "typos"

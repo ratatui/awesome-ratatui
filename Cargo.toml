@@ -14,9 +14,10 @@ itertools = "0.15.0"
 jiff = { version = "1.1.1", default-features = false, features = ["std"] }
 octocrab = { version = "0.55.4", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
 serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1"
 tokio = { version = "1.54.1", features = ["macros", "rt"] }
 toml = "1.2.3"
+ureq = { version = "3.6.0", features = ["json"] }
 
 [dev-dependencies]
-serde_json = "1"
 wiremock = "0.6.5"
