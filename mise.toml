@@ -35,6 +35,10 @@ run = "cargo run --locked --bin readme"
 description = "Fetch stars and downloads into data/stats.json (needs GITHUB_TOKEN)"
 run = "cargo run --locked --bin stats"
 
+[tasks.screenshots]
+description = "Download and convert missing screenshots into data/screenshots (as LFS pointers)"
+run = "scripts/screenshots.sh"
+
 [tasks."check:typos"]
 description = "Check spelling"
 run = "typos"

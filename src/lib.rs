@@ -3,6 +3,7 @@
 //! - `data/sections.toml` lists the sections in order.
 //! - `data/entries/*.toml` holds one entry per file. Each names its section, and the file
 //!   name (without `.toml`) is the entry's slug.
+//! - `data/screenshots/<slug>.webp` is the entry's screenshot, if it has one.
 
 use std::collections::HashSet;
 use std::fs;
@@ -36,6 +37,10 @@ pub struct Entry {
     pub url: String,
     pub section: String,
     pub description: String,
+    /// Where the entry's screenshot comes from. scripts/screenshots.sh saves a copy as
+    /// data/screenshots/<slug>.webp.
+    #[serde(default)]
+    pub screenshot: Option<String>,
 }
 
 pub fn read_sections() -> Result<Vec<Section>> {
