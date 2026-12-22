@@ -2,7 +2,7 @@
 import Card from "../components/Card.astro";
 import SectionNav from "../components/SectionNav.astro";
 import Base from "../layouts/Base.astro";
-import { entries, entriesIn, sectionById, sections } from "../lib/data";
+import { entries, entriesIn, featured, sectionById, sections } from "../lib/data";
 
 ---
 
@@ -52,6 +52,13 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
     </aside>
 
     <div class="content">
+      <section id="featured" class="group featured" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="featured-title">Most starred</h2>
+        <div class="grid">
+          {featured.map((entry) => <Card entry={entry} eager featured />)}
+        </div>
+      </section>
+
       <div id="grouped">
         {
           sections.map((section) => {
@@ -102,6 +109,7 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
   const count = document.querySelector<HTMLElement>("#count")!;
   const sidebar = document.querySelector<HTMLElement>("#sidebar")!;
   const results = document.querySelector<HTMLElement>(".content")!;
+  const featuredRow = document.querySelector<HTMLElement>("#featured")!;
   // The search box lives in the site header; on this page it filters in place.
   query.form!.addEventListener("submit", (event) => event.preventDefault());
   const cards = [...document.querySelectorAll<HTMLElement>("[data-card]")];
@@ -145,6 +153,8 @@ import { entries, entriesIn, sectionById, sections } from "../lib/data";
       grouped.hidden = true;
     }
 
+    // The featured row is for browsing; it goes away once you search or re-sort.
+    featuredRow.hidden = terms.length > 0 || sort !== "section";
     // The section list only describes the grouped view.
     sidebar.classList.toggle("flat-view", sort !== "section");
     empty.hidden = visible.length > 0;

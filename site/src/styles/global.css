@@ -1041,3 +1041,16 @@ kbd {
     margin-top: 6px;
   }
 }
+
+/* The featured row above the sections. Not sticky: it's a starting point, not a section. */
+.featured {
+  margin-bottom: 36px;
+}
+
+.featured-title {
+  margin: 0 0 10px;
+  padding: 10px 0;
+  font-size: 19px;
+  letter-spacing: -0.015em;
+  box-shadow: 0 1px 0 var(--line);
+}

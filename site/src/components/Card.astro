@@ -7,9 +7,11 @@ import { ago, compact, plainText } from "../lib/format";
 interface Props {
   entry: Entry;
   eager?: boolean;
+  /** A copy shown in the featured row; search and sorting leave it alone. */
+  featured?: boolean;
 }
 
-const { entry, eager = false } = Astro.props;
+const { entry, eager = false, featured = false } = Astro.props;
 const { stars, pushed, archived, downloads } = entry.stats;
 const section = sectionById.get(entry.section);
 const search = [entry.name, plainText(entry.description), section?.name].join(" ").toLowerCase();
@@ -17,7 +19,7 @@ const search = [entry.name, plainText(entry.description), section?.name].join(" 
 
 <article
   class="card"
-  data-card
+  data-card={featured ? undefined : ""}
   data-name={entry.name.toLowerCase()}
   data-stars={stars ?? 0}
   data-pushed={pushed ?? ""}
