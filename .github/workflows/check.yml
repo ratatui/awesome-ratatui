@@ -107,6 +107,28 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+  # Screenshots are stored with Git LFS. This catches an image committed in place of its
+  # pointer, as happens when git-lfs isn't installed.
+  screenshots:
+    name: Screenshots are LFS pointers
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check pointers
+        run: |
+          failed=0
+          for file in data/screenshots/*.webp; do
+            if ! git lfs pointer --check --file="$file" >/dev/null 2>&1; then
+              echo "::error file=$file::Not a Git LFS pointer. Install git-lfs and commit it again."
+              failed=1
+            fi
+          done
+          exit "$failed"
+
   # Checks the workflows for mistakes and security problems. To fix a failure here, see
   # docs/github-actions.md.
   workflows:
@@ -155,7 +177,7 @@ jobs:
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, links, crate, workflows, lockfile]
+    needs: [awesome-lint, typos, links, crate, screenshots, workflows, lockfile]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: {}

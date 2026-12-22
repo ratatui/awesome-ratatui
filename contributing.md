@@ -19,6 +19,10 @@
 
   - `section` is the `id` of a section in [`data/sections.toml`](data/sections.toml).
   - `description` is a short, crisp description that ends with punctuation (usually ".").
+  - `screenshot` is optional: a link to an image or GIF of your project, such as the one in its
+    README. The site at awesome.ratatui.rs shows it on your project's card. You don't need to add
+    the image itself; `scripts/screenshots.sh` makes a copy in `data/screenshots/` (stored with
+    Git LFS).
 
 - README.md is generated from `data/`, so don't edit it directly. After adding your file, run
   `cargo run --bin readme` and commit the updated README.md. CI checks that it's up to date.
