@@ -22,6 +22,10 @@
       "groupName": "Rust crates"
     },
     {
+      "matchManagers": ["npm"],
+      "groupName": "Site packages"
+    },
+    {
       "matchManagers": ["mise", "custom.regex"],
       "groupName": "mise tools"
     }

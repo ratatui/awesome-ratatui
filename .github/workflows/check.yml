@@ -129,6 +129,29 @@ jobs:
           done
           exit "$failed"
 
+  # Builds the site, so a change that breaks it fails here and not in the Cloudflare deploy.
+  site:
+    name: Build site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.1
+        with:
+          version: 2026.12.14
+          install_args: node pnpm
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm build
+
   # Checks the workflows for mistakes and security problems. To fix a failure here, see
   # docs/github-actions.md.
   workflows:
@@ -177,7 +200,7 @@ jobs:
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, links, crate, screenshots, workflows, lockfile]
+    needs: [awesome-lint, typos, links, crate, screenshots, site, workflows, lockfile]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: {}
