@@ -1,0 +1,6499 @@
+{
+  "updated": "2026-12-22",
+  "entries": {
+    "a-puzzle-a-day": {
+      "stars": 10,
+      "pushed": "2024-03-15",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2024-03-13"
+      }
+    },
+    "absorb": {
+      "stars": 22,
+      "pushed": "2026-04-11",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-04-11"
+      }
+    },
+    "absotui": {
+      "stars": 31,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-10"
+      }
+    },
+    "abtop": {
+      "stars": 3922,
+      "pushed": "2026-09-14",
+      "release": {
+        "tag": "v0.5.5",
+        "date": "2026-09-14"
+      }
+    },
+    "adguardian-term": {
+      "stars": 1703,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "1.8.0",
+        "date": "2026-10-06"
+      }
+    },
+    "adsb-deku": {
+      "stars": 735,
+      "pushed": "2026-01-04",
+      "release": {
+        "tag": "v2025.05.03",
+        "date": "2025-05-03"
+      }
+    },
+    "adsb-deku-radar": {
+      "stars": 735,
+      "pushed": "2026-01-04",
+      "release": {
+        "tag": "v2025.05.03",
+        "date": "2025-05-03"
+      }
+    },
+    "agent-console": {
+      "stars": 43,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.3.9",
+        "date": "2026-12-03"
+      }
+    },
+    "agent-monitor": {
+      "stars": 2,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-10"
+      }
+    },
+    "agenttrace": {
+      "stars": 164,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-13"
+      }
+    },
+    "agx": {
+      "stars": 16,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "agx-tui-v0.4.2",
+        "date": "2026-12-13"
+      }
+    },
+    "alman": {
+      "stars": 97,
+      "pushed": "2026-08-24",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2025-07-13"
+      }
+    },
+    "almavorn": {
+      "stars": 4,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-11-11"
+      }
+    },
+    "alphai-tui": {
+      "stars": 116,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.47.0",
+        "date": "2026-12-21"
+      }
+    },
+    "alter-zero": {
+      "stars": 207,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-12-18"
+      }
+    },
+    "amdtop": {
+      "stars": 110,
+      "pushed": "2026-07-23",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-07-23"
+      }
+    },
+    "amoxide-rs": {
+      "stars": 123,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.10.9",
+        "date": "2026-11-20"
+      }
+    },
+    "amtr": {
+      "stars": 29,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-10-15"
+      }
+    },
+    "ansi-to-tui": {
+      "stars": 103,
+      "pushed": "2026-11-26",
+      "release": {
+        "tag": "v9.0.0",
+        "date": "2026-11-26"
+      },
+      "downloads": 10298366,
+      "recent_downloads": 4544023
+    },
+    "aperture": {
+      "stars": 19,
+      "pushed": "2026-07-27",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-07-26"
+      }
+    },
+    "ario": {
+      "stars": 31,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-11-13"
+      }
+    },
+    "asak": {
+      "stars": 381,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-12-03"
+      }
+    },
+    "astray": {
+      "stars": 86,
+      "pushed": "2024-08-16"
+    },
+    "atac": {
+      "stars": 3764,
+      "pushed": "2026-10-19",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-10-11"
+      }
+    },
+    "atlassian": {
+      "stars": 26,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.12.3",
+        "date": "2026-12-22"
+      }
+    },
+    "atuin": {
+      "stars": 33075,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v18.29.0",
+        "date": "2026-12-18"
+      }
+    },
+    "audium": {
+      "stars": 36,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v2.0.0",
+        "date": "2026-07-25"
+      }
+    },
+    "aven": {
+      "stars": 281,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.1.57",
+        "date": "2026-12-19"
+      }
+    },
+    "b4n": {
+      "stars": 116,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v1.6.0",
+        "date": "2026-12-20"
+      }
+    },
+    "balatrotui": {
+      "stars": 218,
+      "pushed": "2026-05-01"
+    },
+    "bandwhich": {
+      "stars": 12185,
+      "pushed": "2026-08-01",
+      "release": {
+        "tag": "v0.23.1",
+        "date": "2024-10-08"
+      }
+    },
+    "basalt": {
+      "stars": 1433,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "basalt/v0.14.0",
+        "date": "2026-11-24"
+      }
+    },
+    "basilk": {
+      "stars": 216,
+      "pushed": "2025-05-24",
+      "release": {
+        "tag": "0.2.1",
+        "date": "2025-03-23"
+      }
+    },
+    "battleship-rs": {
+      "stars": 95,
+      "pushed": "2024-10-16"
+    },
+    "bbcli": {
+      "stars": 143,
+      "pushed": "2026-07-02",
+      "release": {
+        "tag": "1.0.3",
+        "date": "2025-10-19"
+      }
+    },
+    "bevy-ratatui": {
+      "stars": 177,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-12-08"
+      }
+    },
+    "bevy-ratatui-camera": {
+      "stars": 339,
+      "pushed": "2025-11-17",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2025-11-27"
+      }
+    },
+    "bigbrainwordle": {
+      "stars": 4,
+      "pushed": "2026-02-28",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-02-28"
+      }
+    },
+    "binbreak": {
+      "stars": 117,
+      "pushed": "2026-10-09"
+    },
+    "binsider": {
+      "stars": 4551,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-02-01"
+      }
+    },
+    "bitchat-tui": {
+      "stars": 384,
+      "pushed": "2025-08-01",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-07-21"
+      }
+    },
+    "bitefoundry-obsidian": {
+      "stars": 1,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.9.3",
+        "date": "2026-12-22"
+      }
+    },
+    "blackjack": {
+      "stars": 7,
+      "pushed": "2026-09-30",
+      "release": {
+        "tag": "cli-v0.1.2",
+        "date": "2026-09-30"
+      }
+    },
+    "blendr": {
+      "stars": 501,
+      "pushed": "2026-10-26",
+      "release": {
+        "tag": "v1.3.3",
+        "date": "2024-04-11"
+      }
+    },
+    "blip": {
+      "stars": 387,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-12-21"
+      }
+    },
+    "blippy": {
+      "stars": 29,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.1.15",
+        "date": "2026-10-25"
+      }
+    },
+    "blogr": {
+      "stars": 344,
+      "pushed": "2026-06-08",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-04-03"
+      }
+    },
+    "bluetui": {
+      "stars": 3099,
+      "pushed": "2026-11-23",
+      "release": {
+        "tag": "v0.8.3",
+        "date": "2026-11-22"
+      }
+    },
+    "blur": {
+      "stars": 36,
+      "pushed": "2026-11-29"
+    },
+    "bmm": {
+      "stars": 242,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-05-16"
+      }
+    },
+    "bookokrat": {
+      "stars": 1349,
+      "pushed": "2026-11-11",
+      "release": {
+        "tag": "v0.3.14",
+        "date": "2026-10-17"
+      }
+    },
+    "borg": {
+      "stars": 11,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-11-16"
+      }
+    },
+    "borg-commander": {
+      "stars": 27,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.12.1",
+        "date": "2026-12-03"
+      }
+    },
+    "bosun": {
+      "stars": 50,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v2.2.13",
+        "date": "2026-11-16"
+      }
+    },
+    "bottom": {
+      "stars": 14451,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "0.15.0",
+        "date": "2026-11-01"
+      }
+    },
+    "boxmaid": {
+      "stars": 3,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-10-18"
+      },
+      "downloads": 1065,
+      "recent_downloads": 1065
+    },
+    "bpftop": {
+      "stars": 2716,
+      "pushed": "2026-11-04",
+      "release": {
+        "tag": "v0.9.1",
+        "date": "2026-11-04"
+      }
+    },
+    "brew-explorer": {
+      "stars": 136,
+      "pushed": "2026-05-27",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-05-27"
+      }
+    },
+    "bridle": {
+      "stars": 443,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "harness-locate-v0.7.1",
+        "date": "2026-10-17"
+      }
+    },
+    "btlescan": {
+      "stars": 58,
+      "pushed": "2026-03-01",
+      "release": {
+        "tag": "1.1.3",
+        "date": "2026-03-01"
+      }
+    },
+    "budget-tracker-tui": {
+      "stars": 396,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v1.8.2",
+        "date": "2026-11-27"
+      }
+    },
+    "bugstalker": {
+      "stars": 1436,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.4.10",
+        "date": "2026-11-27"
+      }
+    },
+    "bulletty": {
+      "stars": 458,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-08-06"
+      }
+    },
+    "bunflared": {
+      "stars": 57,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-10-17"
+      }
+    },
+    "burn": {
+      "stars": 16506,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.22.1",
+        "date": "2026-10-20"
+      }
+    },
+    "bytebeat-rs": {
+      "stars": 30,
+      "pushed": "2023-12-18",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2023-04-08"
+      }
+    },
+    "caligula": {
+      "stars": 2505,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-05-21"
+      }
+    },
+    "cargo-seek": {
+      "stars": 206,
+      "pushed": "2026-08-12",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-08"
+      }
+    },
+    "cargo-selector": {
+      "stars": 74,
+      "pushed": "2026-11-02"
+    },
+    "cargo-thesaurust": {
+      "stars": 23,
+      "pushed": "2025-05-07",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2025-05-07"
+      }
+    },
+    "cargo-tree-tui": {
+      "stars": 58,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-11-02"
+      }
+    },
+    "carrel": {
+      "stars": 2,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v2026.12.9",
+        "date": "2026-12-09"
+      }
+    },
+    "cc-code": {
+      "stars": 10,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "npm-v0.6.313",
+        "date": "2026-12-04"
+      }
+    },
+    "cctrail": {
+      "stars": 12,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-19"
+      }
+    },
+    "cgol-tui": {
+      "stars": 13,
+      "pushed": "2026-09-02",
+      "release": {
+        "tag": "v0.6.10",
+        "date": "2026-06-23"
+      }
+    },
+    "chamber": {
+      "stars": 104,
+      "pushed": "2025-09-06",
+      "release": {
+        "tag": "v0.5.4",
+        "date": "2025-09-06"
+      }
+    },
+    "chat-grpc": {
+      "stars": 12,
+      "pushed": "2024-08-13"
+    },
+    "chess-tui": {
+      "stars": 1244,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "2.9.0",
+        "date": "2026-11-20"
+      }
+    },
+    "chessterm": {
+      "stars": 28,
+      "pushed": "2025-02-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-02-04"
+      }
+    },
+    "christ-cli": {
+      "stars": 139,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-07-07"
+      }
+    },
+    "clashtui": {
+      "stars": 723,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-05-26"
+      }
+    },
+    "classfi": {
+      "stars": 22,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-07-18"
+      }
+    },
+    "claudash": {
+      "stars": 4,
+      "pushed": "2026-10-17",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2026-10-17"
+      }
+    },
+    "claude-code-rust": {
+      "stars": 292,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-12-14"
+      }
+    },
+    "claude-tmux": {
+      "stars": 212,
+      "pushed": "2026-04-17"
+    },
+    "claudectl": {
+      "stars": 209,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.92.4",
+        "date": "2026-11-02"
+      }
+    },
+    "claurst": {
+      "stars": 10379,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-26"
+      }
+    },
+    "clauth": {
+      "stars": 370,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.19.0",
+        "date": "2026-12-22"
+      }
+    },
+    "clavirio": {
+      "stars": 46,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-11-23"
+      }
+    },
+    "clin-rs": {
+      "stars": 611,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.14.3",
+        "date": "2026-12-08"
+      }
+    },
+    "clock-tui": {
+      "stars": 258,
+      "pushed": "2025-07-01",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2025-02-16"
+      }
+    },
+    "cloofy": {
+      "stars": 97,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.5.4",
+        "date": "2026-12-11"
+      }
+    },
+    "cloudflare-speed-cli": {
+      "stars": 1119,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.0.12",
+        "date": "2026-11-03"
+      }
+    },
+    "clove": {
+      "stars": 197,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.1.64",
+        "date": "2026-12-21"
+      }
+    },
+    "cnmplayer": {
+      "stars": 185,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-12-15"
+      }
+    },
+    "code2prompt": {
+      "stars": 7800,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v4.2.0",
+        "date": "2025-12-11"
+      }
+    },
+    "codemark": {
+      "stars": 143,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "0.10.0",
+        "date": "2026-12-21"
+      }
+    },
+    "codewhale": {
+      "stars": 41306,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.10.5",
+        "date": "2026-12-09"
+      }
+    },
+    "codex": {
+      "stars": 139610,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "rust-v0.179.0",
+        "date": "2026-12-17"
+      }
+    },
+    "color-to-tui": {
+      "downloads": 37828,
+      "recent_downloads": 1392
+    },
+    "columbus": {
+      "stars": 24,
+      "pushed": "2026-06-15",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-06-15"
+      }
+    },
+    "comchan": {
+      "stars": 181,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-08"
+      }
+    },
+    "comfygit": {
+      "stars": 3,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.39.1",
+        "date": "2026-11-02"
+      }
+    },
+    "comhad": {
+      "stars": 57,
+      "pushed": "2026-11-17",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-10-13"
+      }
+    },
+    "commandok": {
+      "stars": 45,
+      "pushed": "2026-06-16",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2026-06-16"
+      }
+    },
+    "concord": {
+      "stars": 1745,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v2.8.0",
+        "date": "2026-12-19"
+      }
+    },
+    "confetty-rs": {
+      "stars": 92,
+      "pushed": "2024-02-08"
+    },
+    "connect-four": {
+      "stars": 2,
+      "pushed": "2026-10-29"
+    },
+    "console": {
+      "stars": 4626,
+      "pushed": "2026-08-08",
+      "release": {
+        "tag": "console-subscriber-v0.5.0",
+        "date": "2025-10-30"
+      }
+    },
+    "cotp": {
+      "stars": 402,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v1.11.1",
+        "date": "2026-10-26"
+      }
+    },
+    "coven": {
+      "stars": 80,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.5.3",
+        "date": "2026-12-12"
+      }
+    },
+    "cpustate-tui": {
+      "stars": 18,
+      "pushed": "2026-02-19"
+    },
+    "crashdump-viewer-cli": {
+      "stars": 71,
+      "pushed": "2026-03-13",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2025-04-26"
+      }
+    },
+    "crates-tui": {
+      "stars": 158,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2024-02-12"
+      }
+    },
+    "crepuscularity": {
+      "stars": 55,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.16.5",
+        "date": "2026-10-20"
+      }
+    },
+    "cretopass": {
+      "stars": 7,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2026-11-14"
+      }
+    },
+    "crmux": {
+      "stars": 30,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.20.3",
+        "date": "2026-06-09"
+      }
+    },
+    "croft": {
+      "stars": 162,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.2.258",
+        "date": "2026-12-09"
+      }
+    },
+    "crossfyre-toolchain": {
+      "stars": 266,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.50",
+        "date": "2026-12-11"
+      }
+    },
+    "crosstui": {
+      "stars": 60,
+      "pushed": "2026-11-14"
+    },
+    "csvlens": {
+      "stars": 4067,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.15.1",
+        "date": "2026-01-08"
+      }
+    },
+    "dancode-188-reeve": {
+      "stars": 10,
+      "pushed": "2026-09-06",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-08-18"
+      }
+    },
+    "datafusion-dft": {
+      "stars": 209,
+      "pushed": "2026-12-12"
+    },
+    "datarig": {
+      "stars": 190,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.58.0",
+        "date": "2026-12-22"
+      }
+    },
+    "datui": {
+      "stars": 140,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-12-09"
+      }
+    },
+    "ddv": {
+      "stars": 105,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-01-29"
+      }
+    },
+    "dead-ringer": {
+      "stars": 47,
+      "pushed": "2026-03-01",
+      "release": {
+        "tag": "1.2.2",
+        "date": "2026-03-01"
+      }
+    },
+    "deadbranch": {
+      "stars": 237,
+      "pushed": "2026-03-30",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-03-30"
+      }
+    },
+    "deadline": {
+      "stars": 1,
+      "pushed": "2026-10-04",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-10-04"
+      }
+    },
+    "dealve": {
+      "stars": 251,
+      "pushed": "2026-05-08",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-02-23"
+      }
+    },
+    "debug-tui": {
+      "stars": 108,
+      "pushed": "2026-01-27",
+      "release": {
+        "tag": "0.3.1",
+        "date": "2026-01-26"
+      }
+    },
+    "declutter": {
+      "stars": 4,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-12-01"
+      }
+    },
+    "deezer-tui": {
+      "stars": 62,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v2.0.0",
+        "date": "2026-12-19"
+      }
+    },
+    "dela": {
+      "stars": 59,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.0.6",
+        "date": "2026-08-04"
+      }
+    },
+    "depot-rs": {
+      "stars": 25,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2025-10-04"
+      }
+    },
+    "deputui": {
+      "stars": 37,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-07-29"
+      }
+    },
+    "desed": {
+      "stars": 1223,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v1.2.3",
+        "date": "2026-11-07"
+      }
+    },
+    "detect-terminal": {
+      "stars": 4,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-11"
+      }
+    },
+    "dfdisk": {
+      "stars": 0,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-12-08"
+      }
+    },
+    "dfdu": {
+      "stars": 412,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.6.4",
+        "date": "2026-12-18"
+      }
+    },
+    "dgxtop": {
+      "stars": 118,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v2.7.0",
+        "date": "2026-11-17"
+      }
+    },
+    "diffler": {
+      "stars": 60,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.25.0",
+        "date": "2026-12-05"
+      }
+    },
+    "discovery-rs": {
+      "stars": 39,
+      "pushed": "2025-08-21",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-08-21"
+      }
+    },
+    "diskwatch": {
+      "stars": 584,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.7.3",
+        "date": "2026-12-06"
+      }
+    },
+    "dnsglobe": {
+      "stars": 1735,
+      "pushed": "2026-11-29",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-11-29"
+      }
+    },
+    "dot-agent-deck": {
+      "stars": 145,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.52.4",
+        "date": "2026-12-17"
+      }
+    },
+    "dotstate": {
+      "stars": 399,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-09-23"
+      }
+    },
+    "doxx": {
+      "stars": 3803,
+      "pushed": "2026-08-10",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-05-26"
+      }
+    },
+    "drift": {
+      "stars": 52,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.32.0",
+        "date": "2026-12-07"
+      }
+    },
+    "drydock": {
+      "stars": 376,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.4.3",
+        "date": "2026-12-17"
+      }
+    },
+    "dsnitch": {
+      "stars": 13,
+      "pushed": "2026-09-04",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-04"
+      }
+    },
+    "dtui": {
+      "stars": 319,
+      "pushed": "2026-10-27"
+    },
+    "dua-cli": {
+      "stars": 6603,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v3.2.0",
+        "date": "2026-12-13"
+      }
+    },
+    "ducker": {
+      "stars": 933,
+      "pushed": "2026-08-03",
+      "release": {
+        "tag": "v0.6.5",
+        "date": "2026-03-21"
+      }
+    },
+    "dumo": {
+      "stars": 23,
+      "pushed": "2026-03-31"
+    },
+    "edamame": {
+      "stars": 164,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-12-06"
+      }
+    },
+    "edtui": {
+      "stars": 165,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "v0.11.11",
+        "date": "2026-12-06"
+      }
+    },
+    "egui-ratatui": {
+      "stars": 215,
+      "pushed": "2026-04-16"
+    },
+    "eilmeldung": {
+      "stars": 1100,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "2.0.0",
+        "date": "2026-12-16"
+      }
+    },
+    "eipi-boo": {
+      "stars": 71,
+      "pushed": "2026-09-22"
+    },
+    "ekphos": {
+      "stars": 1081,
+      "pushed": "2026-12-12",
+      "release": {
+        "tag": "v0.70.20",
+        "date": "2026-12-12"
+      }
+    },
+    "elio": {
+      "stars": 939,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.16.0",
+        "date": "2026-12-12"
+      }
+    },
+    "emeraldian": {
+      "stars": 600,
+      "pushed": "2026-10-30",
+      "release": {
+        "tag": "v0.10.2",
+        "date": "2026-10-30"
+      }
+    },
+    "emux": {
+      "stars": 27,
+      "pushed": "2026-04-14"
+    },
+    "envx": {
+      "stars": 238,
+      "pushed": "2025-09-19",
+      "release": {
+        "tag": "v0.6.2",
+        "date": "2025-09-19"
+      }
+    },
+    "eprofiler-tui": {
+      "stars": 118,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-11"
+      }
+    },
+    "erldash": {
+      "stars": 176,
+      "pushed": "2026-05-21",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-03-20"
+      }
+    },
+    "etop": {
+      "stars": 147,
+      "pushed": "2026-10-17"
+    },
+    "ex-ratatui": {
+      "stars": 132,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.21.0",
+        "date": "2026-11-16"
+      }
+    },
+    "exabind": {
+      "stars": 293,
+      "pushed": "2026-03-29"
+    },
+    "eye-declare": {
+      "stars": 133,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-08-10"
+      }
+    },
+    "faro": {
+      "stars": 58,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2026-12-22"
+      }
+    },
+    "fast-resume": {
+      "stars": 198,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v2.17.0",
+        "date": "2026-12-03"
+      }
+    },
+    "fastcards": {
+      "stars": 10,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "2.0.3",
+        "date": "2026-08-26"
+      }
+    },
+    "feather": {
+      "stars": 239,
+      "pushed": "2026-10-30"
+    },
+    "feedr": {
+      "stars": 457,
+      "pushed": "2026-06-11",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-05-15"
+      }
+    },
+    "ff": {
+      "stars": 30,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-11-26"
+      }
+    },
+    "ffdash": {
+      "stars": 148,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-02-18"
+      }
+    },
+    "filessh": {
+      "stars": 241,
+      "pushed": "2026-07-25",
+      "release": {
+        "tag": "v0.4.4",
+        "date": "2026-07-25"
+      }
+    },
+    "fileview": {
+      "stars": 19,
+      "pushed": "2026-12-12",
+      "release": {
+        "tag": "v3.2.1",
+        "date": "2026-12-12"
+      }
+    },
+    "fishtanks": {
+      "stars": 24,
+      "pushed": "2026-11-01",
+      "release": {
+        "tag": "v1.6.2",
+        "date": "2026-10-23"
+      }
+    },
+    "fitui": {
+      "stars": 143,
+      "pushed": "2026-07-18",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-07-18"
+      }
+    },
+    "flamelens": {
+      "stars": 651,
+      "pushed": "2026-02-24",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-02-24"
+      }
+    },
+    "flawz": {
+      "stars": 624,
+      "pushed": "2026-10-23",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-06-13"
+      }
+    },
+    "flerp": {
+      "stars": 34,
+      "pushed": "2026-11-04"
+    },
+    "flip7": {
+      "stars": 16,
+      "pushed": "2026-04-13"
+    },
+    "flow": {
+      "stars": 172,
+      "pushed": "2026-09-27"
+    },
+    "flowlens": {
+      "stars": 17,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.7.3",
+        "date": "2026-10-01"
+      }
+    },
+    "flowrs": {
+      "stars": 179,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "flowrs-tui-v0.18.3",
+        "date": "2026-12-22"
+      }
+    },
+    "flyline": {
+      "stars": 1456,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-11-16"
+      }
+    },
+    "focusd": {
+      "stars": 52,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "v0.2.14",
+        "date": "2026-10-11"
+      }
+    },
+    "fontfor": {
+      "stars": 176,
+      "pushed": "2026-07-11",
+      "release": {
+        "tag": "v0.4.3",
+        "date": "2024-05-10"
+      }
+    },
+    "forge-tui": {
+      "stars": 3,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.7.2",
+        "date": "2026-12-15"
+      }
+    },
+    "forgetop": {
+      "stars": 21,
+      "pushed": "2026-10-15",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-10-15"
+      }
+    },
+    "fractouille": {
+      "stars": 90,
+      "pushed": "2026-03-19",
+      "release": {
+        "tag": "v1.1.0",
+        "date": "2025-12-14"
+      }
+    },
+    "framework-tool-tui": {
+      "stars": 365,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-12-08"
+      }
+    },
+    "franking": {
+      "stars": 3,
+      "pushed": "2026-10-25"
+    },
+    "fresh": {
+      "stars": 9825,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.5.13",
+        "date": "2026-12-18"
+      }
+    },
+    "fsel": {
+      "stars": 504,
+      "pushed": "2026-11-14",
+      "release": {
+        "tag": "4.1.0",
+        "date": "2026-11-11"
+      }
+    },
+    "fum": {
+      "stars": 283,
+      "pushed": "2026-07-11",
+      "release": {
+        "tag": "v1.3.1",
+        "date": "2025-03-02"
+      }
+    },
+    "fzf-make": {
+      "stars": 312,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.76.0",
+        "date": "2026-10-22"
+      }
+    },
+    "gameboy": {
+      "stars": 895,
+      "pushed": "2026-10-24"
+    },
+    "gdirect": {
+      "stars": 867,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.13.2",
+        "date": "2026-11-09"
+      }
+    },
+    "gentooplz": {
+      "stars": 12,
+      "pushed": "2026-08-03"
+    },
+    "get-blessed-rs": {
+      "stars": 50,
+      "pushed": "2024-06-29",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2024-06-29"
+      }
+    },
+    "ggsci-ratatui": {
+      "stars": 21,
+      "pushed": "2026-07-31",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-07-31"
+      }
+    },
+    "ghgrab": {
+      "stars": 1650,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v2.3.1",
+        "date": "2026-11-05"
+      }
+    },
+    "giff": {
+      "stars": 277,
+      "pushed": "2026-04-23",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-03-31"
+      }
+    },
+    "gimoji": {
+      "stars": 52,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "2.0.0",
+        "date": "2026-12-21"
+      }
+    },
+    "git-barber": {
+      "stars": 3,
+      "pushed": "2026-11-01",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-09-03"
+      }
+    },
+    "git-mq": {
+      "stars": 155,
+      "pushed": "2026-12-21"
+    },
+    "git-plumber": {
+      "stars": 37,
+      "pushed": "2026-08-02",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-08-20"
+      }
+    },
+    "git-time-machine": {
+      "stars": 75,
+      "pushed": "2026-05-31",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-05-20"
+      }
+    },
+    "gitlogue": {
+      "stars": 5313,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.12.2",
+        "date": "2026-10-31"
+      }
+    },
+    "gitoui": {
+      "stars": 147,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.5.8",
+        "date": "2026-12-16"
+      }
+    },
+    "gitpane": {
+      "stars": 147,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-12-22"
+      }
+    },
+    "gitside": {
+      "stars": 22,
+      "pushed": "2026-10-30",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-30"
+      }
+    },
+    "gitty": {
+      "stars": 18,
+      "pushed": "2026-10-19",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-19"
+      }
+    },
+    "gittype": {
+      "stars": 1692,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.10.5",
+        "date": "2026-11-14"
+      }
+    },
+    "gitui": {
+      "stars": 22748,
+      "pushed": "2026-10-06",
+      "release": {
+        "tag": "v0.28.1",
+        "date": "2026-03-24"
+      }
+    },
+    "gitv": {
+      "stars": 116,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "gitv-tui-v0.4.5",
+        "date": "2026-06-28"
+      }
+    },
+    "gitwig": {
+      "stars": 95,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v2.8.3",
+        "date": "2026-11-28"
+      }
+    },
+    "glab-tui": {
+      "stars": 327,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-12-06"
+      }
+    },
+    "glicol-cli": {
+      "stars": 194,
+      "pushed": "2024-12-09",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2023-03-17"
+      }
+    },
+    "glim": {
+      "stars": 233,
+      "pushed": "2025-10-13",
+      "release": {
+        "tag": "glim-v0.2.1",
+        "date": "2025-07-21"
+      }
+    },
+    "glues": {
+      "stars": 286,
+      "pushed": "2026-06-02",
+      "release": {
+        "tag": "v0.8.1",
+        "date": "2025-09-30"
+      }
+    },
+    "gmsg": {
+      "stars": 14,
+      "pushed": "2026-07-27",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2026-07-27"
+      }
+    },
+    "gpg-tui": {
+      "stars": 1787,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.11.2",
+        "date": "2026-04-23"
+      }
+    },
+    "gping": {
+      "stars": 12786,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "gping-v1.21.0",
+        "date": "2026-08-31"
+      }
+    },
+    "grafatui": {
+      "stars": 109,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.20",
+        "date": "2026-12-16"
+      }
+    },
+    "graph-tui": {
+      "stars": 38,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.23.0",
+        "date": "2026-12-16"
+      }
+    },
+    "grimoire": {
+      "stars": 40,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.9.3",
+        "date": "2026-12-05"
+      }
+    },
+    "gsim-rs": {
+      "stars": 92,
+      "pushed": "2026-09-03"
+    },
+    "gtm": {
+      "stars": 54,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.2.99",
+        "date": "2026-11-27"
+      }
+    },
+    "gwm": {
+      "stars": 158,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-10-26"
+      }
+    },
+    "hacksguard": {
+      "stars": 221,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "0.3",
+        "date": "2026-07-10"
+      }
+    },
+    "hark": {
+      "stars": 1,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.1.10",
+        "date": "2026-11-28"
+      }
+    },
+    "hazelnut": {
+      "stars": 339,
+      "pushed": "2026-12-09",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-11-09"
+      }
+    },
+    "heatsync-tui": {
+      "stars": 9,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.20.16",
+        "date": "2026-12-21"
+      }
+    },
+    "hedos": {
+      "stars": 57,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v1.6.3",
+        "date": "2026-12-01"
+      }
+    },
+    "heh": {
+      "stars": 506,
+      "pushed": "2026-03-30",
+      "release": {
+        "tag": "v0.6.3",
+        "date": "2026-01-16"
+      }
+    },
+    "helius-finance-tracker": {
+      "stars": 218,
+      "pushed": "2026-10-10",
+      "release": {
+        "tag": "v1.4.4",
+        "date": "2026-10-09"
+      }
+    },
+    "herdfold": {
+      "stars": 1,
+      "pushed": "2026-11-30",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-10-08"
+      }
+    },
+    "herdr": {
+      "stars": 56177,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.9.5",
+        "date": "2026-10-14"
+      }
+    },
+    "herdr-board": {
+      "stars": 201,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.19.1",
+        "date": "2026-10-14"
+      }
+    },
+    "herdr-reviewr": {
+      "stars": 1068,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.52.2",
+        "date": "2026-11-15"
+      }
+    },
+    "herdr-sidebar": {
+      "stars": 577,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-11-20"
+      }
+    },
+    "heretek": {
+      "stars": 399,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-08-17"
+      }
+    },
+    "hexhog": {
+      "stars": 280,
+      "pushed": "2026-02-16",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-11-06"
+      }
+    },
+    "hexpatch": {
+      "stars": 339,
+      "pushed": "2026-11-21",
+      "release": {
+        "tag": "v1.13.2",
+        "date": "2026-11-21"
+      }
+    },
+    "hncli": {
+      "stars": 51,
+      "pushed": "2026-12-15"
+    },
+    "hnr": {
+      "stars": 4,
+      "pushed": "2026-05-19"
+    },
+    "hopchat": {
+      "stars": 16,
+      "pushed": "2026-11-11",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-11-03"
+      }
+    },
+    "hostkeep": {
+      "stars": 61,
+      "pushed": "2026-10-31",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-31"
+      }
+    },
+    "hotpath-rs": {
+      "stars": 1950,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.34.0",
+        "date": "2026-12-10"
+      }
+    },
+    "hud": {
+      "stars": 199,
+      "pushed": "2026-11-10",
+      "release": {
+        "tag": "v0.5.3",
+        "date": "2026-04-20"
+      }
+    },
+    "hustle-tracker": {
+      "stars": 238,
+      "pushed": "2026-03-16",
+      "release": {
+        "tag": "v0.4.20",
+        "date": "2026-03-16"
+      }
+    },
+    "hwatch": {
+      "stars": 1100,
+      "pushed": "2026-08-30",
+      "release": {
+        "tag": "0.4.2",
+        "date": "2026-04-29"
+      }
+    },
+    "hyperrat": {
+      "stars": 116,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "gitv-tui-v0.4.5",
+        "date": "2026-06-28"
+      },
+      "downloads": 15861,
+      "recent_downloads": 7752
+    },
+    "iamb": {
+      "stars": 1346,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-10-21"
+      }
+    },
+    "ibtop": {
+      "stars": 143,
+      "pushed": "2026-09-03",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2025-12-30"
+      }
+    },
+    "igrep": {
+      "stars": 851,
+      "pushed": "2026-09-09",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2024-09-08"
+      }
+    },
+    "ilmari": {
+      "stars": 17,
+      "pushed": "2026-08-08",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-08-08"
+      }
+    },
+    "image-auditor": {
+      "stars": 45,
+      "pushed": "2026-07-05",
+      "release": {
+        "tag": "v0.2.5",
+        "date": "2026-07-05"
+      }
+    },
+    "impala": {
+      "stars": 2907,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-08-27"
+      }
+    },
+    "inertia": {
+      "stars": 127,
+      "pushed": "2026-07-19",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-07-07"
+      }
+    },
+    "invocra": {
+      "stars": 16,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-21"
+      }
+    },
+    "invoicepilot": {
+      "stars": 44,
+      "pushed": "2026-03-14",
+      "release": {
+        "tag": "v0.1.24",
+        "date": "2026-03-14"
+      }
+    },
+    "ipatool-rs": {
+      "stars": 168,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.5.2",
+        "date": "2026-12-22"
+      }
+    },
+    "iris": {
+      "stars": 6,
+      "pushed": "2026-07-08",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-07"
+      }
+    },
+    "jatatui": {
+      "stars": 291,
+      "pushed": "2026-08-22",
+      "release": {
+        "tag": "v0.31.0",
+        "date": "2026-08-22"
+      }
+    },
+    "jcode": {
+      "stars": 23608,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.11.7",
+        "date": "2026-12-19"
+      }
+    },
+    "jdtui": {
+      "stars": 10,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v1.9.2",
+        "date": "2026-09-13"
+      }
+    },
+    "jellyfin-tui": {
+      "stars": 647,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v1.6.2",
+        "date": "2026-12-11"
+      }
+    },
+    "jirust": {
+      "stars": 160,
+      "pushed": "2024-05-29",
+      "release": {
+        "tag": "1.2.1",
+        "date": "2024-05-29"
+      }
+    },
+    "jjfx": {
+      "stars": 39,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "v0.56.0",
+        "date": "2026-10-27"
+      }
+    },
+    "jk": {
+      "stars": 18,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "jk-v0.2.7",
+        "date": "2026-06-24"
+      }
+    },
+    "jolt": {
+      "stars": 581,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "1.2.0",
+        "date": "2026-02-09"
+      }
+    },
+    "joshuto": {
+      "stars": 3751,
+      "pushed": "2026-10-26"
+    },
+    "jotter": {
+      "stars": 129,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-12-12"
+      }
+    },
+    "journalview": {
+      "stars": 74,
+      "pushed": "2026-05-20",
+      "release": {
+        "tag": "v0.0.43",
+        "date": "2026-05-20"
+      }
+    },
+    "judo": {
+      "stars": 124,
+      "pushed": "2026-02-16"
+    },
+    "jwt-ui": {
+      "stars": 351,
+      "pushed": "2026-05-31",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2024-12-06"
+      }
+    },
+    "kanash": {
+      "stars": 35,
+      "pushed": "2026-08-03",
+      "release": {
+        "tag": "kanash-v0.1.6",
+        "date": "2026-02-06"
+      }
+    },
+    "kanban": {
+      "stars": 202,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-12-15"
+      }
+    },
+    "kbt": {
+      "stars": 389,
+      "pushed": "2025-11-26",
+      "release": {
+        "tag": "2.1.0",
+        "date": "2024-01-06"
+      }
+    },
+    "kdash": {
+      "stars": 2565,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v2.1.2",
+        "date": "2026-11-30"
+      }
+    },
+    "keifu": {
+      "stars": 826,
+      "pushed": "2026-11-20",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-10-12"
+      }
+    },
+    "kernwatch": {
+      "stars": 112,
+      "pushed": "2026-10-31",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-10-31"
+      }
+    },
+    "keybr-tui": {
+      "stars": 26,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-19"
+      }
+    },
+    "kftui": {
+      "stars": 1582,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.37.0",
+        "date": "2026-12-04"
+      }
+    },
+    "kim-n": {
+      "stars": 74,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "kimun-notes-v0.27.0",
+        "date": "2026-12-15"
+      }
+    },
+    "kktypr": {
+      "stars": 4,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-11-28"
+      }
+    },
+    "kmon": {
+      "stars": 2975,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v1.7.1",
+        "date": "2024-12-15"
+      }
+    },
+    "kubectl-watch": {
+      "stars": 63,
+      "pushed": "2023-10-25",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2023-08-17"
+      }
+    },
+    "kubetui": {
+      "stars": 412,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.14.0",
+        "date": "2026-06-05"
+      }
+    },
+    "kudu": {
+      "stars": 220,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-12-20"
+      }
+    },
+    "kwaak": {
+      "stars": 339,
+      "pushed": "2026-01-27",
+      "release": {
+        "tag": "v0.19.0",
+        "date": "2025-08-16"
+      }
+    },
+    "langspan": {
+      "stars": 3,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.69.0",
+        "date": "2026-12-21"
+      }
+    },
+    "late-sh": {
+      "stars": 1568,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.54.15",
+        "date": "2026-12-21"
+      }
+    },
+    "latuicon": {
+      "stars": 57,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-12-11"
+      }
+    },
+    "lazy-etherscan": {
+      "stars": 151,
+      "pushed": "2025-04-20",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2024-01-25"
+      }
+    },
+    "lazybw": {
+      "stars": 28,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.4.0",
+        "date": "2026-12-13"
+      }
+    },
+    "lazydiff": {
+      "stars": 168,
+      "pushed": "2026-07-03",
+      "release": {
+        "tag": "v0.1.0-alpha.17",
+        "date": "2026-06-07"
+      }
+    },
+    "lazyide": {
+      "stars": 107,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-18"
+      }
+    },
+    "lazyjj": {
+      "stars": 1237,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2025-09-10"
+      }
+    },
+    "lazymqtt": {
+      "stars": 16,
+      "pushed": "2026-10-22",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-10-22"
+      }
+    },
+    "lazyrsync": {
+      "stars": 1022,
+      "pushed": "2026-10-22",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-22"
+      }
+    },
+    "lazyslurm": {
+      "stars": 90,
+      "pushed": "2026-08-09",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-08-09"
+      }
+    },
+    "lazytail": {
+      "stars": 228,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-04-09"
+      }
+    },
+    "leaf": {
+      "stars": 2604,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "1.29.4",
+        "date": "2026-12-17"
+      }
+    },
+    "leaves": {
+      "stars": 411,
+      "pushed": "2026-07-28",
+      "release": {
+        "tag": "v0.2.0-cross",
+        "date": "2026-07-15"
+      }
+    },
+    "leetcode-tui": {
+      "stars": 101,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-10-21"
+      }
+    },
+    "leetrs": {
+      "stars": 102,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v1.2.2",
+        "date": "2026-11-09"
+      }
+    },
+    "lemurs": {
+      "stars": 1370,
+      "pushed": "2026-10-16",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2025-02-22"
+      }
+    },
+    "lifecycler": {
+      "stars": 188,
+      "pushed": "2025-05-22",
+      "release": {
+        "tag": "v0.2.9",
+        "date": "2024-10-16"
+      }
+    },
+    "limitdeck": {
+      "stars": 10,
+      "pushed": "2026-09-20",
+      "release": {
+        "tag": "v0.1.13",
+        "date": "2026-09-20"
+      }
+    },
+    "linear-tui": {
+      "stars": 0,
+      "pushed": "2026-10-27"
+    },
+    "lingora-tui": {
+      "stars": 35,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.4.16",
+        "date": "2026-06-27"
+      }
+    },
+    "linutil": {
+      "stars": 5407,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "2026.11.14",
+        "date": "2026-11-14"
+      }
+    },
+    "linux-boot-analyzer": {
+      "stars": 26,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v1.4.0",
+        "date": "2026-12-18"
+      }
+    },
+    "live-ascii": {
+      "stars": 249,
+      "pushed": "2026-10-21"
+    },
+    "livediff": {
+      "stars": 241,
+      "pushed": "2026-11-01",
+      "release": {
+        "tag": "v3.4.0",
+        "date": "2026-09-12"
+      }
+    },
+    "llm-visuals": {
+      "stars": 251,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-10-24"
+      }
+    },
+    "llmtrim": {
+      "stars": 283,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.13.9",
+        "date": "2026-11-24"
+      }
+    },
+    "lobtui": {
+      "stars": 120,
+      "pushed": "2025-05-16",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2025-05-16"
+      }
+    },
+    "localix-cli": {
+      "stars": 432,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.13.0",
+        "date": "2026-12-22"
+      }
+    },
+    "logss": {
+      "stars": 296,
+      "pushed": "2026-06-08",
+      "release": {
+        "tag": "v0.0.4",
+        "date": "2025-10-15"
+      }
+    },
+    "longbridge-terminal": {
+      "stars": 1091,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.35.0",
+        "date": "2026-12-22"
+      }
+    },
+    "lpl": {
+      "stars": 55,
+      "pushed": "2025-04-05"
+    },
+    "lrxed": {
+      "stars": 40,
+      "pushed": "2025-11-02",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2025-07-26"
+      }
+    },
+    "lstr": {
+      "stars": 1558,
+      "pushed": "2026-10-19",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-07-14"
+      }
+    },
+    "lt": {
+      "stars": 86,
+      "pushed": "2026-01-14",
+      "release": {
+        "tag": "v0.0.11",
+        "date": "2025-12-07"
+      }
+    },
+    "lumen": {
+      "stars": 2945,
+      "pushed": "2026-09-17",
+      "release": {
+        "tag": "v2.32.0",
+        "date": "2026-07-16"
+      }
+    },
+    "luvus": {
+      "stars": 1037,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.14.3",
+        "date": "2026-09-30"
+      }
+    },
+    "maccel": {
+      "stars": 218,
+      "pushed": "2026-08-02",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-02-17"
+      }
+    },
+    "macmon": {
+      "stars": 2257,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.12.3",
+        "date": "2026-12-16"
+      }
+    },
+    "maelstrom": {
+      "stars": 740,
+      "pushed": "2026-09-26",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2025-03-21"
+      }
+    },
+    "maka": {
+      "stars": 6123,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.3.0-incubating",
+        "date": "2026-12-13"
+      }
+    },
+    "mal-cli": {
+      "stars": 162,
+      "pushed": "2025-07-17",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2025-06-11"
+      }
+    },
+    "malevich": {
+      "stars": 215,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v1.25.0",
+        "date": "2026-11-02"
+      },
+      "downloads": 9577,
+      "recent_downloads": 8482
+    },
+    "managarr": {
+      "stars": 797,
+      "pushed": "2026-10-14",
+      "release": {
+        "tag": "v0.8.2",
+        "date": "2026-10-14"
+      }
+    },
+    "mandible": {
+      "stars": 237,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.9.2",
+        "date": "2026-12-19"
+      }
+    },
+    "manga-tui": {
+      "stars": 962,
+      "pushed": "2026-11-15",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-11-01"
+      }
+    },
+    "martty": {
+      "stars": 88,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2026-12-21"
+      }
+    },
+    "matchmaker": {
+      "stars": 245,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-12-19"
+      }
+    },
+    "material": {
+      "stars": 35,
+      "pushed": "2026-08-14",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2024-01-18"
+      }
+    },
+    "matrix-rat": {
+      "stars": 5,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v1.8.0",
+        "date": "2026-12-18"
+      }
+    },
+    "maze-tui": {
+      "stars": 83,
+      "pushed": "2025-10-24"
+    },
+    "md-tui": {
+      "stars": 577,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.13.0",
+        "date": "2026-12-21"
+      }
+    },
+    "mdfried": {
+      "stars": 565,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.22.8",
+        "date": "2026-10-13"
+      }
+    },
+    "meteo-tui": {
+      "stars": 41,
+      "pushed": "2026-07-21"
+    },
+    "metrocity": {
+      "stars": 78,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-10-03"
+      }
+    },
+    "metropolis": {
+      "stars": 330,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2026-05-17"
+      }
+    },
+    "miditui": {
+      "stars": 24,
+      "pushed": "2026-09-20"
+    },
+    "mindfork": {
+      "stars": 3,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.32.2",
+        "date": "2026-12-21"
+      }
+    },
+    "miniam": {
+      "stars": 5,
+      "pushed": "2026-11-18",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-11-16"
+      }
+    },
+    "mirador": {
+      "stars": 334,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.24.0",
+        "date": "2026-12-17"
+      }
+    },
+    "mirro-rs": {
+      "stars": 118,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.2.3",
+        "date": "2024-03-02"
+      }
+    },
+    "mitos": {
+      "stars": 653,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-12-05"
+      }
+    },
+    "mlbt": {
+      "stars": 169,
+      "pushed": "2026-09-06",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-09-06"
+      }
+    },
+    "mlxtop": {
+      "stars": 167,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v3.10.0",
+        "date": "2026-12-21"
+      }
+    },
+    "mnyaoo32": {
+      "stars": 35,
+      "pushed": "2025-05-10"
+    },
+    "mobicat": {
+      "stars": 9,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-16"
+      }
+    },
+    "modalkit-ratatui": {
+      "stars": 95,
+      "pushed": "2026-10-19",
+      "downloads": 26775,
+      "recent_downloads": 4568
+    },
+    "modder-rs": {
+      "stars": 33,
+      "pushed": "2025-09-20"
+    },
+    "models": {
+      "stars": 526,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.14.1",
+        "date": "2026-08-28"
+      }
+    },
+    "molerat": {
+      "stars": 34,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-09"
+      }
+    },
+    "monospace": {
+      "stars": 12,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.1.11",
+        "date": "2026-12-17"
+      }
+    },
+    "mousefood": {
+      "stars": 1358,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "mousefood-v0.5.3",
+        "date": "2026-10-28"
+      }
+    },
+    "moviebox-tui": {
+      "stars": 3051,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.31",
+        "date": "2026-12-14"
+      }
+    },
+    "mqttui": {
+      "stars": 750,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-08-09"
+      }
+    },
+    "mtui": {
+      "stars": 42,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.13.6",
+        "date": "2026-12-21"
+      }
+    },
+    "mullvad-tui": {
+      "stars": 83,
+      "pushed": "2026-06-24",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-06-24"
+      }
+    },
+    "music-tui": {
+      "stars": 33,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.1.13",
+        "date": "2026-10-28"
+      }
+    },
+    "mxmon": {
+      "stars": 13,
+      "pushed": "2026-07-25",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-24"
+      }
+    },
+    "mxr": {
+      "stars": 77,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.6.364",
+        "date": "2026-12-22"
+      }
+    },
+    "myx": {
+      "stars": 274,
+      "pushed": "2026-11-30",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-11-14"
+      }
+    },
+    "napwatch": {
+      "stars": 76,
+      "pushed": "2026-07-19"
+    },
+    "neboto": {
+      "stars": 52,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-12-13"
+      }
+    },
+    "nereid": {
+      "stars": 67,
+      "pushed": "2026-07-11",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-07-11"
+      }
+    },
+    "netscanner": {
+      "stars": 1922,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.7.4",
+        "date": "2026-12-01"
+      }
+    },
+    "netwatch": {
+      "stars": 4657,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-12-05"
+      }
+    },
+    "nexus-code": {
+      "stars": 5,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.4.1",
+        "date": "2026-12-15"
+      }
+    },
+    "nfd2nfc": {
+      "stars": 194,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v3.0.4",
+        "date": "2026-12-11"
+      }
+    },
+    "nibble": {
+      "stars": 38,
+      "pushed": "2026-05-01"
+    },
+    "nightlight-tui": {
+      "stars": 22,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-11-19"
+      }
+    },
+    "nix-melt": {
+      "stars": 315,
+      "pushed": "2026-09-08",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2024-09-16"
+      }
+    },
+    "noble": {
+      "stars": 7,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.16.3",
+        "date": "2026-12-22"
+      }
+    },
+    "noctavox": {
+      "stars": 390,
+      "pushed": "2026-11-22",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2026-09-16"
+      }
+    },
+    "nordvpn-tui": {
+      "stars": 23,
+      "pushed": "2024-10-08"
+    },
+    "nori": {
+      "stars": 159,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.3.7",
+        "date": "2026-12-20"
+      }
+    },
+    "norte": {
+      "stars": 9,
+      "pushed": "2026-12-22"
+    },
+    "nostui": {
+      "stars": 72,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2025-12-03"
+      }
+    },
+    "nothing-less": {
+      "stars": 289,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "2.1.1",
+        "date": "2026-12-21"
+      }
+    },
+    "nucleo-picker": {
+      "stars": 38,
+      "pushed": "2026-11-23",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-11-25"
+      }
+    },
+    "numr": {
+      "stars": 321,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-12-22"
+      }
+    },
+    "nviwatch": {
+      "stars": 244,
+      "pushed": "2026-08-06",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-08-06"
+      }
+    },
+    "nyaa": {
+      "stars": 722,
+      "pushed": "2026-02-28",
+      "release": {
+        "tag": "v0.9.1",
+        "date": "2024-06-30"
+      }
+    },
+    "o": {
+      "stars": 55,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "0.3.8",
+        "date": "2026-11-03"
+      }
+    },
+    "oak-keyring": {
+      "stars": 239,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.8.0-preview.3",
+        "date": "2026-07-17"
+      }
+    },
+    "oatmeal": {
+      "stars": 772,
+      "pushed": "2024-06-01",
+      "release": {
+        "tag": "v0.13.0",
+        "date": "2024-03-16"
+      }
+    },
+    "oeis-tui": {
+      "stars": 93,
+      "pushed": "2026-02-03",
+      "release": {
+        "tag": "1.0.0",
+        "date": "2025-11-29"
+      }
+    },
+    "oha": {
+      "stars": 10825,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v1.17.0",
+        "date": "2026-11-14"
+      }
+    },
+    "omaro": {
+      "stars": 21,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.1.6",
+        "date": "2025-11-12"
+      }
+    },
+    "omnidiff": {
+      "stars": 1630,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-12-17"
+      }
+    },
+    "omnyssh": {
+      "stars": 1366,
+      "pushed": "2026-10-09",
+      "release": {
+        "tag": "v1.1.5",
+        "date": "2026-10-09"
+      }
+    },
+    "omp-manager": {
+      "stars": 78,
+      "pushed": "2026-10-07",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-03-03"
+      }
+    },
+    "oosc-rs": {
+      "stars": 25,
+      "pushed": "2024-03-04"
+    },
+    "opaline": {
+      "stars": 95,
+      "pushed": "2026-09-02",
+      "release": {
+        "tag": "v0.4.2",
+        "date": "2026-09-02"
+      },
+      "downloads": 54601,
+      "recent_downloads": 34072
+    },
+    "open-max": {
+      "stars": 7,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v2026.12.25",
+        "date": "2026-12-08"
+      }
+    },
+    "openapi-tui": {
+      "stars": 1377,
+      "pushed": "2026-05-14",
+      "release": {
+        "tag": "0.10.2",
+        "date": "2025-03-07"
+      }
+    },
+    "openbitfun": {
+      "stars": 4969,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v2.0.0-preview",
+        "date": "2026-12-17"
+      }
+    },
+    "opencode-stats": {
+      "stars": 82,
+      "pushed": "2026-08-04",
+      "release": {
+        "tag": "v1.4.2",
+        "date": "2026-06-02"
+      }
+    },
+    "opencrabs": {
+      "stars": 1069,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.6.2",
+        "date": "2026-12-06"
+      }
+    },
+    "orbit-cli": {
+      "stars": 0,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-18"
+      }
+    },
+    "orbit-tui": {
+      "stars": 95,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.11.17",
+        "date": "2026-10-17"
+      }
+    },
+    "oryx": {
+      "stars": 2625,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-02-04"
+      }
+    },
+    "oscilla": {
+      "stars": 3,
+      "pushed": "2026-10-07",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-19"
+      }
+    },
+    "ostt": {
+      "stars": 323,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v0.0.40",
+        "date": "2026-12-08"
+      }
+    },
+    "otree": {
+      "stars": 527,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-07-07"
+      }
+    },
+    "oxker": {
+      "stars": 2112,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-12-13"
+      }
+    },
+    "oxysol": {
+      "stars": 9,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.7.269",
+        "date": "2026-12-19"
+      }
+    },
+    "oyo": {
+      "stars": 371,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v0.1.72",
+        "date": "2026-11-07"
+      }
+    },
+    "oyui": {
+      "stars": 183,
+      "pushed": "2026-11-23",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-06-19"
+      }
+    },
+    "p2pmux": {
+      "stars": 79,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v0.1.17",
+        "date": "2026-09-18"
+      }
+    },
+    "pacman-utils": {
+      "stars": 16,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v2.3.0",
+        "date": "2026-10-31"
+      }
+    },
+    "pacsea": {
+      "stars": 309,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "walkthroughs-1",
+        "date": "2026-11-27"
+      }
+    },
+    "papr": {
+      "stars": 236,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-12-16"
+      }
+    },
+    "partly-claudy": {
+      "stars": 14,
+      "pushed": "2026-04-28"
+    },
+    "parui": {
+      "stars": 217,
+      "pushed": "2026-10-21",
+      "release": {
+        "tag": "1.0.18",
+        "date": "2024-04-28"
+      }
+    },
+    "passepartui": {
+      "stars": 131,
+      "pushed": "2025-05-07",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2025-01-16"
+      }
+    },
+    "patent": {
+      "stars": 572,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-11-28"
+      }
+    },
+    "perch": {
+      "stars": 108,
+      "pushed": "2026-11-14",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-09"
+      }
+    },
+    "petiglyph": {
+      "stars": 207,
+      "pushed": "2026-06-10",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-06-09"
+      }
+    },
+    "pgmon": {
+      "stars": 14,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "0.8.2",
+        "date": "2026-12-05"
+      }
+    },
+    "pgterm": {
+      "stars": 376,
+      "pushed": "2026-10-03",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-03"
+      }
+    },
+    "phone-os": {
+      "stars": 47,
+      "pushed": "2025-09-06"
+    },
+    "pik": {
+      "stars": 593,
+      "pushed": "2026-09-22",
+      "release": {
+        "tag": "1.0.1",
+        "date": "2026-08-07"
+      }
+    },
+    "pikpaktui": {
+      "stars": 140,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v0.0.71",
+        "date": "2026-12-10"
+      }
+    },
+    "pipr": {
+      "stars": 553,
+      "pushed": "2026-05-21",
+      "release": {
+        "tag": "v0.0.16",
+        "date": "2021-11-06"
+      }
+    },
+    "pixtuoid": {
+      "stars": 623,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-12-15"
+      }
+    },
+    "planner123": {
+      "stars": 24,
+      "pushed": "2026-10-30"
+    },
+    "plannotator-tui": {
+      "stars": 339,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-12-15"
+      }
+    },
+    "plastic": {
+      "stars": 589,
+      "pushed": "2026-03-09",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2025-11-26"
+      }
+    },
+    "ploke": {
+      "stars": 96,
+      "pushed": "2026-08-02"
+    },
+    "plotters-ratatui-backend": {
+      "stars": 11,
+      "pushed": "2025-04-05"
+    },
+    "plurimus": {
+      "stars": 1,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-17"
+      }
+    },
+    "pokeductor": {
+      "stars": 138,
+      "pushed": "2026-11-10",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-10-27"
+      }
+    },
+    "poketex": {
+      "stars": 219,
+      "pushed": "2026-09-21",
+      "release": {
+        "tag": "v1.17.0",
+        "date": "2026-05-05"
+      }
+    },
+    "pomodoro-time-chamber": {
+      "stars": 15,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "v1.5.0",
+        "date": "2026-10-11"
+      }
+    },
+    "portfolio-rs": {
+      "stars": 97,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-11-06"
+      }
+    },
+    "pova": {
+      "stars": 12,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.5.2",
+        "date": "2026-12-19"
+      }
+    },
+    "private-poker": {
+      "stars": 108,
+      "pushed": "2026-07-13"
+    },
+    "procnetmon": {
+      "stars": 2,
+      "pushed": "2026-11-02"
+    },
+    "prodash": {
+      "stars": 403,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v31.0.1",
+        "date": "2026-10-01"
+      },
+      "downloads": 72658671,
+      "recent_downloads": 17071588
+    },
+    "profile-bee": {
+      "stars": 74,
+      "pushed": "2026-09-09",
+      "release": {
+        "tag": "v0.3.25",
+        "date": "2026-09-09"
+      }
+    },
+    "projclean": {
+      "stars": 164,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-12-19"
+      }
+    },
+    "proqi": {
+      "stars": 48,
+      "pushed": "2026-10-25",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-10-25"
+      }
+    },
+    "proteinview": {
+      "stars": 343,
+      "pushed": "2026-07-30",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-03-14"
+      }
+    },
+    "proxelar": {
+      "stars": 1131,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-12-04"
+      }
+    },
+    "proxy-scraper-checker": {
+      "stars": 1413,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "build-4475",
+        "date": "2026-12-21"
+      }
+    },
+    "prt": {
+      "stars": 16,
+      "pushed": "2026-10-24",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-10-24"
+      }
+    },
+    "pstop": {
+      "stars": 287,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v0.5.5",
+        "date": "2026-11-07"
+      }
+    },
+    "purple": {
+      "stars": 825,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v3.40.1",
+        "date": "2026-12-22"
+      }
+    },
+    "pyratatui": {
+      "stars": 174,
+      "pushed": "2026-09-18",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-09-17"
+      }
+    },
+    "qmassa": {
+      "stars": 113,
+      "pushed": "2026-12-21"
+    },
+    "qobine": {
+      "stars": 296,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v2026-12-03",
+        "date": "2026-12-03"
+      }
+    },
+    "quick-note": {
+      "stars": 11,
+      "pushed": "2026-11-18"
+    },
+    "quinjet": {
+      "stars": 341,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.0.103",
+        "date": "2026-12-17"
+      }
+    },
+    "quokka": {
+      "stars": 113,
+      "pushed": "2026-07-27",
+      "release": {
+        "tag": "v0.2.7",
+        "date": "2026-06-03"
+      }
+    },
+    "raclettui": {
+      "stars": 46,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.5.5",
+        "date": "2026-12-08"
+      }
+    },
+    "rada": {
+      "stars": 18,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-11-05"
+      }
+    },
+    "raijin": {
+      "stars": 179,
+      "pushed": "2026-10-04"
+    },
+    "rail": {
+      "stars": 146,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-11-28"
+      }
+    },
+    "rainfrog": {
+      "stars": 5448,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.4.7",
+        "date": "2026-11-11"
+      }
+    },
+    "rat-commander": {
+      "stars": 167,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v1.10.3",
+        "date": "2026-12-20"
+      }
+    },
+    "rat-salsa": {
+      "stars": 66,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "r2.0.0",
+        "date": "2025-10-24"
+      }
+    },
+    "rat-widget": {
+      "stars": 66,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "r2.0.0",
+        "date": "2025-10-24"
+      },
+      "downloads": 53375,
+      "recent_downloads": 7074
+    },
+    "rataflow": {
+      "stars": 218,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "rataflow-v0.2.0",
+        "date": "2026-11-30"
+      },
+      "downloads": 65797,
+      "recent_downloads": 51057
+    },
+    "ratagrid": {
+      "stars": 8,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-11-11"
+      },
+      "downloads": 268,
+      "recent_downloads": 268
+    },
+    "ratatuefi": {
+      "stars": 168,
+      "pushed": "2026-12-03"
+    },
+    "ratatui-3d": {
+      "stars": 27,
+      "pushed": "2026-10-17",
+      "downloads": 823,
+      "recent_downloads": 194
+    },
+    "ratatui-binary-data-widget": {
+      "stars": 18,
+      "pushed": "2026-11-29",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-08-03"
+      }
+    },
+    "ratatui-braille-bar": {
+      "stars": 59,
+      "pushed": "2026-05-11",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-05-11"
+      },
+      "downloads": 1446,
+      "recent_downloads": 433
+    },
+    "ratatui-cheese": {
+      "stars": 79,
+      "pushed": "2026-04-28",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-04-28"
+      },
+      "downloads": 38241,
+      "recent_downloads": 30433
+    },
+    "ratatui-code-editor": {
+      "stars": 123,
+      "pushed": "2026-07-07"
+    },
+    "ratatui-comfy-tabs": {
+      "downloads": 1064,
+      "recent_downloads": 269
+    },
+    "ratatui-comfy-toaster": {
+      "downloads": 1672,
+      "recent_downloads": 686
+    },
+    "ratatui-cs": {
+      "stars": 17,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.3.3",
+        "date": "2025-09-18"
+      }
+    },
+    "ratatui-explorer": {
+      "stars": 97,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-03-06"
+      }
+    },
+    "ratatui-ffi": {
+      "stars": 57,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2025-09-18"
+      }
+    },
+    "ratatui-form": {
+      "stars": 21,
+      "pushed": "2026-04-13"
+    },
+    "ratatui-fretboard": {
+      "stars": 540,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-12-18"
+      },
+      "downloads": 1240,
+      "recent_downloads": 76
+    },
+    "ratatui-garnish": {
+      "stars": 50,
+      "pushed": "2025-10-14",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-10-14"
+      }
+    },
+    "ratatui-go": {
+      "stars": 4,
+      "pushed": "2025-09-12",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-09-12"
+      }
+    },
+    "ratatui-hypertile": {
+      "stars": 317,
+      "pushed": "2026-10-01",
+      "release": {
+        "tag": "v0.4.2",
+        "date": "2026-10-01"
+      }
+    },
+    "ratatui-image": {
+      "stars": 432,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v13.0.0-rc.3",
+        "date": "2026-12-19"
+      },
+      "downloads": 2015558,
+      "recent_downloads": 1112839
+    },
+    "ratatui-input-manager": {
+      "downloads": 452,
+      "recent_downloads": 105
+    },
+    "ratatui-interact": {
+      "stars": 47,
+      "pushed": "2026-11-21",
+      "release": {
+        "tag": "v0.5.4",
+        "date": "2026-11-04"
+      }
+    },
+    "ratatui-kit": {
+      "stars": 61,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "ratatui-kit-v0.12.0",
+        "date": "2026-10-11"
+      }
+    },
+    "ratatui-markdown": {
+      "stars": 52,
+      "pushed": "2026-12-22"
+    },
+    "ratatui-minecraft": {
+      "stars": 16,
+      "pushed": "2025-06-24"
+    },
+    "ratatui-py": {
+      "stars": 21,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2025-09-09"
+      }
+    },
+    "ratatui-splash-screen": {
+      "stars": 161,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-02-25"
+      }
+    },
+    "ratatui-stacked-bar": {
+      "stars": 9,
+      "pushed": "2026-04-07"
+    },
+    "ratatui-textarea": {
+      "stars": 101,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "ratatui-textarea-v0.9.5",
+        "date": "2026-11-28"
+      },
+      "downloads": 1787531,
+      "recent_downloads": 1135714
+    },
+    "ratatui-toaster": {
+      "stars": 116,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "gitv-tui-v0.4.5",
+        "date": "2026-06-28"
+      },
+      "downloads": 13457,
+      "recent_downloads": 3605
+    },
+    "ratatui-tournament": {
+      "stars": 4,
+      "pushed": "2026-09-07"
+    },
+    "ratatui-ts": {
+      "stars": 14,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.1.15",
+        "date": "2025-09-15"
+      }
+    },
+    "ratatui-uefi": {
+      "stars": 103,
+      "pushed": "2026-08-31"
+    },
+    "ratatui-wasm": {
+      "stars": 14,
+      "pushed": "2026-10-12"
+    },
+    "ratatui-wgpu": {
+      "stars": 136,
+      "pushed": "2026-10-31"
+    },
+    "ratatui-widgettable": {
+      "stars": 6,
+      "pushed": "2026-09-27",
+      "downloads": 110,
+      "recent_downloads": 110
+    },
+    "ratatui-wireframe": {
+      "stars": 181,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-08"
+      },
+      "downloads": 828,
+      "recent_downloads": 326
+    },
+    "ratclone": {
+      "stars": 43,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-12-01"
+      }
+    },
+    "ratcn": {
+      "stars": 188,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-12"
+      },
+      "downloads": 10411,
+      "recent_downloads": 10361
+    },
+    "ratifact": {
+      "stars": 91,
+      "pushed": "2026-09-21",
+      "release": {
+        "tag": "v0.1.16",
+        "date": "2026-09-21"
+      }
+    },
+    "ratiform": {
+      "stars": 10,
+      "pushed": "2026-10-11",
+      "downloads": 822,
+      "recent_downloads": 618
+    },
+    "ratscad": {
+      "stars": 121,
+      "pushed": "2026-05-19"
+    },
+    "ratslate": {
+      "stars": 11,
+      "pushed": "2026-10-12",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-12"
+      }
+    },
+    "ratspace": {
+      "stars": 131,
+      "pushed": "2026-12-21"
+    },
+    "ratty": {
+      "stars": 3361,
+      "pushed": "2026-10-31",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-10-11"
+      }
+    },
+    "ratune": {
+      "stars": 105,
+      "pushed": "2026-11-22",
+      "release": {
+        "tag": "v0.17.1",
+        "date": "2026-11-22"
+      }
+    },
+    "ratzilla": {
+      "stars": 1492,
+      "pushed": "2026-10-23",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-06-08"
+      }
+    },
+    "raven-riscv": {
+      "stars": 114,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v1.30.0",
+        "date": "2026-11-09"
+      }
+    },
+    "raygun": {
+      "stars": 1,
+      "pushed": "2026-10-16",
+      "release": {
+        "tag": "1.0.5",
+        "date": "2025-10-16"
+      }
+    },
+    "raymon": {
+      "stars": 18,
+      "pushed": "2026-07-01",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-06-28"
+      }
+    },
+    "rdmatop": {
+      "stars": 133,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.34",
+        "date": "2026-12-10"
+      }
+    },
+    "rdn": {
+      "stars": 82,
+      "pushed": "2026-03-17"
+    },
+    "readio": {
+      "stars": 14,
+      "pushed": "2026-09-23",
+      "release": {
+        "tag": "tui-v0.1.0",
+        "date": "2026-07-27"
+      }
+    },
+    "rebels-in-the-sky": {
+      "stars": 774,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v1.9.0",
+        "date": "2026-12-11"
+      }
+    },
+    "red-table": {
+      "stars": 16,
+      "pushed": "2026-12-07"
+    },
+    "redis-rover": {
+      "stars": 11,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-12-10"
+      }
+    },
+    "reformed-agent": {
+      "stars": 1147,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.25.2",
+        "date": "2026-12-17"
+      }
+    },
+    "regect": {
+      "stars": 98,
+      "pushed": "2026-08-15",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2026-02-28"
+      }
+    },
+    "regexplain": {
+      "stars": 104,
+      "pushed": "2026-11-19",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-11-19"
+      }
+    },
+    "repeater": {
+      "stars": 446,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.1.10",
+        "date": "2026-05-07"
+      }
+    },
+    "repgrep": {
+      "stars": 551,
+      "pushed": "2026-09-02",
+      "release": {
+        "tag": "0.17.1",
+        "date": "2026-09-02"
+      }
+    },
+    "respire": {
+      "stars": 12,
+      "pushed": "2026-06-22"
+    },
+    "revw": {
+      "stars": 17,
+      "pushed": "2026-04-04",
+      "release": {
+        "tag": "v0.2.9",
+        "date": "2026-01-07"
+      }
+    },
+    "rex": {
+      "stars": 68,
+      "pushed": "2026-10-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-28"
+      }
+    },
+    "rgx": {
+      "stars": 261,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.14.6",
+        "date": "2026-12-22"
+      }
+    },
+    "rigtop": {
+      "stars": 71,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.38.0",
+        "date": "2026-12-20"
+      }
+    },
+    "rip": {
+      "stars": 525,
+      "pushed": "2026-02-03",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-02-03"
+      }
+    },
+    "risso": {
+      "stars": 493,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.6.5",
+        "date": "2026-12-21"
+      }
+    },
+    "rivet-git": {
+      "stars": 2,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-11-25"
+      }
+    },
+    "rlt": {
+      "stars": 232,
+      "pushed": "2026-09-05",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-01-26"
+      },
+      "downloads": 620751,
+      "recent_downloads": 61470
+    },
+    "rmpc": {
+      "stars": 3618,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.12.0",
+        "date": "2026-12-06"
+      }
+    },
+    "rmux": {
+      "stars": 2732,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-01"
+      }
+    },
+    "roon-tui": {
+      "stars": 63,
+      "pushed": "2024-08-30",
+      "release": {
+        "tag": "0.3.2",
+        "date": "2024-08-30"
+      }
+    },
+    "rootle": {
+      "stars": 5,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-11-12"
+      }
+    },
+    "rotomdex": {
+      "stars": 57,
+      "pushed": "2026-09-25",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-16"
+      }
+    },
+    "rs-pug": {
+      "stars": 84,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v2.3.0",
+        "date": "2026-12-20"
+      }
+    },
+    "rsfrac": {
+      "stars": 21,
+      "pushed": "2026-04-23",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2025-03-23"
+      }
+    },
+    "rsstig": {
+      "stars": 8,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "0.2.4",
+        "date": "2026-12-04"
+      }
+    },
+    "rtg": {
+      "stars": 30,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-20"
+      }
+    },
+    "rucola": {
+      "stars": 553,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-06-24"
+      }
+    },
+    "runline": {
+      "stars": 8,
+      "pushed": "2026-10-12",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-10-12"
+      }
+    },
+    "runyte": {
+      "stars": 137,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-19"
+      }
+    },
+    "rura": {
+      "stars": 347,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "v1.14.0",
+        "date": "2026-11-07"
+      }
+    },
+    "russ": {
+      "stars": 269,
+      "pushed": "2025-10-03"
+    },
+    "rust-kanban": {
+      "stars": 272,
+      "pushed": "2025-02-13"
+    },
+    "rustfm": {
+      "stars": 4,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-08"
+      }
+    },
+    "rustlens": {
+      "stars": 155,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-12-22"
+      }
+    },
+    "rustmission": {
+      "stars": 66,
+      "pushed": "2026-03-26",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2025-01-02"
+      }
+    },
+    "rustnet": {
+      "stars": 5796,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.8.0",
+        "date": "2026-11-30"
+      }
+    },
+    "rustubble": {
+      "stars": 274,
+      "pushed": "2025-10-01",
+      "release": {
+        "tag": "0.1.3",
+        "date": "2024-05-07"
+      },
+      "downloads": 7922,
+      "recent_downloads": 55
+    },
+    "rustune": {
+      "stars": 41,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v0.3.8",
+        "date": "2026-11-07"
+      }
+    },
+    "rusty-krab-manager": {
+      "stars": 324,
+      "pushed": "2026-08-30",
+      "release": {
+        "tag": "v2",
+        "date": "2026-07-07"
+      }
+    },
+    "rusty-pipes": {
+      "stars": 99,
+      "pushed": "2026-09-15",
+      "release": {
+        "tag": "v1.6.13",
+        "date": "2026-04-29"
+      }
+    },
+    "rvirc": {
+      "stars": 24,
+      "pushed": "2026-12-15"
+    },
+    "rwx": {
+      "stars": 212,
+      "pushed": "2026-07-24",
+      "release": {
+        "tag": "v1.0.6",
+        "date": "2026-07-24"
+      }
+    },
+    "sabiql": {
+      "stars": 331,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v3.4.0",
+        "date": "2026-12-12"
+      }
+    },
+    "sakanacode": {
+      "stars": 329,
+      "pushed": "2026-12-22"
+    },
+    "salti": {
+      "stars": 79,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "salti-0.10.0",
+        "date": "2026-10-29"
+      }
+    },
+    "sauva": {
+      "stars": 112,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-12-13"
+      }
+    },
+    "savras": {
+      "stars": 4,
+      "pushed": "2026-10-06",
+      "release": {
+        "tag": "v0.1.11",
+        "date": "2026-09-27"
+      }
+    },
+    "sbom-tools": {
+      "stars": 278,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-11"
+      }
+    },
+    "sc-cli": {
+      "stars": 1,
+      "pushed": "2026-01-08",
+      "release": {
+        "tag": "0.3.2",
+        "date": "2026-01-08"
+      }
+    },
+    "schemaui": {
+      "stars": 104,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "schemaui-cli-v0.11.0",
+        "date": "2026-12-01"
+      }
+    },
+    "scm-record": {
+      "stars": 117,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-01-22"
+      },
+      "downloads": 833389,
+      "recent_downloads": 164833
+    },
+    "scooter": {
+      "stars": 1313,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-10-11"
+      }
+    },
+    "scope-tui": {
+      "stars": 779,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2026-02-20"
+      }
+    },
+    "scribe": {
+      "stars": 25,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-28"
+      }
+    },
+    "scriptor": {
+      "stars": 63,
+      "pushed": "2026-05-14",
+      "release": {
+        "tag": "v1.1.0",
+        "date": "2026-05-14"
+      }
+    },
+    "sdrtop": {
+      "stars": 447,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.8.5",
+        "date": "2026-12-22"
+      }
+    },
+    "see": {
+      "stars": 95,
+      "pushed": "2026-04-30",
+      "release": {
+        "tag": "0.1.7",
+        "date": "2026-04-30"
+      }
+    },
+    "sensor-vision": {
+      "stars": 9,
+      "pushed": "2025-04-26"
+    },
+    "seqsizzle": {
+      "stars": 27,
+      "pushed": "2026-10-01",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-09-29"
+      }
+    },
+    "seqtui": {
+      "stars": 48,
+      "pushed": "2026-03-10",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-01-14"
+      }
+    },
+    "serenit": {
+      "stars": 49,
+      "pushed": "2025-11-20"
+    },
+    "serie": {
+      "stars": 2245,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.11.3",
+        "date": "2026-12-15"
+      }
+    },
+    "serpl": {
+      "stars": 866,
+      "pushed": "2026-10-10",
+      "release": {
+        "tag": "0.3.11",
+        "date": "2026-10-10"
+      }
+    },
+    "setrixtui": {
+      "stars": 156,
+      "pushed": "2026-03-13",
+      "release": {
+        "tag": "0.4.1",
+        "date": "2026-02-26"
+      }
+    },
+    "settings-tui": {
+      "stars": 15,
+      "pushed": "2026-11-22",
+      "release": {
+        "tag": "v0.1.23",
+        "date": "2026-10-26"
+      }
+    },
+    "sgram-tui": {
+      "stars": 9,
+      "pushed": "2026-08-16",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-08-16"
+      }
+    },
+    "shai": {
+      "stars": 640,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2026-10-09"
+      }
+    },
+    "sharad-ratatui": {
+      "stars": 67,
+      "pushed": "2025-07-06",
+      "release": {
+        "tag": "0.2.9",
+        "date": "2025-05-26"
+      }
+    },
+    "sheetsui": {
+      "stars": 252,
+      "pushed": "2026-12-08"
+    },
+    "shiki": {
+      "stars": 346,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.11.2",
+        "date": "2026-12-16"
+      }
+    },
+    "shoin": {
+      "stars": 105,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-11-29"
+      }
+    },
+    "siggy": {
+      "stars": 204,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.18.0",
+        "date": "2026-12-21"
+      }
+    },
+    "sigye": {
+      "stars": 140,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-11-17"
+      }
+    },
+    "skim": {
+      "stars": 7045,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v5.9.0",
+        "date": "2026-10-27"
+      }
+    },
+    "slumber": {
+      "stars": 1242,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v5.4.4",
+        "date": "2026-10-27"
+      }
+    },
+    "slurmer": {
+      "stars": 110,
+      "pushed": "2026-11-25",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2025-07-26"
+      }
+    },
+    "smyx": {
+      "stars": 17,
+      "pushed": "2026-08-02",
+      "release": {
+        "tag": "v0.2.7",
+        "date": "2026-07-28"
+      }
+    },
+    "snake": {
+      "stars": 44,
+      "pushed": "2025-03-16",
+      "release": {
+        "tag": "v0.1",
+        "date": "2024-06-12"
+      }
+    },
+    "snipt": {
+      "stars": 150,
+      "pushed": "2026-04-02",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-05-08"
+      }
+    },
+    "socktop": {
+      "stars": 201,
+      "pushed": "2026-11-12",
+      "release": {
+        "tag": "v1.60.2",
+        "date": "2026-08-24"
+      }
+    },
+    "sofka": {
+      "stars": 2083,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.44.1",
+        "date": "2026-12-09"
+      }
+    },
+    "soft-ratatui": {
+      "stars": 108,
+      "pushed": "2026-11-21"
+    },
+    "sonora-tui": {
+      "stars": 27,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.38.0",
+        "date": "2026-12-21"
+      }
+    },
+    "sotf": {
+      "stars": 66,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.7.23",
+        "date": "2026-12-22"
+      }
+    },
+    "soundscope": {
+      "stars": 196,
+      "pushed": "2026-11-24",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-11-24"
+      }
+    },
+    "sparkplayer": {
+      "stars": 56,
+      "pushed": "2026-09-19",
+      "release": {
+        "tag": "v1.3.2",
+        "date": "2026-08-18"
+      }
+    },
+    "splashboard": {
+      "stars": 238,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v2.10.4",
+        "date": "2026-11-07"
+      }
+    },
+    "spotatui": {
+      "stars": 1942,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.50.0",
+        "date": "2026-12-13"
+      }
+    },
+    "spotify-player": {
+      "stars": 7363,
+      "pushed": "2026-11-17",
+      "release": {
+        "tag": "v0.25.2",
+        "date": "2026-11-05"
+      }
+    },
+    "sprout": {
+      "stars": 69,
+      "pushed": "2026-10-02",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-09-21"
+      }
+    },
+    "sqv": {
+      "stars": 199,
+      "pushed": "2026-09-30",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-09-30"
+      }
+    },
+    "sqwatch": {
+      "stars": 19,
+      "pushed": "2026-10-01",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-10-01"
+      }
+    },
+    "ssh-list": {
+      "stars": 224,
+      "pushed": "2025-10-27",
+      "release": {
+        "tag": "v1.5.1",
+        "date": "2025-10-27"
+      }
+    },
+    "ssh-portfolio": {
+      "stars": 96,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2025-09-21"
+      }
+    },
+    "sshattrick": {
+      "stars": 146,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-05-18"
+      }
+    },
+    "sshs": {
+      "stars": 1663,
+      "pushed": "2026-08-29",
+      "release": {
+        "tag": "4.8.0",
+        "date": "2026-08-28"
+      }
+    },
+    "stakpak": {
+      "stars": 1923,
+      "pushed": "2026-07-06",
+      "release": {
+        "tag": "v0.3.88",
+        "date": "2026-06-10"
+      }
+    },
+    "steer": {
+      "stars": 137,
+      "pushed": "2026-11-04",
+      "release": {
+        "tag": "steer-v0.19.0",
+        "date": "2026-03-08"
+      }
+    },
+    "stevedore": {
+      "stars": 11,
+      "pushed": "2026-09-02",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-09-02"
+      }
+    },
+    "strace-tui": {
+      "stars": 290,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-03-01"
+      }
+    },
+    "streamtop": {
+      "stars": 137,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v1.10.0",
+        "date": "2026-12-10"
+      }
+    },
+    "stu": {
+      "stars": 932,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-11-25"
+      }
+    },
+    "sued-rs": {
+      "stars": 11,
+      "pushed": "2026-08-13",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-08-13"
+      }
+    },
+    "superseedr": {
+      "stars": 697,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.0.18",
+        "date": "2026-12-07"
+      }
+    },
+    "surfpool": {
+      "stars": 631,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-12-17"
+      }
+    },
+    "suvadu": {
+      "stars": 135,
+      "pushed": "2026-11-11",
+      "release": {
+        "tag": "v0.5.3",
+        "date": "2026-11-11"
+      }
+    },
+    "suzui-rs": {
+      "stars": 112,
+      "pushed": "2026-08-19"
+    },
+    "swaptop": {
+      "stars": 160,
+      "pushed": "2026-11-25",
+      "release": {
+        "tag": "v1.0.6",
+        "date": "2026-05-13"
+      }
+    },
+    "swarmy": {
+      "stars": 158,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.2.14",
+        "date": "2026-12-06"
+      }
+    },
+    "sxtetris": {
+      "stars": 40,
+      "pushed": "2025-08-26",
+      "release": {
+        "tag": "1.4.0",
+        "date": "2025-08-23"
+      }
+    },
+    "synapscli": {
+      "stars": 63,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-12-22"
+      }
+    },
+    "synd": {
+      "stars": 156,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-07-29"
+      }
+    },
+    "systemctl-tui": {
+      "stars": 2133,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.9.2",
+        "date": "2026-12-16"
+      }
+    },
+    "systemd-manager-tui": {
+      "stars": 1608,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2026-10-10"
+      }
+    },
+    "systeroid": {
+      "stars": 1477,
+      "pushed": "2026-07-30",
+      "release": {
+        "tag": "v0.4.6",
+        "date": "2025-09-07"
+      }
+    },
+    "syswatch": {
+      "stars": 970,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.14.7",
+        "date": "2026-12-05"
+      }
+    },
+    "tabiew": {
+      "stars": 3208,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-10-26"
+      }
+    },
+    "tachyonfx": {
+      "stars": 1336,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "tachyonfx-v0.25.3",
+        "date": "2026-12-05"
+      }
+    },
+    "tage": {
+      "stars": 48,
+      "pushed": "2024-08-13",
+      "release": {
+        "tag": "v0.1",
+        "date": "2024-06-26"
+      }
+    },
+    "talos-pilot": {
+      "stars": 250,
+      "pushed": "2026-07-24",
+      "release": {
+        "tag": "v0.1.11",
+        "date": "2026-07-24"
+      }
+    },
+    "tapin": {
+      "stars": 6,
+      "pushed": "2026-10-15",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-15"
+      }
+    },
+    "taria-ratatui": {
+      "stars": 0,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-31"
+      },
+      "downloads": 1907,
+      "recent_downloads": 1882
+    },
+    "taskfinder": {
+      "downloads": 22644,
+      "recent_downloads": 66
+    },
+    "taskim": {
+      "stars": 102,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2025-10-10"
+      }
+    },
+    "taskui": {
+      "stars": 24,
+      "pushed": "2024-08-11",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2024-08-11"
+      }
+    },
+    "taskwarrior-tui": {
+      "stars": 2167,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.27.0",
+        "date": "2026-04-09"
+      }
+    },
+    "tatuin": {
+      "stars": 146,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.27.0",
+        "date": "2026-09-16"
+      }
+    },
+    "td": {
+      "stars": 47,
+      "pushed": "2026-05-19"
+    },
+    "tdf": {
+      "stars": 2045,
+      "pushed": "2026-08-16",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2025-12-03"
+      }
+    },
+    "tdl-next": {
+      "stars": 3049,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-12-16"
+      }
+    },
+    "teams": {
+      "stars": 0,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.14.3",
+        "date": "2026-12-22"
+      }
+    },
+    "tegratop": {
+      "stars": 87,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2025-12-14"
+      }
+    },
+    "television": {
+      "stars": 6485,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "0.15.9",
+        "date": "2026-06-14"
+      }
+    },
+    "tenere": {
+      "stars": 690,
+      "pushed": "2026-05-10",
+      "release": {
+        "tag": "v0.11.3",
+        "date": "2025-09-01"
+      }
+    },
+    "tenki": {
+      "stars": 170,
+      "pushed": "2026-07-23",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-07-23"
+      }
+    },
+    "term-rustdoc": {
+      "stars": 34,
+      "pushed": "2025-04-20",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2024-03-16"
+      }
+    },
+    "termca": {
+      "stars": 18,
+      "pushed": "2026-03-03"
+    },
+    "termfarm": {
+      "stars": 30,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "2.2.1",
+        "date": "2026-09-03"
+      }
+    },
+    "termi": {
+      "stars": 13,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-29"
+      }
+    },
+    "termide": {
+      "stars": 204,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "0.53.0",
+        "date": "2026-12-20"
+      }
+    },
+    "terminal": {
+      "stars": 672,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-12-06"
+      }
+    },
+    "terminal-pong": {
+      "stars": 35,
+      "pushed": "2025-07-09"
+    },
+    "terminput": {
+      "stars": 20,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "terminput-web-sys-v0.2.12",
+        "date": "2026-10-28"
+      },
+      "downloads": 1316045,
+      "recent_downloads": 707689
+    },
+    "terminusdm": {
+      "stars": 52,
+      "pushed": "2024-08-22",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2024-04-10"
+      }
+    },
+    "termirs": {
+      "stars": 225,
+      "pushed": "2026-12-09",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2026-12-09"
+      }
+    },
+    "termixer": {
+      "stars": 240,
+      "pushed": "2026-08-14",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-08-14"
+      }
+    },
+    "termprofile": {
+      "stars": 33,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-12-11"
+      }
+    },
+    "termrain": {
+      "stars": 18,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.5.2",
+        "date": "2026-12-20"
+      }
+    },
+    "termscp": {
+      "stars": 3198,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v1.2.3",
+        "date": "2026-11-28"
+      }
+    },
+    "termtastic": {
+      "stars": 168,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.8.3",
+        "date": "2026-12-21"
+      }
+    },
+    "tetris-tui": {
+      "stars": 9,
+      "pushed": "2026-08-15"
+    },
+    "texaform": {
+      "stars": 116,
+      "pushed": "2025-12-28"
+    },
+    "texo": {
+      "stars": 44,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-12"
+      }
+    },
+    "tgt": {
+      "stars": 1068,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.0.0-rc1",
+        "date": "2026-05-25"
+      }
+    },
+    "tgv": {
+      "stars": 494,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-18"
+      }
+    },
+    "theattyr": {
+      "stars": 174,
+      "pushed": "2024-10-26",
+      "release": {
+        "tag": "v0.1.10",
+        "date": "2024-10-11"
+      }
+    },
+    "therapist": {
+      "stars": 29,
+      "pushed": "2026-11-22"
+    },
+    "thinkfan-tui": {
+      "stars": 80,
+      "pushed": "2026-07-29",
+      "release": {
+        "tag": "0.3.1",
+        "date": "2025-12-23"
+      }
+    },
+    "thinkterm": {
+      "stars": 284,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "0.7.2",
+        "date": "2026-12-21"
+      }
+    },
+    "thokr": {
+      "stars": 606,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-12-17"
+      }
+    },
+    "threatdeck": {
+      "stars": 113,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-12-11"
+      }
+    },
+    "throbber-widgets-tui": {
+      "stars": 55,
+      "pushed": "2026-08-19",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-06-19"
+      },
+      "downloads": 1416559,
+      "recent_downloads": 495034
+    },
+    "thurbox": {
+      "stars": 122,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v3.45.13",
+        "date": "2026-12-22"
+      }
+    },
+    "tic-tac-toe": {
+      "stars": 18,
+      "pushed": "2024-10-29"
+    },
+    "tickrs": {
+      "stars": 1719,
+      "pushed": "2026-05-19",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2025-12-15"
+      }
+    },
+    "timr-tui": {
+      "stars": 387,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-10-22"
+      }
+    },
+    "tincan": {
+      "stars": 257,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.4.2",
+        "date": "2026-12-03"
+      }
+    },
+    "tiza": {
+      "stars": 116,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-11-08"
+      }
+    },
+    "tmail": {
+      "stars": 78,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v1.0.6",
+        "date": "2026-12-06"
+      }
+    },
+    "tmmpr": {
+      "stars": 352,
+      "pushed": "2026-11-02",
+      "archived": true,
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-02-19"
+      }
+    },
+    "tmpmail": {
+      "stars": 51,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.3.8",
+        "date": "2026-12-06"
+      }
+    },
+    "token-monitor": {
+      "stars": 0,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.2.22",
+        "date": "2026-12-19"
+      }
+    },
+    "toktop": {
+      "stars": 176,
+      "pushed": "2025-12-07",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2025-12-07"
+      }
+    },
+    "toktrack": {
+      "stars": 196,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v2.23.0",
+        "date": "2026-12-14"
+      }
+    },
+    "tomatui": {
+      "stars": 9,
+      "pushed": "2026-12-12",
+      "release": {
+        "tag": "v0.2.3",
+        "date": "2026-12-12"
+      }
+    },
+    "tomeshelf": {
+      "stars": 6,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v2.73",
+        "date": "2026-12-20"
+      }
+    },
+    "tongo": {
+      "stars": 75,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "v0.15.7",
+        "date": "2026-10-29"
+      }
+    },
+    "tonus": {
+      "stars": 2,
+      "pushed": "2026-11-14",
+      "release": {
+        "tag": "0.1.0",
+        "date": "2026-11-14"
+      }
+    },
+    "toptop": {
+      "stars": 22,
+      "pushed": "2026-09-21",
+      "release": {
+        "tag": "v1.1.1",
+        "date": "2026-09-21"
+      }
+    },
+    "traceview": {
+      "stars": 7,
+      "pushed": "2026-11-22",
+      "release": {
+        "tag": "v2.2.1",
+        "date": "2026-11-22"
+      }
+    },
+    "tracexec": {
+      "stars": 450,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-09-06"
+      }
+    },
+    "tracker": {
+      "stars": 335,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.2.3",
+        "date": "2026-12-08"
+      }
+    },
+    "traxor": {
+      "stars": 0,
+      "pushed": "2026-11-27"
+    },
+    "tray-tui": {
+      "stars": 179,
+      "pushed": "2026-03-15",
+      "release": {
+        "tag": "0.3.3",
+        "date": "2025-12-18"
+      }
+    },
+    "tree-ring-memory": {
+      "stars": 24,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.15.18",
+        "date": "2026-12-14"
+      }
+    },
+    "treemd": {
+      "stars": 759,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-12-21"
+      }
+    },
+    "trex": {
+      "stars": 14,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.6.4",
+        "date": "2026-09-28"
+      }
+    },
+    "trill": {
+      "stars": 5,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-21"
+      }
+    },
+    "trippy": {
+      "stars": 8286,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "0.13.0",
+        "date": "2025-05-05"
+      }
+    },
+    "trmt": {
+      "stars": 85,
+      "pushed": "2026-07-03",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2025-07-01"
+      }
+    },
+    "trnovel": {
+      "stars": 85,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "trnovel-v0.19.1",
+        "date": "2026-12-07"
+      }
+    },
+    "trollstov": {
+      "stars": 37,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "trollstov-v0.1.0",
+        "date": "2026-09-24"
+      }
+    },
+    "try-rs": {
+      "stars": 293,
+      "pushed": "2026-11-26",
+      "release": {
+        "tag": "v1.7.17",
+        "date": "2026-11-26"
+      }
+    },
+    "tshts": {
+      "stars": 58,
+      "pushed": "2026-05-28"
+    },
+    "tsk": {
+      "stars": 327,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.14.1",
+        "date": "2026-11-17"
+      }
+    },
+    "tsql": {
+      "stars": 470,
+      "pushed": "2026-11-03",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-08-14"
+      }
+    },
+    "tsuchita": {
+      "stars": 9,
+      "pushed": "2026-04-30"
+    },
+    "ttl": {
+      "stars": 1513,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.27.2",
+        "date": "2026-12-08"
+      }
+    },
+    "tts-tui": {
+      "stars": 13,
+      "pushed": "2024-01-26",
+      "release": {
+        "tag": "0.1.5",
+        "date": "2024-01-26"
+      }
+    },
+    "ttymap": {
+      "stars": 155,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-12-22"
+      }
+    },
+    "ttyper": {
+      "stars": 1626,
+      "pushed": "2026-10-13",
+      "release": {
+        "tag": "v1.6.0",
+        "date": "2024-08-12"
+      }
+    },
+    "ttypr": {
+      "stars": 76,
+      "pushed": "2026-11-02",
+      "archived": true,
+      "release": {
+        "tag": "v0.3.6",
+        "date": "2026-03-21"
+      }
+    },
+    "ttysvr": {
+      "stars": 489,
+      "pushed": "2026-07-04",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2024-11-27"
+      }
+    },
+    "tubetui": {
+      "stars": 119,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.13.17",
+        "date": "2026-12-21"
+      }
+    },
+    "tui-additions": {
+      "stars": 5,
+      "pushed": "2026-03-23",
+      "downloads": 41818,
+      "recent_downloads": 2709
+    },
+    "tui-bar-graph": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 65699,
+      "recent_downloads": 17950
+    },
+    "tui-big-text": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 657694,
+      "recent_downloads": 148860
+    },
+    "tui-box-text": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 41854,
+      "recent_downloads": 3796
+    },
+    "tui-candlestick-chart": {
+      "stars": 33,
+      "pushed": "2026-07-10"
+    },
+    "tui-cards": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 43364,
+      "recent_downloads": 3802
+    },
+    "tui-checkbox": {
+      "stars": 19,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.6.3",
+        "date": "2026-12-10"
+      },
+      "downloads": 30704,
+      "recent_downloads": 26213
+    },
+    "tui-confirm-dialog": {
+      "stars": 5,
+      "pushed": "2026-01-07",
+      "downloads": 33928,
+      "recent_downloads": 3059
+    },
+    "tui-dialog": {
+      "downloads": 1694,
+      "recent_downloads": 215
+    },
+    "tui-equalizer": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 24718,
+      "recent_downloads": 4104
+    },
+    "tui-globe": {
+      "stars": 29,
+      "pushed": "2026-05-30"
+    },
+    "tui-input": {
+      "stars": 209,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.15.6",
+        "date": "2026-12-11"
+      },
+      "downloads": 2929525,
+      "recent_downloads": 854277
+    },
+    "tui-journal": {
+      "stars": 797,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.18.0",
+        "date": "2026-09-06"
+      }
+    },
+    "tui-logger": {
+      "stars": 319,
+      "pushed": "2026-08-12",
+      "downloads": 2844508,
+      "recent_downloads": 400344
+    },
+    "tui-markdown": {
+      "stars": 119,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "markdown-reader-v0.1.35",
+        "date": "2026-12-10"
+      }
+    },
+    "tui-menu": {
+      "stars": 58,
+      "pushed": "2025-12-30",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2025-12-30"
+      }
+    },
+    "tui-nodes": {
+      "downloads": 31479,
+      "recent_downloads": 10062
+    },
+    "tui-overlay": {
+      "stars": 49,
+      "pushed": "2026-04-07",
+      "downloads": 5082,
+      "recent_downloads": 2318
+    },
+    "tui-pantry": {
+      "stars": 31,
+      "pushed": "2026-04-15",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-04-15"
+      },
+      "downloads": 1055,
+      "recent_downloads": 436
+    },
+    "tui-piechart": {
+      "stars": 73,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.4.6",
+        "date": "2026-12-10"
+      },
+      "downloads": 43969,
+      "recent_downloads": 31411
+    },
+    "tui-popup": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 1625493,
+      "recent_downloads": 875588
+    },
+    "tui-prompts": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 222259,
+      "recent_downloads": 35686
+    },
+    "tui-qrcode": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 60768,
+      "recent_downloads": 9791
+    },
+    "tui-rain": {
+      "stars": 80,
+      "pushed": "2024-11-30"
+    },
+    "tui-react": {
+      "stars": 27,
+      "pushed": "2026-01-08",
+      "release": {
+        "tag": "crosstermion-v0.16.0",
+        "date": "2026-01-08"
+      },
+      "downloads": 498208,
+      "recent_downloads": 70372
+    },
+    "tui-realm": {
+      "stars": 1021,
+      "pushed": "2026-10-24",
+      "release": {
+        "tag": "v4.1.0",
+        "date": "2026-05-02"
+      },
+      "downloads": 287799,
+      "recent_downloads": 50251
+    },
+    "tui-scrollbar": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 1916104,
+      "recent_downloads": 529511
+    },
+    "tui-scrollview": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 603544,
+      "recent_downloads": 138234
+    },
+    "tui-shader": {
+      "stars": 69,
+      "pushed": "2026-04-09",
+      "downloads": 6000,
+      "recent_downloads": 99
+    },
+    "tui-shimmer": {
+      "stars": 31,
+      "pushed": "2026-10-23",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-05-22"
+      }
+    },
+    "tui-skeleton": {
+      "stars": 41,
+      "pushed": "2026-03-31",
+      "downloads": 3900,
+      "recent_downloads": 2670
+    },
+    "tui-slider": {
+      "stars": 49,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.4.11",
+        "date": "2026-12-17"
+      },
+      "downloads": 26838,
+      "recent_downloads": 16477
+    },
+    "tui-slides": {
+      "stars": 86,
+      "pushed": "2024-09-12",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2024-09-12"
+      }
+    },
+    "tui-spinner": {
+      "stars": 17,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.5.6",
+        "date": "2026-12-10"
+      }
+    },
+    "tui-syntax-highlight": {
+      "stars": 33,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "tui-syntax-highlight-v0.2.0",
+        "date": "2025-12-26"
+      }
+    },
+    "tui-tabs": {
+      "stars": 32,
+      "pushed": "2026-03-24",
+      "downloads": 10653,
+      "recent_downloads": 1894
+    },
+    "tui-term": {
+      "stars": 234,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2026-04-07"
+      },
+      "downloads": 1708458,
+      "recent_downloads": 405668
+    },
+    "tui-tree-widget": {
+      "stars": 129,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.24.1",
+        "date": "2026-08-09"
+      },
+      "downloads": 2714264,
+      "recent_downloads": 1099156
+    },
+    "tui-wave": {
+      "stars": 44,
+      "pushed": "2026-11-24",
+      "release": {
+        "tag": "v2.20.2",
+        "date": "2026-11-25"
+      }
+    },
+    "tui-widget-list": {
+      "stars": 52,
+      "pushed": "2026-11-15",
+      "release": {
+        "tag": "v0.15.4",
+        "date": "2026-11-15"
+      },
+      "downloads": 487022,
+      "recent_downloads": 147178
+    },
+    "tui-widgets": {
+      "stars": 250,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 105846,
+      "recent_downloads": 29156
+    },
+    "tuiba": {
+      "stars": 30,
+      "pushed": "2026-11-18",
+      "release": {
+        "tag": "v0.18.0",
+        "date": "2026-11-18"
+      }
+    },
+    "tuicr": {
+      "stars": 3822,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.31.0",
+        "date": "2026-12-12"
+      }
+    },
+    "tuigreet": {
+      "stars": 1916,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "0.11.2",
+        "date": "2026-11-25"
+      }
+    },
+    "tuisky": {
+      "stars": 164,
+      "pushed": "2025-12-28",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2025-12-28"
+      }
+    },
+    "tuistash": {
+      "stars": 109,
+      "pushed": "2026-04-10",
+      "release": {
+        "tag": "v0.7.3",
+        "date": "2026-04-10"
+      }
+    },
+    "tuitar": {
+      "stars": 540,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-12-18"
+      }
+    },
+    "tuitree": {
+      "stars": 12,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-11-08"
+      }
+    },
+    "tur": {
+      "stars": 131,
+      "pushed": "2026-04-25",
+      "release": {
+        "tag": "tur-tui-v0.1.0",
+        "date": "2025-08-10"
+      }
+    },
+    "turm": {
+      "stars": 523,
+      "pushed": "2026-11-09",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-10-19"
+      }
+    },
+    "tusic": {
+      "stars": 22,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-21"
+      }
+    },
+    "tuxedo": {
+      "stars": 1927,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v2026.12.1",
+        "date": "2026-12-10"
+      }
+    },
+    "twig": {
+      "stars": 184,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v3.3.0",
+        "date": "2026-12-16"
+      }
+    },
+    "twitch-tui": {
+      "stars": 639,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v3.0.4",
+        "date": "2026-12-16"
+      }
+    },
+    "txm": {
+      "stars": 325,
+      "pushed": "2026-10-28",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-07-17"
+      }
+    },
+    "unifly": {
+      "stars": 290,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-12-22"
+      }
+    },
+    "upmd": {
+      "stars": 331,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.2.8",
+        "date": "2026-11-24"
+      }
+    },
+    "usbtree": {
+      "stars": 721,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-11-27"
+      }
+    },
+    "v4l-tui": {
+      "stars": 35,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-02"
+      }
+    },
+    "vault-tasks": {
+      "stars": 90,
+      "pushed": "2026-06-05",
+      "release": {
+        "tag": "v2.0.4",
+        "date": "2026-06-05"
+      }
+    },
+    "vaultbook-lite": {
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-05"
+      }
+    },
+    "vector": {
+      "stars": 23180,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.64.0",
+        "date": "2026-12-14"
+      }
+    },
+    "vib": {
+      "stars": 34,
+      "pushed": "2026-07-25",
+      "release": {
+        "tag": "v0.1.0-beta.1",
+        "date": "2026-07-25"
+      }
+    },
+    "vibex": {
+      "stars": 405,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.17",
+        "date": "2026-12-17"
+      }
+    },
+    "viddy": {
+      "stars": 5464,
+      "pushed": "2026-08-16",
+      "release": {
+        "tag": "v1.3.1",
+        "date": "2026-06-14"
+      }
+    },
+    "vincenzo": {
+      "stars": 160,
+      "pushed": "2026-04-05"
+    },
+    "virsh-tui": {
+      "stars": 42,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-01"
+      }
+    },
+    "visualvault": {
+      "stars": 67,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2025-07-30"
+      }
+    },
+    "vle": {
+      "stars": 8,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.24.3",
+        "date": "2026-12-17"
+      }
+    },
+    "vm-curator": {
+      "stars": 561,
+      "pushed": "2026-10-17",
+      "release": {
+        "tag": "v1.5.0",
+        "date": "2026-10-13"
+      }
+    },
+    "voff": {
+      "stars": 103,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-10-28"
+      }
+    },
+    "void": {
+      "stars": 8,
+      "pushed": "2026-11-15",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-09-29"
+      }
+    },
+    "vortix": {
+      "stars": 822,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-12-05"
+      }
+    },
+    "vt-code": {
+      "stars": 933,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "0.193.0",
+        "date": "2026-12-22"
+      }
+    },
+    "vtui": {
+      "stars": 14,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.2.10",
+        "date": "2026-11-25"
+      }
+    },
+    "webatui": {
+      "stars": 132,
+      "pushed": "2024-09-30"
+    },
+    "whathaveidone": {
+      "stars": 54,
+      "pushed": "2026-06-05",
+      "release": {
+        "tag": "v0.6.2",
+        "date": "2026-06-05"
+      }
+    },
+    "whycodes": {
+      "stars": 30,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.6.42",
+        "date": "2026-12-10"
+      }
+    },
+    "winproc-tui": {
+      "stars": 126,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v1.8.0",
+        "date": "2026-11-08"
+      }
+    },
+    "wiper": {
+      "stars": 254,
+      "pushed": "2026-09-30",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2024-05-24"
+      }
+    },
+    "wireguard-tui": {
+      "stars": 14,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v1.10.0",
+        "date": "2026-11-05"
+      }
+    },
+    "wireman": {
+      "stars": 185,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-07"
+      }
+    },
+    "wiremix": {
+      "stars": 1123,
+      "pushed": "2026-12-18"
+    },
+    "wiretui": {
+      "stars": 19,
+      "pushed": "2026-10-11"
+    },
+    "wopr-tui-2026": {
+      "stars": 19,
+      "pushed": "2026-07-07"
+    },
+    "wordl": {
+      "stars": 39,
+      "pushed": "2024-03-16",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2024-03-16"
+      }
+    },
+    "work-tuimer": {
+      "stars": 263,
+      "pushed": "2026-05-18",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-04-15"
+      }
+    },
+    "workspace-climate-control": {
+      "stars": 131,
+      "pushed": "2026-07-04"
+    },
+    "wptui": {
+      "stars": 210,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-19"
+      }
+    },
+    "writui": {
+      "stars": 8,
+      "pushed": "2026-11-21",
+      "archived": true,
+      "release": {
+        "tag": "v0.21.0",
+        "date": "2026-11-21"
+      }
+    },
+    "wrkflw": {
+      "stars": 3369,
+      "pushed": "2026-11-26",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-11-26"
+      }
+    },
+    "wryme": {
+      "stars": 2,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-10-27"
+      }
+    },
+    "wsltop": {
+      "stars": 15,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2026-12-06"
+      }
+    },
+    "wtfi2": {
+      "stars": 111,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-12-17"
+      }
+    },
+    "xan": {
+      "stars": 4589,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "0.61.0",
+        "date": "2026-09-11"
+      }
+    },
+    "xfr": {
+      "stars": 602,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.15.1",
+        "date": "2026-12-06"
+      }
+    },
+    "xleak": {
+      "stars": 1535,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-05-24"
+      }
+    },
+    "xnano": {
+      "stars": 25,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "xnano-core/v2.2.3",
+        "date": "2026-11-11"
+      }
+    },
+    "xplr": {
+      "stars": 4871,
+      "pushed": "2026-11-17",
+      "release": {
+        "tag": "v1.2.2",
+        "date": "2026-10-25"
+      }
+    },
+    "xylem": {
+      "stars": 9,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-13"
+      }
+    },
+    "yadb": {
+      "stars": 53,
+      "pushed": "2026-02-24",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2025-11-09"
+      }
+    },
+    "yap": {
+      "stars": 136,
+      "pushed": "2026-06-18",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-08-05"
+      }
+    },
+    "yatui": {
+      "stars": 67,
+      "pushed": "2026-07-17"
+    },
+    "yazi": {
+      "stars": 44246,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v26.9.1",
+        "date": "2026-09-01"
+      }
+    },
+    "yetidevworks-reeve": {
+      "stars": 110,
+      "pushed": "2026-12-09",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-09"
+      }
+    },
+    "ygrep": {
+      "stars": 64,
+      "pushed": "2026-10-21",
+      "release": {
+        "tag": "v4.0.4",
+        "date": "2026-10-21"
+      }
+    },
+    "youta": {
+      "stars": 14,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v1.26.0",
+        "date": "2026-11-28"
+      }
+    },
+    "youtube-chat-rs": {
+      "stars": 31,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-06-04"
+      }
+    },
+    "youtube-tui": {
+      "stars": 1211,
+      "pushed": "2026-05-29",
+      "release": {
+        "tag": "v0.9.4",
+        "date": "2026-03-17"
+      }
+    },
+    "yozefu": {
+      "stars": 357,
+      "pushed": "2026-08-27",
+      "release": {
+        "tag": "v0.0.32",
+        "date": "2026-08-27"
+      }
+    },
+    "yscan": {
+      "stars": 13,
+      "pushed": "2026-08-04",
+      "release": {
+        "tag": "0.1.1",
+        "date": "2026-08-04"
+      }
+    },
+    "ytermusic": {
+      "stars": 703,
+      "pushed": "2026-05-13"
+    },
+    "ytkew": {
+      "stars": 119,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-05"
+      }
+    },
+    "ytmusic-tui": {
+      "stars": 10,
+      "pushed": "2026-11-28",
+      "archived": true,
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-06-18"
+      }
+    },
+    "ytsub": {
+      "stars": 97,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-10-22"
+      }
+    },
+    "ytui-music": {
+      "stars": 780,
+      "pushed": "2025-03-03",
+      "release": {
+        "tag": "main",
+        "date": "2024-11-09"
+      }
+    },
+    "ytunnel": {
+      "stars": 80,
+      "pushed": "2026-11-30",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2026-11-30"
+      }
+    },
+    "zch": {
+      "stars": 8,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v3.2.0",
+        "date": "2026-12-21"
+      }
+    },
+    "zenith": {
+      "stars": 3081,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "0.15.1",
+        "date": "2026-09-02"
+      }
+    },
+    "zeph": {
+      "stars": 73,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.25.0",
+        "date": "2026-11-24"
+      }
+    },
+    "zoetrope": {
+      "stars": 1254,
+      "pushed": "2026-11-03",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-09-10"
+      }
+    },
+    "zonetimeline-tui": {
+      "stars": 80,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-09-24"
+      }
+    }
+  }
+}
