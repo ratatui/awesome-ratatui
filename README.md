@@ -420,7 +420,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [cctrail](https://github.com/vladkens/cctrail) - Active time, tokens and estimated cost per project from the local history of Claude Code, Codex, pi and other coding agents.
 - [clauth](https://github.com/uwuclxdy/clauth) - A Claude Code multi-account manager and usage monitor.
 - [LimitDeck](https://github.com/rockythink/limitdeck) - A compact, privacy-safe terminal dashboard for AI coding subscription limits.
-- [llm-cost-dashboard](https://github.com/Mattbusel/llm-cost-dashboard) - Prices every LLM API call from OpenAI, Anthropic and Claude Code logs, with a budget, a month-end forecast and cost spikes in a terminal dashboard.
 - [llmtrim](https://github.com/fkiene/llmtrim) - A local proxy that compresses large-language-model API requests to reduce token costs, with a dashboard for per-source costs and context usage.
 - [opencode stats](https://github.com/Cateds/opencode-stats) - A terminal dashboard for OpenCode usage statistics and cost breakdowns.
 - [token-monitor](https://github.com/xzy9565/token-monitor) - Terminal dashboard and rate-limit scheduler for AI coding subscriptions and token ledgers.
@@ -432,7 +431,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Borg](https://github.com/adelphidata/borg) - A security-first personal AI assistant with a Ratatui chat TUI, long-term memory, scheduled tasks, and a self-healing daemon.
 - [code2prompt](https://github.com/mufeedvh/code2prompt) - Turns a codebase into a single LLM prompt with a source tree, templates and token counting, as a CLI and TUI.
 - [commandOK](https://github.com/64bit/commandOK) - A Spotlight-like terminal command generator powered by major large-language-model providers.
-- [every-other-token](https://github.com/Mattbusel/Every-Other-Token) - Streams an LLM response and colours each token by the model's confidence from logprobs, with a full-screen view of perplexity and the top alternative tokens.
 - [gmsg](https://github.com/olorikendrick/gmsg) - Generate, edit, and commit AI-powered Git commit messages from a single TUI.
 - [hedos](https://github.com/theiskaa/hedos) - A terminal shelf for the local AI models already on your machine, with a built-in OpenAI-compatible gateway.
 - [llm-visuals](https://github.com/DingoOz/llm-visuals) - A live truecolor dashboard for a local LLM: tokens per second, GPUs, context and mixture-of-experts routing.
@@ -993,7 +991,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [binbreak](https://github.com/epic-64/binbreak) - Binary number guessing game.
 - [Blackjack](https://github.com/skharchikov/blackjack) - Multiplayer Blackjack with a WebSocket server and a terminal client.
 - [cgol-tui](https://github.com/jarjk/cgol-tui-rs) - Conway's Game of Life viewer with a TUI in Rust.
-- [CHAOS RPG](https://github.com/Mattbusel/chaos-rpg) - A roguelike where every hit, heal and loot drop is decided by chaining real math (Lorenz attractor, Mandelbrot set, Collatz) instead of a random number.
 - [Chess-tui](https://github.com/thomas-mauran/chess-tui) - Terminal-based Chess game.
 - [chessterm](https://github.com/ronaldsuwandi/chessterm) - A Rust-powered chess engine in a terminal.
 - [confetty_rs](https://github.com/Handfish/confetty_rs) - Particle system (fireworks, stars) rendered in the terminal.

@@ -1,4 +1,0 @@
-name = "every-other-token"
-url = "https://github.com/Mattbusel/Every-Other-Token"
-section = "assistants-chat-and-models"
-description = "Streams an LLM response and colours each token by the model's confidence from logprobs, with a full-screen view of perplexity and the top alternative tokens."
