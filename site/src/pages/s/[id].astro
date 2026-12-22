@@ -1,0 +1,52 @@
+---
+import Card from "../../components/Card.astro";
+import SectionNav from "../../components/SectionNav.astro";
+import Base from "../../layouts/Base.astro";
+import { type Section, entriesIn, sectionById, sections } from "../../lib/data";
+
+export function getStaticPaths() {
+  return sections.map((section) => ({ params: { id: section.id }, props: { section } }));
+}
+
+const { section } = Astro.props as { section: Section };
+const list = entriesIn(section.id).sort(
+  (a, b) => (b.stats.stars ?? 0) - (a.stats.stars ?? 0),
+);
+const trail = section.parents.map((id) => sectionById.get(id)!);
+const subsections = sections.filter((s) => s.parents.at(-1) === section.id);
+---
+
+<Base title={section.name} description={`${list.length} Ratatui projects in ${section.name}.`}>
+  <div class="wrap layout">
+    <aside class="sidebar">
+      <SectionNav current={section.id} />
+    </aside>
+    <div class="content">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">All projects</a>
+        {trail.map((parent) => <a href={`/s/${parent.id}/`}>{parent.name}</a>)}
+      </nav>
+      <h1 class="page-title">
+        {section.emoji && <span class="emoji">{section.emoji}</span>}
+        {section.name}
+      </h1>
+      <p class="page-sub">{list.length} projects, most stars first.</p>
+      {
+        subsections.length > 0 && (
+          <ul class="chips">
+            {subsections.map((sub) => (
+              <li>
+                <a href={`/s/${sub.id}/`}>
+                  {sub.name} <span>{entriesIn(sub.id).length}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      <div class="grid">
+        {list.map((entry, index) => <Card entry={entry} eager={index < 6} />)}
+      </div>
+    </div>
+  </div>
+</Base>

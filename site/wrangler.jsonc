@@ -1,0 +1,12 @@
+// Cloudflare Workers config for awesome.ratatui.rs: a static site served from dist/.
+// Deployed by .github/workflows/site.yml.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "awesome-ratatui",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "force-trailing-slash"
+  }
+}
