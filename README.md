@@ -462,6 +462,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [ff](https://github.com/anthonyamaro15/file-finder-rust) - A terminal file finder.
 - [FileSSH](https://github.com/JayanAXHF/filessh) - A TUI-based file explorer for remote servers.
 - [FileView](https://github.com/Hiro-Chiba/fileview) - A terminal file browser with image previews, Git status, search, and an MCP server.
+- [fist](https://github.com/Squirreljetpack/fist) - File manager with extensive capabilities, efficient navigation and a focused design. Views for different things like directory lists, history, and remote filesystems, rich previews, contextual menu, composable & configurable philosophy, and more.
 - [flerp](https://github.com/Huseynteymurzade28/flerp) - A TUI for exploring and analyzing text files, PDFs and images.
 - [fontfor](https://github.com/7sDream/fontfor) - Finds fonts that can display a character and previews them.
 - [gdirect](https://github.com/mizorewww/gdirect) - A resumable Google Drive browser with an rclone mount.

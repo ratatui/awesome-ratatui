@@ -1,0 +1,5 @@
+name = "fist"
+url = "https://github.com/Squirreljetpack/fist"
+section = "files-data-and-documents"
+description = "File manager with extensive capabilities, efficient navigation and a focused design. Views for different things like directory lists, history, and remote filesystems, rich previews, contextual menu, composable & configurable philosophy, and more."
+screenshot = "https://raw.githubusercontent.com/Squirreljetpack/fist/main/.README.assets/splash.png"
