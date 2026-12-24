@@ -159,6 +159,7 @@ kbd {
 
 .brand {
   display: flex;
+  flex: none;
   align-items: center;
   gap: 10px;
   color: var(--text);
@@ -1024,6 +1025,14 @@ kbd {
 @media (max-width: 560px) {
   .header-inner {
     gap: 10px;
+  }
+
+  /* There's no room for the wordmark beside the search box, so crop the logo to the rat. */
+  .logo {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    object-position: left;
   }
 
   .header-links {
