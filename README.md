@@ -434,6 +434,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [gmsg](https://github.com/olorikendrick/gmsg) - Generate, edit, and commit AI-powered Git commit messages from a single TUI.
 - [hedos](https://github.com/theiskaa/hedos) - A terminal shelf for the local AI models already on your machine, with a built-in OpenAI-compatible gateway.
 - [llm-visuals](https://github.com/DingoOz/llm-visuals) - A live truecolor dashboard for a local LLM: tokens per second, GPUs, context and mixture-of-experts routing.
+- [llmrace](https://github.com/dfbustosus/llmrace) - Races cloud and local LLMs head-to-head, comparing latency, throughput and cost live, with statistical regression checks for CI.
 - [mindfork](https://github.com/vshylov/mindfork-rs) - A terminal AI chat with a memory and a self-model, on local models through llama.cpp or Ollama, or in the cloud.
 - [mlxtop](https://github.com/maximpri/mlxtop) - A top for local LLM engines like Ollama, llama.cpp, vLLM and MLX, showing memory, GPU and tokens per second with a diagnosis of what slows the model.
 - [models](https://github.com/reyamira/models) - A TUI for browsing AI models, benchmarks, and coding agents.
