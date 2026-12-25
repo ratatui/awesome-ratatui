@@ -14,6 +14,9 @@ locked = true
 arbitre = "3.1.0"
 shellcheck = "0.12.0" # arbitre runs it on the scripts in `run:` steps
 typos = "1.53.0"
+# The site (site/): keep in step with site/.node-version and packageManager in site/package.json.
+node = "26.15.1"
+pnpm = "12.30.1"
 
 [tasks.check]
 description = "Run the checks that CI requires, except the link check"
@@ -30,6 +33,14 @@ run = "cargo run --locked --bin readme -- --check"
 [tasks.readme]
 description = "Generate README.md from the files in data/"
 run = "cargo run --locked --bin readme"
+
+[tasks.stats]
+description = "Fetch stars and downloads into data/stats.json (needs GITHUB_TOKEN)"
+run = "cargo run --locked --bin stats"
+
+[tasks.screenshots]
+description = "Download and convert missing screenshots into data/screenshots (as LFS pointers)"
+run = "scripts/screenshots.sh"
 
 [tasks."check:typos"]
 description = "Check spelling"

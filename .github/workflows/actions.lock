@@ -17,6 +17,9 @@ workflows:
     '.github/workflows/new-entries.yml':
         - 'actions/checkout@v7.0.1'
         - 'swatinem/rust-cache@v2.9.3'
+    '.github/workflows/stats.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'swatinem/rust-cache@v2.9.3'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'

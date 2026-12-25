@@ -1,0 +1,4 @@
+name = "outlook"
+url = "https://github.com/BiteFoundry/outlook"
+section = "communications-and-social"
+description = "Terminal UI, CLI, local HTTP API, and MCP server for Microsoft Outlook mail, calendar, contacts, and To Do with offline SQLite FTS5 search."

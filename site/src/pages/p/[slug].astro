@@ -1,0 +1,131 @@
+---
+import { Image, getImage } from "astro:assets";
+import Card from "../../components/Card.astro";
+import Base from "../../layouts/Base.astro";
+import { type Entry, entries, sectionById } from "../../lib/data";
+import { ago, compact, forge, host, inlineMarkdown, isForge, plainText } from "../../lib/format";
+
+export function getStaticPaths() {
+  return entries.map((entry) => ({ params: { slug: entry.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props as { entry: Entry };
+const { stars, pushed, archived, release, downloads, recent_downloads } = entry.stats;
+const section = sectionById.get(entry.section)!;
+const trail = [...section.parents.map((id) => sectionById.get(id)!), section];
+const related = entries
+  .filter((other) => other.section === entry.section && other.slug !== entry.slug)
+  .sort((a, b) => (b.stats.stars ?? 0) - (a.stats.stars ?? 0))
+  .slice(0, 6);
+const crate = /^https:\/\/crates\.io\/crates\/([^/]+)/.exec(entry.url)?.[1];
+const repository = isForge(entry.url) ? entry.url : entry.stats.repository;
+const website =
+  entry.stats.homepage ?? (!crate && !isForge(entry.url) ? entry.url : undefined);
+const ogImage = entry.image
+  ? (await getImage({ src: entry.image, width: 1200, format: "jpeg", quality: 80 })).src
+  : undefined;
+---
+
+<Base title={entry.name} description={plainText(entry.description)} image={ogImage}>
+  <article class="wrap detail">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">All projects</a>
+      {trail.map((s) => <a href={`/s/${s.id}/`}>{s.name}</a>)}
+    </nav>
+
+    <header class="detail-head">
+      <h1>{entry.name}</h1>
+      <p class="detail-desc" set:html={inlineMarkdown(entry.description)} />
+      <div class="actions">
+        {repository && <a class="button primary" href={repository}>{forge(repository)} ↗</a>}
+        {website && <a class={repository ? "button" : "button primary"} href={website}>Website ↗</a>}
+        {crate && <a class="button" href={`https://crates.io/crates/${crate}`}>crates.io ↗</a>}
+        {crate && <a class="button" href={`https://docs.rs/${crate}`}>Docs ↗</a>}
+      </div>
+    </header>
+
+    <dl class="facts">
+      {
+        stars !== undefined && (
+          <div>
+            <dt>Stars</dt>
+            <dd><span class="star" aria-hidden="true">★</span> {stars.toLocaleString("en")}</dd>
+          </div>
+        )
+      }
+      {
+        pushed && (
+          <div>
+            <dt>Last push</dt>
+            <dd>
+              <time datetime={pushed}>{ago(pushed)}</time>
+            </dd>
+          </div>
+        )
+      }
+      {
+        release && (
+          <div>
+            <dt>Latest release</dt>
+            <dd>
+              <code>{release.tag}</code> · <time datetime={release.date}>{ago(release.date)}</time>
+            </dd>
+          </div>
+        )
+      }
+      {
+        downloads !== undefined && (
+          <div>
+            <dt>Downloads</dt>
+            <dd>
+              {compact(downloads)}
+              {recent_downloads !== undefined && <span class="muted"> ({compact(recent_downloads)} in 90 days)</span>}
+            </dd>
+          </div>
+        )
+      }
+      {
+        archived && (
+          <div>
+            <dt>Status</dt>
+            <dd>Archived</dd>
+          </div>
+        )
+      }
+    </dl>
+
+    {
+      entry.image && (
+        <figure class="detail-shot">
+          <Image
+            src={entry.image}
+            alt={`Screenshot of ${entry.name}`}
+            widths={[800, 1200]}
+            sizes="(min-width: 1260px) 1200px, 96vw"
+            loading="eager"
+          />
+          {entry.screenshot && (
+            <figcaption>
+              Screenshot from <a href={entry.screenshot}>{host(entry.screenshot)}</a>
+            </figcaption>
+          )}
+        </figure>
+      )
+    }
+
+    {
+      related.length > 0 && (
+        <section class="related">
+          <h2>
+            More in <a href={`/s/${section.id}/`}>{section.name}</a>
+          </h2>
+          <div class="grid">
+            {related.map((other) => (
+              <Card entry={other} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+  </article>
+</Base>

@@ -1,0 +1,58 @@
+---
+import { Image } from "astro:assets";
+import type { Entry } from "../lib/data";
+import { sectionById } from "../lib/data";
+import { ago, compact, plainText } from "../lib/format";
+
+interface Props {
+  entry: Entry;
+  eager?: boolean;
+  /** A copy shown in the featured row; search and sorting leave it alone. */
+  featured?: boolean;
+}
+
+const { entry, eager = false, featured = false } = Astro.props;
+const { stars, pushed, archived, downloads } = entry.stats;
+const section = sectionById.get(entry.section);
+const search = [entry.name, plainText(entry.description), section?.name].join(" ").toLowerCase();
+---
+
+<article
+  class="card"
+  data-card={featured ? undefined : ""}
+  data-name={entry.name.toLowerCase()}
+  data-stars={stars ?? 0}
+  data-pushed={pushed ?? ""}
+  data-search={search}
+>
+  <a class="card-link" href={`/p/${entry.slug}/`}>
+    <div class="shot">
+      {
+        entry.image ? (
+          <Image
+            src={entry.image}
+            alt=""
+            widths={[400, 800]}
+            sizes="(min-width: 1400px) 330px, (min-width: 700px) 45vw, 92vw"
+            loading={eager ? "eager" : "lazy"}
+          />
+        ) : (
+          <div class="shot-empty" aria-hidden="true">
+            <span>{entry.name}</span>
+          </div>
+        )
+      }
+    </div>
+    <div class="card-body">
+      <h3>{entry.name}</h3>
+      <p class="desc">{plainText(entry.description)}</p>
+      <p class="meta">
+        {stars !== undefined && <span title={`${stars} stars`}><span class="star" aria-hidden="true">★</span> {compact(stars)}</span>}
+        {downloads !== undefined && <span title={`${downloads} downloads`}>↓ {compact(downloads)}</span>}
+        {pushed && <span title={`Last push ${pushed}`}>{ago(pushed)}</span>}
+        {archived && <span class="tag">archived</span>}
+        {section && <span class="section-label">{section.name}</span>}
+      </p>
+    </div>
+  </a>
+</article>

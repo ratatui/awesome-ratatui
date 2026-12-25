@@ -1,0 +1,283 @@
+---
+import Card from "../components/Card.astro";
+import SectionNav from "../components/SectionNav.astro";
+import Base from "../layouts/Base.astro";
+import { entries, entriesIn, featured, sectionById, sections } from "../lib/data";
+
+---
+
+<Base>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Awesome <span class="accent">Ratatui</span><span class="cursor" aria-hidden="true"></span></h1>
+      <p class="lede">
+        Terminal apps and libraries built with <a href="https://ratatui.rs">Ratatui</a>, the Rust library
+        for cooking up terminal user interfaces.
+        <img class="mascot" src="/chef.png" alt="" width="24" height="24" /><img
+          class="mascot"
+          src="/rat.png"
+          alt=""
+          width="24"
+          height="24"
+        />
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="view">
+        <div class="sort" role="radiogroup" aria-label="Order">
+          <label><input type="radio" name="sort" value="section" checked /><span>Sections</span></label>
+          <label><input type="radio" name="sort" value="stars" /><span>Stars</span></label>
+          <label><input type="radio" name="sort" value="pushed" /><span>Updated</span></label>
+        </div>
+        <label class="jump">
+          <span class="visually-hidden">Jump to section</span>
+          <select id="jump">
+            <option value="">Jump to section…</option>
+            {
+              sections.map((section) => (
+                <option value={section.id}>
+                  {"\u00a0\u00a0".repeat(section.level - 2)}
+                  {section.name}
+                </option>
+              ))
+            }
+          </select>
+        </label>
+        <p class="count" id="count" aria-live="polite"></p>
+      </div>
+      <SectionNav />
+    </aside>
+
+    <div class="content">
+      <section id="featured" class="group featured" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="featured-title">Most starred</h2>
+        <div class="grid">
+          {featured.map((entry) => <Card entry={entry} eager featured />)}
+        </div>
+      </section>
+
+      <div id="grouped">
+        {
+          sections.map((section) => {
+            const own = entries.filter((entry) => entry.section === section.id);
+            // A section with no projects of its own (only subsections) gets no heading row; its
+            // subsections' headings show it in their path instead.
+            if (own.length === 0) return <span id={section.id} class="anchor" />;
+            const trail = section.parents.map((id) => sectionById.get(id)!);
+            return (
+              <section class="group" data-group>
+                <h2 id={section.id} class="group-title">
+                  <a href={`/s/${section.id}/`}>
+                    {trail.map((parent) => (
+                      <span class="group-parent">
+                        {parent.emoji && <span class="emoji">{parent.emoji}</span>}
+                        {parent.name}
+                        <span class="sep">/</span>
+                      </span>
+                    ))}
+                    <span class="group-name">
+                      {section.emoji && trail.length === 0 && <span class="emoji">{section.emoji}</span>}
+                      {section.name}
+                    </span>
+                  </a>
+                  <span class="group-count">{own.length}</span>
+                </h2>
+                <div class="grid">
+                  {own.map((entry) => (
+                    <Card entry={entry} />
+                  ))}
+                </div>
+              </section>
+            );
+          })
+        }
+      </div>
+      <div id="flat" class="grid flat" hidden></div>
+      <p id="empty" class="empty" hidden>No projects match that search.</p>
+    </div>
+  </div>
+</Base>
+
+<script>
+  const query = document.querySelector<HTMLInputElement>("#q")!;
+  const grouped = document.querySelector<HTMLElement>("#grouped")!;
+  const flat = document.querySelector<HTMLElement>("#flat")!;
+  const empty = document.querySelector<HTMLElement>("#empty")!;
+  const count = document.querySelector<HTMLElement>("#count")!;
+  const sidebar = document.querySelector<HTMLElement>("#sidebar")!;
+  const results = document.querySelector<HTMLElement>(".content")!;
+  const featuredRow = document.querySelector<HTMLElement>("#featured")!;
+  // The search box lives in the site header; on this page it filters in place.
+  query.form!.addEventListener("submit", (event) => event.preventDefault());
+  const cards = [...document.querySelectorAll<HTMLElement>("[data-card]")];
+  const groups = [...document.querySelectorAll<HTMLElement>("[data-group]")];
+
+  // Where each card lives in the grouped view, so it can go back after a flat sort.
+  const homes = new Map(cards.map((card) => [card, card.parentElement!]));
+
+  const sorters: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+    stars: (a, b) => Number(b.dataset.stars) - Number(a.dataset.stars),
+    pushed: (a, b) => (b.dataset.pushed ?? "").localeCompare(a.dataset.pushed ?? ""),
+  };
+
+  function currentSort(): string {
+    return document.querySelector<HTMLInputElement>('input[name="sort"]:checked')!.value;
+  }
+
+  function matches(card: HTMLElement, terms: string[]): boolean {
+    return terms.every((term) => card.dataset.search!.includes(term));
+  }
+
+  function render() {
+    const terms = query.value.toLowerCase().split(/\s+/).filter(Boolean);
+    const sort = currentSort();
+    const visible = cards.filter((card) => matches(card, terms));
+    const shown = new Set(visible);
+    for (const card of cards) card.hidden = !shown.has(card);
+
+    if (sort === "section") {
+      for (const card of cards) homes.get(card)!.append(card);
+      flat.hidden = true;
+      grouped.hidden = false;
+      // Hide sections with no visible cards and no visible subsections.
+      for (const group of [...groups].reverse()) {
+        const hasCards = [...group.querySelectorAll<HTMLElement>("[data-card]")].some((c) => !c.hidden);
+        group.hidden = terms.length > 0 && !hasCards;
+      }
+    } else {
+      flat.replaceChildren(...[...cards].sort(sorters[sort]));
+      flat.hidden = false;
+      grouped.hidden = true;
+    }
+
+    // The featured row is for browsing; it goes away once you search or re-sort.
+    featuredRow.hidden = terms.length > 0 || sort !== "section";
+    // The section list only describes the grouped view.
+    sidebar.classList.toggle("flat-view", sort !== "section");
+    empty.hidden = visible.length > 0;
+    count.textContent = terms.length ? `${visible.length} of ${cards.length} match` : "";
+    syncUrl(terms.join(" "), sort);
+  }
+
+  function syncUrl(q: string, sort: string) {
+    const params = new URLSearchParams();
+    if (q) params.set("q", q);
+    if (sort !== "section") params.set("sort", sort);
+    const search = params.toString();
+    const hash = sort === "section" ? location.hash : "";
+    history.replaceState(null, "", location.pathname + (search ? `?${search}` : "") + hash);
+  }
+
+  const params = new URLSearchParams(location.search);
+  query.value = params.get("q") ?? "";
+  const initialSort = document.querySelector<HTMLInputElement>(
+    `input[name="sort"][value="${params.get("sort") ?? "section"}"]`,
+  );
+  if (initialSort) initialSort.checked = true;
+
+  const jump = document.querySelector<HTMLSelectElement>("#jump")!;
+  // Going to a section needs the grouped, unfiltered view, or the target may be hidden.
+  function showSections() {
+    const radio = document.querySelector<HTMLInputElement>('input[name="sort"][value="section"]')!;
+    if (radio.checked && !query.value) return;
+    radio.checked = true;
+    query.value = "";
+    render();
+  }
+
+  jump.addEventListener("change", () => {
+    if (!jump.value) return;
+    showSections();
+    location.hash = jump.value;
+    jump.value = "";
+  });
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>(".section-nav a")) {
+    link.addEventListener("click", showSections);
+  }
+
+  // Results start at the top of the list; don't leave the reader scrolled past them.
+  query.addEventListener("input", () => {
+    render();
+    if (results.getBoundingClientRect().top < stuckBottom()) results.scrollIntoView();
+  });
+  // A new order starts from its first card, so go back to the top of the list.
+  for (const radio of document.querySelectorAll('input[name="sort"]')) {
+    radio.addEventListener("change", () => {
+      render();
+      if (results.getBoundingClientRect().top < stuckBottom()) results.scrollIntoView();
+    });
+  }
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && document.activeElement === query) {
+      query.value = "";
+      render();
+    }
+  });
+  if (query.value || currentSort() !== "section") render();
+
+  // Section headings stick just under the site header, whose height can change as it wraps.
+  const header = document.querySelector<HTMLElement>(".site-header")!;
+  const stuckBottom = () => header.offsetHeight;
+  const stickTop = () =>
+    document.documentElement.style.setProperty("--stick-top", `${stuckBottom()}px`);
+  new ResizeObserver(stickTop).observe(header);
+
+  // Highlights the sidebar link for the section being read: the last heading above a line
+  // just under the sticky header.
+  const navLinks = new Map(
+    [...document.querySelectorAll<HTMLAnchorElement>(".section-nav a")].map((link) => [
+      link.hash.slice(1),
+      link,
+    ]),
+  );
+  const headings = [...document.querySelectorAll<HTMLElement>(".group-title")];
+  let active: HTMLAnchorElement | undefined;
+
+  function highlight() {
+    const line = stuckBottom() + 24;
+    let current: HTMLElement | undefined;
+    if (!grouped.hidden) {
+      for (const heading of headings) {
+        if (heading.offsetParent === null) continue;
+        if (heading.getBoundingClientRect().top > line) break;
+        current = heading;
+      }
+    }
+    const link = current ? navLinks.get(current.id) : undefined;
+    if (link === active) return;
+    // Keep the address on the section being read, so a copied link lands there.
+    if (!grouped.hidden) {
+      const hash = current ? `#${current.id}` : "";
+      history.replaceState(null, "", location.pathname + location.search + hash);
+    }
+    active?.removeAttribute("aria-current");
+    active = link;
+    if (!link) return;
+    link.setAttribute("aria-current", "location");
+    const nav = link.closest<HTMLElement>(".sidebar")!;
+    const top = link.offsetTop - nav.offsetTop;
+    if (top < nav.scrollTop + 40 || top > nav.scrollTop + nav.clientHeight - 80) {
+      nav.scrollTo({ top: top - nav.clientHeight / 3, behavior: "smooth" });
+    }
+  }
+
+  let queued = false;
+  addEventListener(
+    "scroll",
+    () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        highlight();
+      });
+    },
+    { passive: true },
+  );
+  query.addEventListener("input", highlight);
+  highlight();
+</script>

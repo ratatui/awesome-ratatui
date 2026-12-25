@@ -1,4 +1,0 @@
-name = "CHAOS RPG"
-url = "https://github.com/Mattbusel/chaos-rpg"
-section = "games-and-entertainment"
-description = "A roguelike where every hit, heal and loot drop is decided by chaining real math (Lorenz attractor, Mandelbrot set, Collatz) instead of a random number."

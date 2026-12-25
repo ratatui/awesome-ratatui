@@ -1,0 +1,72 @@
+name: Stats
+
+# Refreshes stars, activity and downloads for every entry once a week, for the site at
+# awesome.ratatui.rs.
+#
+# - `cargo run --bin stats` writes data/stats.json. See src/bin/stats.rs.
+# - The result is force-pushed as a single commit to the `stats` branch, as `stats.json`. main
+#   requires pull requests with passing checks, and pull requests opened with the Actions token
+#   don't run CI, so the stats live on their own branch instead. The site build reads them from
+#   there.
+# - The previous stats are fetched first, so an entry whose lookup fails keeps last week's numbers.
+# - If the SITE_BUILD_HOOK secret is set, the site is then rebuilt so it shows the new stats.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  # Useful for refreshing the stats right after adding entries.
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    name: Refresh stats
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # to push the stats branch
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2.9.3
+      - name: Fetch previous stats
+        run: |
+          if git fetch --depth=1 origin stats; then
+            git show FETCH_HEAD:stats.json > data/stats.json
+          else
+            echo "No stats branch yet; starting from scratch."
+          fi
+      - name: Fetch stats
+        run: cargo run --locked --bin stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Push the stats branch
+        run: |
+          blob=$(git hash-object -w data/stats.json)
+          tree=$(printf '100644 blob %s\tstats.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "Update stats from ${GITHUB_SHA}")
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            "${commit}:refs/heads/stats"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+      # Pushing to the stats branch doesn't rebuild the site, which builds from main.
+      - name: Rebuild the site
+        run: |
+          if [ -z "${SITE_BUILD_HOOK}" ]; then
+            echo "SITE_BUILD_HOOK isn't set; skipping the rebuild."
+            exit 0
+          fi
+          curl --fail --silent --show-error --request POST "${SITE_BUILD_HOOK}"
+        env:
+          SITE_BUILD_HOOK: ${{ secrets.SITE_BUILD_HOOK }}

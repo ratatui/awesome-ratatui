@@ -8,40 +8,14 @@
 //! Run `cargo run --bin readme` to write README.md, or `cargo run --bin readme -- --check` to
 //! fail if README.md doesn't match the data.
 
-use std::collections::HashSet;
 use std::fmt::Write as _;
-use std::path::Path;
 use std::{env, fs};
 
 use anyhow::{Context, Result, bail};
-use serde::Deserialize;
+use check_new_entries::{Entry, Section, read_entries, read_sections};
 
 const README: &str = "README.md";
-const SECTIONS: &str = "data/sections.toml";
-const ENTRIES: &str = "data/entries";
 const TEMPLATE: &str = "data/readme-template.md";
-
-#[derive(Debug, Deserialize)]
-struct Sections {
-    section: Vec<Section>,
-}
-
-#[derive(Debug, Deserialize)]
-#[serde(deny_unknown_fields)]
-struct Section {
-    id: String,
-    level: usize,
-    title: String,
-}
-
-#[derive(Debug, Deserialize)]
-#[serde(deny_unknown_fields)]
-struct Entry {
-    name: String,
-    url: String,
-    section: String,
-    description: String,
-}
 
 fn main() -> Result<()> {
     let check = env::args().nth(1).is_some_and(|arg| arg == "--check");
@@ -66,44 +40,6 @@ fn render() -> Result<String> {
     Ok(readme.trim_end().to_string() + "\n")
 }
 
-fn read_sections() -> Result<Vec<Section>> {
-    let text = fs::read_to_string(SECTIONS).context("reading data/sections.toml")?;
-    let sections: Sections = toml::from_str(&text).context("parsing data/sections.toml")?;
-    let mut ids = HashSet::new();
-    for section in &sections.section {
-        if !(2..=4).contains(&section.level) {
-            bail!("section {} has level {}; use 2, 3 or 4", section.id, section.level);
-        }
-        if !ids.insert(&section.id) {
-            bail!("section id {} is used twice", section.id);
-        }
-    }
-    Ok(sections.section)
-}
-
-fn read_entries(sections: &[Section]) -> Result<Vec<Entry>> {
-    let ids: HashSet<&str> = sections.iter().map(|section| section.id.as_str()).collect();
-    let mut entries = Vec::new();
-    for file in fs::read_dir(ENTRIES).context("reading data/entries")? {
-        let path = file?.path();
-        if path.extension().is_none_or(|extension| extension != "toml") {
-            continue;
-        }
-        let entry = read_entry(&path)?;
-        if !ids.contains(entry.section.as_str()) {
-            bail!("{} names unknown section {}", path.display(), entry.section);
-        }
-        entries.push(entry);
-    }
-    entries.sort_by_cached_key(|entry| entry.name.to_lowercase());
-    Ok(entries)
-}
-
-fn read_entry(path: &Path) -> Result<Entry> {
-    let text = fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;
-    toml::from_str(&text).with_context(|| format!("parsing {}", path.display()))
-}
-
 /// The table of contents: a nested list linking to each heading.
 fn contents(sections: &[Section]) -> String {
     let mut out = String::from("## Contents\n\n");
@@ -122,7 +58,12 @@ fn section_lists(sections: &[Section], entries: &[Entry]) -> String {
         let section_entries = entries.iter().filter(|entry| entry.section == section.id);
         let mut any = false;
         for entry in section_entries {
-            writeln!(out, "- [{}]({}) - {}", entry.name, entry.url, entry.description).unwrap();
+            writeln!(
+                out,
+                "- [{}]({}) - {}",
+                entry.name, entry.url, entry.description
+            )
+            .unwrap();
             any = true;
         }
         if any {

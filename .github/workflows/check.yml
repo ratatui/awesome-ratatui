@@ -98,14 +98,65 @@ jobs:
         uses: Swatinem/rust-cache@v2.9.3
       - name: Run tests
         run: cargo test --locked
+      # README.md is generated from data/. Contributors who edit it by hand, or forget to
+      # regenerate it, get an annotation on the file saying how to fix it.
       - name: Check README.md matches data/
-        run: cargo run --locked --bin readme -- --check
+        run: |
+          if ! cargo run --locked --bin readme -- --check; then
+            echo "::error file=README.md::README.md is generated from data/. Run \`cargo run --bin readme\` and commit the result. See contributing.md."
+            exit 1
+          fi
       # A merged pull request whose project is ready, so this doesn't change any
       # labels or comments. The token here can only read.
       - name: Check a known good pull request
         run: cargo run --locked -- 619
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Screenshots are stored with Git LFS. This catches an image committed in place of its
+  # pointer, as happens when git-lfs isn't installed.
+  screenshots:
+    name: Screenshots are LFS pointers
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check pointers
+        run: |
+          failed=0
+          for file in data/screenshots/*.webp; do
+            if ! git lfs pointer --check --file="$file" >/dev/null 2>&1; then
+              echo "::error file=$file::Not a Git LFS pointer. Install git-lfs and commit it again."
+              failed=1
+            fi
+          done
+          exit "$failed"
+
+  # Builds the site, so a change that breaks it fails here and not in the Cloudflare deploy.
+  site:
+    name: Build site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.1
+        with:
+          version: 2026.12.14
+          install_args: node pnpm
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Build
+        run: pnpm build
 
   # Checks the workflows for mistakes and security problems. To fix a failure here, see
   # docs/github-actions.md.
@@ -155,7 +206,7 @@ jobs:
   required:
     name: required
     if: ${{ always() }}
-    needs: [awesome-lint, typos, links, crate, workflows, lockfile]
+    needs: [awesome-lint, typos, links, crate, screenshots, site, workflows, lockfile]
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions: {}

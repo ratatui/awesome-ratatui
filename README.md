@@ -420,8 +420,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [cctrail](https://github.com/vladkens/cctrail) - Active time, tokens and estimated cost per project from the local history of Claude Code, Codex, pi and other coding agents.
 - [clauth](https://github.com/uwuclxdy/clauth) - A Claude Code multi-account manager and usage monitor.
 - [LimitDeck](https://github.com/rockythink/limitdeck) - A compact, privacy-safe terminal dashboard for AI coding subscription limits.
-- [llm-cost-dashboard](https://github.com/Mattbusel/llm-cost-dashboard) - Prices every LLM API call from OpenAI, Anthropic and Claude Code logs, with a budget, a month-end forecast and cost spikes in a terminal dashboard.
-- [llmrace](https://github.com/dfbustosus/llmrace) - Head-to-head LLM benchmarking TUI for 26+ cloud and local providers with live TTFT, goodput, $/pass, and Welch's t-test CI regression gates.
 - [llmtrim](https://github.com/fkiene/llmtrim) - A local proxy that compresses large-language-model API requests to reduce token costs, with a dashboard for per-source costs and context usage.
 - [opencode stats](https://github.com/Cateds/opencode-stats) - A terminal dashboard for OpenCode usage statistics and cost breakdowns.
 - [token-monitor](https://github.com/xzy9565/token-monitor) - Terminal dashboard and rate-limit scheduler for AI coding subscriptions and token ledgers.
@@ -433,10 +431,10 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Borg](https://github.com/adelphidata/borg) - A security-first personal AI assistant with a Ratatui chat TUI, long-term memory, scheduled tasks, and a self-healing daemon.
 - [code2prompt](https://github.com/mufeedvh/code2prompt) - Turns a codebase into a single LLM prompt with a source tree, templates and token counting, as a CLI and TUI.
 - [commandOK](https://github.com/64bit/commandOK) - A Spotlight-like terminal command generator powered by major large-language-model providers.
-- [every-other-token](https://github.com/Mattbusel/Every-Other-Token) - Streams an LLM response and colours each token by the model's confidence from logprobs, with a full-screen view of perplexity and the top alternative tokens.
 - [gmsg](https://github.com/olorikendrick/gmsg) - Generate, edit, and commit AI-powered Git commit messages from a single TUI.
 - [hedos](https://github.com/theiskaa/hedos) - A terminal shelf for the local AI models already on your machine, with a built-in OpenAI-compatible gateway.
 - [llm-visuals](https://github.com/DingoOz/llm-visuals) - A live truecolor dashboard for a local LLM: tokens per second, GPUs, context and mixture-of-experts routing.
+- [llmrace](https://github.com/dfbustosus/llmrace) - Races cloud and local LLMs head-to-head, comparing latency, throughput and cost live, with statistical regression checks for CI.
 - [mindfork](https://github.com/vshylov/mindfork-rs) - A terminal AI chat with a memory and a self-model, on local models through llama.cpp or Ollama, or in the cloud.
 - [mlxtop](https://github.com/maximpri/mlxtop) - A top for local LLM engines like Ollama, llama.cpp, vLLM and MLX, showing memory, GPU and tokens per second with a diagnosis of what slows the model.
 - [models](https://github.com/reyamira/models) - A TUI for browsing AI models, benchmarks, and coding agents.
@@ -630,6 +628,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [mxr](https://github.com/planetaryescape/mxr) - Local-first email client with Vim-style navigation, multi-account sync, and full-text search.
 - [nostui](https://github.com/akiomik/nostui) - A TUI client for Nostr.
 - [omaro](https://github.com/Rolv-Apneseth/omaro) - TUI for the lobste.rs website.
+- [outlook](https://github.com/BiteFoundry/outlook) - Terminal UI, CLI, local HTTP API, and MCP server for Microsoft Outlook mail, calendar, contacts, and To Do with offline SQLite FTS5 search.
 - [perch](https://github.com/ricardodantas/perch) - Social client for Mastodon and Bluesky.
 - [rail](https://github.com/vitosans/rail) - A local-first terminal mail client for Gmail and Microsoft 365.
 - [rtg](https://github.com/bercly0b/rtg) - Fast, vim-like Telegram TUI client, built on TDLib.
@@ -827,6 +826,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [glues](https://github.com/gluesql/glues) - A sync-enabled TUI note-taking app with Git, CSV, and JSON support.
 - [kimün](https://github.com/nico2sh/kimun) - A terminal-based Markdown note taking app that combines an interactive TUI with a scriptable CLI for automation.
 - [MDDock](https://mddock.com) - Local-first Markdown notes app with a full ratatui TUI (live rendering, mermaid, grep) and an MCP server so AI agents read the same notes.
+- [notion](https://github.com/BiteFoundry/notion) - Terminal UI, CLI, local HTTP API, and MCP server for Notion workspaces with block editing, database queries, inline images, and local SQLite FTS5 search.
 - [quick-note](https://github.com/daniel-valencia-ts/quick-note) - A simple note-taking tool.
 - [revw](https://github.com/rlelf/revw) - A vim-like TUI for managing notes and resources.
 - [rucola](https://github.com/Linus-Mussmaecher/rucola) - Terminal-based markdown note manager.
@@ -994,7 +994,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [binbreak](https://github.com/epic-64/binbreak) - Binary number guessing game.
 - [Blackjack](https://github.com/skharchikov/blackjack) - Multiplayer Blackjack with a WebSocket server and a terminal client.
 - [cgol-tui](https://github.com/jarjk/cgol-tui-rs) - Conway's Game of Life viewer with a TUI in Rust.
-- [CHAOS RPG](https://github.com/Mattbusel/chaos-rpg) - A roguelike where every hit, heal and loot drop is decided by chaining real math (Lorenz attractor, Mandelbrot set, Collatz) instead of a random number.
 - [Chess-tui](https://github.com/thomas-mauran/chess-tui) - Terminal-based Chess game.
 - [chessterm](https://github.com/ronaldsuwandi/chessterm) - A Rust-powered chess engine in a terminal.
 - [confetty_rs](https://github.com/Handfish/confetty_rs) - Particle system (fireworks, stars) rendered in the terminal.
