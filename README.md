@@ -797,6 +797,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [atlassian](https://github.com/BiteFoundry/atlassian) - Unified Jira and Confluence TUI, CLI, HTTP API, and MCP server with local SQLite FTS5 search and inline image previews.
 - [aven](https://github.com/raine/aven) - A local-first task manager for power users and agents, with a keyboard-driven TUI and agent-first CLI.
 - [basilk](https://github.com/GabAlpha/basilk) - A TUI to manage your tasks with minimal kanban logic.
+- [fast-folder](https://github.com/cristocola/fast-folder) - A terminal tool that creates project folders from templates and finds them again by ID, name or tag.
 - [flow](https://github.com/jsubroto/flow) - Keyboard-first Kanban board with local and Jira-backed boards.
 - [Jirust](https://github.com/Code-Militia/jirust) - A Jira TUI.
 - [judo](https://github.com/giacomopiccinini/judo) - A multi-database TUI for ToDo lists.
