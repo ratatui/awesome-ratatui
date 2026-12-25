@@ -1,0 +1,5 @@
+name = "wadkeep"
+url = "https://github.com/ivxvm/wadkeep"
+section = "games-and-entertainment"
+description = "Profile organizer and launcher for Doom engine games, with playthrough stats, level warping and demo recording/playback."
+screenshot = "https://raw.githubusercontent.com/ivxvm/wadkeep/main/assets/tui.png"
