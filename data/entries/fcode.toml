@@ -1,0 +1,5 @@
+name = "fcode"
+url = "https://github.com/ftooling/fcode"
+section = "coding-agents"
+description = "Native Rust coding-agent harness with a Ratatui TUI, Tauri v2 desktop app, SQLite WAL daemon, OS sandboxes, and built-in swarm orchestration."
+screenshot = "https://raw.githubusercontent.com/ftooling/fcode/main/assets/demo/tui-welcome.gif"
