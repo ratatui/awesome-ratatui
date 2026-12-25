@@ -634,6 +634,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [rtg](https://github.com/bercly0b/rtg) - Fast, vim-like Telegram TUI client, built on TDLib.
 - [rvIRC](https://github.com/KaraZajac/rvIRC) - A TUI client for IRC.
 - [siggy](https://github.com/johnsideserf/siggy) - Signal messenger client with Vim keybindings.
+- [social-terminal-clients](https://github.com/nao1215/social-terminal-clients) - Read threads and view photos on Bluesky, Misskey, Mastodon and Nostr without leaving the terminal.
 - [tdl-next](https://github.com/beautifulrem/tdl-next) - Resumable Telegram downloader, uploader, and exporter.
 - [teams](https://github.com/BiteFoundry/teams) - A terminal UI, CLI, local HTTP API, and MCP server for Microsoft Teams with inline terminal images and SQLite FTS5 search.
 - [termtastic](https://github.com/acelot/termtastic) - Meshtastic console client.
