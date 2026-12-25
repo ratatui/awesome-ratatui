@@ -1,0 +1,5 @@
+name = "Lumiere"
+url = "https://github.com/aduverger/lumiere"
+section = "code-search-editing-and-review"
+description = "A side-by-side terminal diff viewer with live two-way review threads for coding agents, Git, Jujutsu, and GitHub PRs."
+screenshot = "https://raw.githubusercontent.com/aduverger/lumiere/main/assets/screenshots/diff.png"
