@@ -355,6 +355,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [claurst](https://github.com/Kuberwastaken/claurst) - A Rust coding agent.
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) - A Rust coding agent for the terminal, web, and desktop with multi-agent fleets.
 - [codex](https://github.com/openai/codex) - OpenAI's terminal-based coding agent.
+- [fcode](https://github.com/ftooling/fcode) - Native Rust coding-agent harness with a Ratatui TUI, Tauri v2 desktop app, SQLite WAL daemon, OS sandboxes, and built-in swarm orchestration.
 - [grok-build](https://github.com/xai-org/grok-build) - A full-screen, mouse-interactive coding agent harness.
 - [jcode](https://github.com/1jehuang/jcode) - A high-performance coding agent harness built for heavy multi-agent workflows.
 - [kwaak](https://github.com/bosun-ai/kwaak) - Runs teams of AI agents to burn through tech debt.
