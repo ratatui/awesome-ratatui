@@ -277,6 +277,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [image-auditor](https://github.com/0franco/image-auditor) - A TUI for finding and fixing website image-performance issues such as layout shifts, lazy loading, WebP, and responsive images.
 - [lazyide](https://github.com/TysonLabs/lazyide) - IDE-style editor that works over SSH.
 - [lingora-tui](https://github.com/nigeleke/lingora) - Browse, compare and validate Fluent i18n files.
+- [Lumiere](https://github.com/aduverger/lumiere) - A side-by-side terminal diff viewer with live two-way review threads for coding agents, Git, Jujutsu, and GitHub PRs.
 - [Mitos](https://github.com/mitos-editor/mitos) - A selection-first modal text editor with multiple selections, built-in language server support, and Tree-sitter syntax highlighting.
 - [omnidiff](https://github.com/ivankovic/omnidiff) - Fast and accurate diffing tool.
 - [oyo](https://github.com/ahkohd/oyo) - Code review tool.
