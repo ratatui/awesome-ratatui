@@ -486,6 +486,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [rada](https://github.com/FormikaDesk/rada-fm) - A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery.
 - [rat-commander](https://github.com/dividebysandwich/rat-commander) - A fully-featured modern spiritual successor to Midnight-Commander with truecolor support and built-in process- and disk-explorer.
 - [rdn](https://github.com/apatrushev/rdn) - Rust port of well known old Dos Navigator.
+- [Rust Commander](https://github.com/hbbio/rc) - Dual-pane file manager with Midnight Commander keys, live directory updates and read-only SFTP browsing.
 - [rustfm](https://github.com/CanReader/rustfm) - Terminal file manager with a sidebar, multiple panels, live preview, and a task queue for file operations.
 - [sheetsui](https://github.com/zaphar/sheetsui) - A terminal based spreadsheet application.
 - [stu](https://github.com/lusingander/stu) - A TUI for AWS S3.
