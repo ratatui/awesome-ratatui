@@ -1,0 +1,5 @@
+name = "yams-probe"
+url = "https://github.com/Leonezz/media-server#yams-probe"
+section = "books-video-and-creative-media"
+description = "Inspect video frames, audio waveforms and the bits behind codec fields in media files and live streams."
+screenshot = "https://raw.githubusercontent.com/Leonezz/media-server/7c8016e967852d0e79334ff29ebf46dc5427236f/landing/media/analyzer/tui-sample.png"
