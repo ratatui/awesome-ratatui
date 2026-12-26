@@ -981,6 +981,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [tubetui](https://github.com/polblancoo/tubetui) - A YouTube client with tabs, subscriptions, and video embedded in kitty via mpv.
 - [tui-slides](https://github.com/Chleba/tui-slides) - Terminal presentation program with modern TUI.
 - [visualvault](https://github.com/mikeleppane/visualvault) - A TUI for organizing media files.
+- [yams-probe](https://github.com/Leonezz/media-server#yams-probe) - Inspect video frames, audio waveforms and the bits behind codec fields in media files and live streams.
 - [youtube-tui](https://github.com/Siriusmart/youtube-tui) - An aesthetically pleasing YouTube client.
 - [ytsub](https://github.com/sarowish/ytsub) - A subscriptions only TUI YouTube client.
 
