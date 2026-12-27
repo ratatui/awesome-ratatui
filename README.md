@@ -590,7 +590,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 - [Ario](https://github.com/peymanAzad/ario) - A terminal download manager powered by aria2, with scheduled queues, daemon, batch clipboard imports, and BitTorrent support.
 - [bunflared](https://github.com/mirkobozzetto/bunflared) - Share localhost on a temporary public HTTPS link through a Cloudflare quick tunnel, with a live traffic dashboard.
-- [ipatool-rs](https://github.com/Kosthi/ipatool-rs) - Search, purchase, and download iOS App Store IPA files (including older app versions) with an interactive TUI and CLI.
 - [jdtui](https://github.com/rylos/jdtui) - A TUI for JDownloader 2 over the My.JDownloader API: downloads, link grabber, accounts and settings, from anywhere.
 - [JocalSend](https://git.kittencollective.com/nebkor/joecalsend) - Peer to peer local file and data transfer, compatible with [LocalSend](https://github.com/localsend/localsend)
 - [lazy-etherscan](https://github.com/woxjro/lazy-etherscan) - A Simple Terminal UI for the Ethereum Blockchain Explorer.
@@ -882,7 +881,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [keybr-tui](https://github.com/y0sif/keybr-tui) - Adaptive touch-typing practice that finds the keys slowing you down and drills them, a port of the keybr.com algorithm.
 - [kktypr](https://github.com/kk376/kktypr) - Terminal touch typing academy and developer code syntax trainer in pure Rust.
 - [leetcode-tui](https://github.com/akarsh1995/leetcode-tui) - Browse and solve LeetCode questions.
-- [leetrs](https://github.com/shadowmkj/leetrs) - A TUI for browsing, testing, and submitting LeetCode problems directly from your terminal.
 - [ostt](https://github.com/kristoferlund/ostt) - Open Speech-to-Text recording tool with real-time volume metering and transcription.
 - [Papr](https://github.com/AfrozSaqlain/Papr) - Find, download, and organize arXiv papers.
 - [repeater](https://github.com/shaankhosla/repeater) - Spaced-repetition flashcards.
