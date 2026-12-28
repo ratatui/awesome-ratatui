@@ -351,8 +351,8 @@ kbd {
 /* Two-column layout with a section sidebar */
 .layout {
   display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 40px;
+  grid-template-columns: clamp(240px, 20vw, 288px) minmax(0, 1fr);
+  gap: 32px;
   align-items: start;
 }
 
@@ -415,10 +415,6 @@ kbd {
   margin-top: 8px;
 }
 
-.flat-view .section-nav {
-  opacity: 0.4;
-}
-
 /* Sticks at the same offset as the section headings so the view switch stays level with them. */
 .sidebar {
   position: sticky;
@@ -447,8 +443,8 @@ kbd {
 .section-nav a {
   display: flex;
   align-items: baseline;
-  gap: 2px;
-  padding: 4px 8px;
+  gap: 6px;
+  padding: 4px 10px;
   border-radius: 6px;
   color: var(--text-muted);
   font-size: 13.5px;
@@ -509,6 +505,7 @@ kbd {
 }
 
 .nav-count {
+  flex: none;
   font-family: var(--mono);
   font-size: 11px;
   color: var(--text-faint);
@@ -682,9 +679,14 @@ kbd {
 
 /* Card grid */
 .grid {
+  --card-gap: 20px;
+  --three-column-width: calc((100% - 2 * var(--card-gap)) / 3);
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(min(100%, max(250px, var(--three-column-width))), 1fr)
+  );
+  gap: var(--card-gap);
 }
 
 .flat {

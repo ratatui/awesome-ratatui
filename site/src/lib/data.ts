@@ -143,8 +143,7 @@ export function children(sectionId: string): Section[] {
 }
 
 /**
- * The featured row: the most-starred projects that have a screenshot, at most one from each
- * second-level section so a single category doesn't fill it.
+ * The most-starred projects with screenshots, at most one from each second-level section.
  */
 export const featured: Entry[] = (() => {
   const picked: Entry[] = [];
@@ -156,7 +155,7 @@ export const featured: Entry[] = (() => {
     if (used.has(group)) continue;
     used.add(group);
     picked.push(entry);
-    if (picked.length === 8) break;
+    if (picked.length === 6) break;
   }
   return picked;
 })();
