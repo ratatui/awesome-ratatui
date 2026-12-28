@@ -39,7 +39,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.1
+        uses: jdx/mise-action@v5.6.2
         with:
           version: 2026.12.14
           install_args: typos
@@ -149,7 +149,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.1
+        uses: jdx/mise-action@v5.6.2
         with:
           version: 2026.12.14
           install_args: node pnpm
@@ -170,7 +170,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.1
+        uses: jdx/mise-action@v5.6.2
         with:
           version: 2026.12.14
           install_args: arbitre shellcheck
@@ -194,7 +194,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install tools
-        uses: jdx/mise-action@v5.6.1
+        uses: jdx/mise-action@v5.6.2
         with:
           version: 2026.12.14
           install_args: github:github/gh-actions-lock

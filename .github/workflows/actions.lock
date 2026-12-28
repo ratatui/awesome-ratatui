@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/check.yml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.6.1'
+        - 'jdx/mise-action@v5.6.2'
         - 'lycheeverse/lychee-action@v2.9.0'
         - 'swatinem/rust-cache@v2.9.3'
     '.github/workflows/links.yml':
@@ -36,9 +36,9 @@ dependencies:
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
         owner_id: 44036562
         repo_id: 192625955
-    'jdx/mise-action@v5.6.1':
-        ref: 'v5.6.1'
-        commit: 'sha1-ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd'
+    'jdx/mise-action@v5.6.2':
+        ref: 'v5.6.2'
+        commit: 'sha1-409a78585f16b1cb5a75497118d8054c35839b01'
         owner_id: 216188
         repo_id: 738284564
     'lycheeverse/lychee-action@v2.9.0':
