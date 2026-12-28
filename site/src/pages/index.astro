@@ -25,7 +25,7 @@ import { entries, entriesIn, featured, sectionById, sections } from "../lib/data
   </section>
 
   <div class="wrap layout">
-    <aside class="sidebar" id="sidebar">
+    <aside class="sidebar">
       <div class="view">
         <div class="sort" role="radiogroup" aria-label="Order">
           <label><input type="radio" name="sort" value="section" checked /><span>Sections</span></label>
@@ -107,7 +107,6 @@ import { entries, entriesIn, featured, sectionById, sections } from "../lib/data
   const flat = document.querySelector<HTMLElement>("#flat")!;
   const empty = document.querySelector<HTMLElement>("#empty")!;
   const count = document.querySelector<HTMLElement>("#count")!;
-  const sidebar = document.querySelector<HTMLElement>("#sidebar")!;
   const results = document.querySelector<HTMLElement>(".content")!;
   const featuredRow = document.querySelector<HTMLElement>("#featured")!;
   // The search box lives in the site header; on this page it filters in place.
@@ -155,8 +154,6 @@ import { entries, entriesIn, featured, sectionById, sections } from "../lib/data
 
     // The featured row is for browsing; it goes away once you search or re-sort.
     featuredRow.hidden = terms.length > 0 || sort !== "section";
-    // The section list only describes the grouped view.
-    sidebar.classList.toggle("flat-view", sort !== "section");
     empty.hidden = visible.length > 0;
     count.textContent = terms.length ? `${visible.length} of ${cards.length} match` : "";
     syncUrl(terms.join(" "), sort);
