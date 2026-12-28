@@ -1,0 +1,6883 @@
+{
+  "updated": "2026-12-28",
+  "entries": {
+    "a-puzzle-a-day": {
+      "stars": 10,
+      "pushed": "2024-03-15",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2024-03-13"
+      }
+    },
+    "absorb": {
+      "stars": 22,
+      "pushed": "2026-04-11",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-04-11"
+      }
+    },
+    "absotui": {
+      "stars": 31,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.16.2",
+        "date": "2026-12-26"
+      }
+    },
+    "abtop": {
+      "stars": 3932,
+      "pushed": "2026-09-14",
+      "release": {
+        "tag": "v0.5.5",
+        "date": "2026-09-14"
+      }
+    },
+    "adguardian-term": {
+      "stars": 1706,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "1.8.0",
+        "date": "2026-10-06"
+      },
+      "homepage": "https://adguardian.as93.net"
+    },
+    "adsb-deku": {
+      "stars": 735,
+      "pushed": "2026-01-04",
+      "release": {
+        "tag": "v2025.05.03",
+        "date": "2025-05-03"
+      }
+    },
+    "adsb-deku-radar": {
+      "stars": 735,
+      "pushed": "2026-01-04",
+      "release": {
+        "tag": "v2025.05.03",
+        "date": "2025-05-03"
+      }
+    },
+    "agent-console": {
+      "stars": 43,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.3.9",
+        "date": "2026-12-03"
+      }
+    },
+    "agent-monitor": {
+      "stars": 3,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-10"
+      }
+    },
+    "agenttrace": {
+      "stars": 165,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-13"
+      }
+    },
+    "agx": {
+      "stars": 16,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "agx-tui-v0.4.2",
+        "date": "2026-12-13"
+      }
+    },
+    "alman": {
+      "stars": 97,
+      "pushed": "2026-08-24",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2025-07-13"
+      }
+    },
+    "almavorn": {
+      "stars": 4,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-11-11"
+      }
+    },
+    "alphai-tui": {
+      "stars": 118,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.49.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://alphai.io"
+    },
+    "alter-zero": {
+      "stars": 214,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.25.0",
+        "date": "2026-12-24"
+      }
+    },
+    "amdtop": {
+      "stars": 111,
+      "pushed": "2026-07-23",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-07-23"
+      }
+    },
+    "amoxide-rs": {
+      "stars": 123,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.10.9",
+        "date": "2026-11-20"
+      },
+      "homepage": "https://amoxide.rs"
+    },
+    "amtr": {
+      "stars": 29,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-10-15"
+      }
+    },
+    "ansi-to-tui": {
+      "stars": 103,
+      "pushed": "2026-11-26",
+      "release": {
+        "tag": "v9.0.0",
+        "date": "2026-11-26"
+      },
+      "downloads": 10590045,
+      "recent_downloads": 4586120,
+      "homepage": "https://ratatui.rs",
+      "repository": "https://github.com/ratatui/ansi-to-tui"
+    },
+    "aperture": {
+      "stars": 19,
+      "pushed": "2026-07-27",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-07-26"
+      },
+      "homepage": "https://stylebending.github.io/Aperture/"
+    },
+    "ario": {
+      "stars": 31,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-11-13"
+      }
+    },
+    "asak": {
+      "stars": 381,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-12-03"
+      }
+    },
+    "astray": {
+      "stars": 87,
+      "pushed": "2024-08-16"
+    },
+    "atac": {
+      "stars": 3769,
+      "pushed": "2026-10-19",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-10-11"
+      },
+      "homepage": "https://atac.julien-cpsn.com/"
+    },
+    "atlassian": {
+      "stars": 26,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.12.3",
+        "date": "2026-12-22"
+      },
+      "homepage": "https://bitefoundry.dev/#app-atlassian"
+    },
+    "atuin": {
+      "stars": 33140,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v18.29.0",
+        "date": "2026-12-18"
+      },
+      "homepage": "https://atuin.sh"
+    },
+    "audium": {
+      "stars": 36,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v2.1.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://takashialpha.com/audium"
+    },
+    "aven": {
+      "stars": 284,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.60",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://aventasks.dev/"
+    },
+    "b4n": {
+      "stars": 119,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v1.6.0",
+        "date": "2026-12-20"
+      }
+    },
+    "balatrotui": {
+      "stars": 218,
+      "pushed": "2026-05-01",
+      "homepage": "https://www.passeriform.com/prod/BalatroTUI"
+    },
+    "bandwhich": {
+      "stars": 12194,
+      "pushed": "2026-08-01",
+      "release": {
+        "tag": "v0.23.1",
+        "date": "2024-10-08"
+      }
+    },
+    "basalt": {
+      "stars": 1439,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "basalt/v0.14.0",
+        "date": "2026-11-24"
+      }
+    },
+    "basilk": {
+      "stars": 216,
+      "pushed": "2025-05-24",
+      "release": {
+        "tag": "0.2.1",
+        "date": "2025-03-23"
+      }
+    },
+    "battleship-rs": {
+      "stars": 96,
+      "pushed": "2024-10-16"
+    },
+    "bbcli": {
+      "stars": 143,
+      "pushed": "2026-07-02",
+      "release": {
+        "tag": "1.0.3",
+        "date": "2025-10-19"
+      },
+      "homepage": "http://hako.github.io/bbcli/"
+    },
+    "bevy-ratatui": {
+      "stars": 178,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-12-08"
+      }
+    },
+    "bevy-ratatui-camera": {
+      "stars": 340,
+      "pushed": "2025-11-17",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2025-11-27"
+      }
+    },
+    "bigbrainwordle": {
+      "stars": 4,
+      "pushed": "2026-02-28",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-02-28"
+      }
+    },
+    "binbreak": {
+      "stars": 117,
+      "pushed": "2026-10-09"
+    },
+    "binsider": {
+      "stars": 4559,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-02-01"
+      },
+      "homepage": "https://binsider.dev/"
+    },
+    "bitchat-tui": {
+      "stars": 384,
+      "pushed": "2025-08-01",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-07-21"
+      }
+    },
+    "bitefoundry-obsidian": {
+      "stars": 1,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.9.3",
+        "date": "2026-12-22"
+      },
+      "homepage": "https://bitefoundry.dev/#app-obsidian"
+    },
+    "blackjack": {
+      "stars": 7,
+      "pushed": "2026-09-30",
+      "release": {
+        "tag": "cli-v0.1.2",
+        "date": "2026-09-30"
+      }
+    },
+    "blendr": {
+      "stars": 501,
+      "pushed": "2026-10-26",
+      "release": {
+        "tag": "v1.3.3",
+        "date": "2024-04-11"
+      }
+    },
+    "blip": {
+      "stars": 527,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://picogeeks.com/tools/blip/"
+    },
+    "blippy": {
+      "stars": 29,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.1.15",
+        "date": "2026-10-25"
+      }
+    },
+    "blogr": {
+      "stars": 343,
+      "pushed": "2026-06-08",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-04-03"
+      }
+    },
+    "bluetui": {
+      "stars": 3103,
+      "pushed": "2026-11-23",
+      "release": {
+        "tag": "v0.8.3",
+        "date": "2026-11-22"
+      }
+    },
+    "blur": {
+      "stars": 37,
+      "pushed": "2026-11-29"
+    },
+    "bmm": {
+      "stars": 241,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-05-16"
+      },
+      "homepage": "https://tools.dhruvs.space/bmm"
+    },
+    "bookokrat": {
+      "stars": 1354,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.3.14",
+        "date": "2026-10-17"
+      },
+      "homepage": "https://bugzmanov.github.io/bookokrat/index.html"
+    },
+    "borg": {
+      "stars": 11,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-12-27"
+      }
+    },
+    "borg-commander": {
+      "stars": 27,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.12.1",
+        "date": "2026-12-03"
+      },
+      "homepage": "https://0xcd21h.github.io/borg-commander/"
+    },
+    "bosun": {
+      "stars": 50,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v2.2.13",
+        "date": "2026-11-16"
+      },
+      "homepage": "https://yetidevworks.com/bosun"
+    },
+    "bottom": {
+      "stars": 14479,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "0.16.1",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://bottom.pages.dev"
+    },
+    "boxmaid": {
+      "stars": 3,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-10-18"
+      },
+      "downloads": 1078,
+      "recent_downloads": 1078,
+      "homepage": "https://rickthegreatest.github.io/boxmaid/",
+      "repository": "https://github.com/rickthegreatest/boxmaid"
+    },
+    "bpftop": {
+      "stars": 2719,
+      "pushed": "2026-11-04",
+      "release": {
+        "tag": "v0.9.1",
+        "date": "2026-11-04"
+      },
+      "homepage": "https://bpftop.sh"
+    },
+    "brew-explorer": {
+      "stars": 136,
+      "pushed": "2026-05-27",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-05-27"
+      }
+    },
+    "bridle": {
+      "stars": 443,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "harness-locate-v0.7.1",
+        "date": "2026-10-17"
+      }
+    },
+    "btlescan": {
+      "stars": 58,
+      "pushed": "2026-03-01",
+      "release": {
+        "tag": "1.1.3",
+        "date": "2026-03-01"
+      }
+    },
+    "budget-tracker-tui": {
+      "stars": 396,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v1.8.2",
+        "date": "2026-11-27"
+      }
+    },
+    "bugstalker": {
+      "stars": 1437,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.4.10",
+        "date": "2026-11-27"
+      }
+    },
+    "bulletty": {
+      "stars": 458,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-08-06"
+      },
+      "homepage": "http://bulletty.croci.dev/"
+    },
+    "bunflared": {
+      "stars": 57,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-10-17"
+      }
+    },
+    "burn": {
+      "stars": 16523,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.22.1",
+        "date": "2026-10-20"
+      },
+      "homepage": "https://burn.dev"
+    },
+    "bytebeat-rs": {
+      "stars": 30,
+      "pushed": "2023-12-18",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2023-04-08"
+      }
+    },
+    "caligula": {
+      "stars": 2509,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-05-21"
+      }
+    },
+    "cargo-seek": {
+      "stars": 206,
+      "pushed": "2026-08-12",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-08"
+      }
+    },
+    "cargo-selector": {
+      "stars": 74,
+      "pushed": "2026-11-02",
+      "homepage": "https://lusingander.github.io/cargo-selector/"
+    },
+    "cargo-thesaurust": {
+      "stars": 23,
+      "pushed": "2025-05-07",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2025-05-07"
+      }
+    },
+    "cargo-tree-tui": {
+      "stars": 58,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-11-02"
+      },
+      "homepage": "https://goals.rust-lang.org/2026/interactive-cargo-tree.html"
+    },
+    "carrel": {
+      "stars": 2,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v2026.12.26",
+        "date": "2026-12-26"
+      }
+    },
+    "cc-code": {
+      "stars": 10,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "npm-v0.6.313",
+        "date": "2026-12-04"
+      }
+    },
+    "cctrail": {
+      "stars": 13,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-19"
+      }
+    },
+    "cgol-tui": {
+      "stars": 13,
+      "pushed": "2026-09-02",
+      "release": {
+        "tag": "v0.6.10",
+        "date": "2026-06-23"
+      }
+    },
+    "chamber": {
+      "stars": 105,
+      "pushed": "2025-09-06",
+      "release": {
+        "tag": "v0.5.4",
+        "date": "2025-09-06"
+      }
+    },
+    "chat-grpc": {
+      "stars": 12,
+      "pushed": "2024-08-13"
+    },
+    "chess-tui": {
+      "stars": 1248,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "2.9.0",
+        "date": "2026-11-20"
+      },
+      "homepage": "https://thomas-mauran.github.io/chess-tui/"
+    },
+    "chessterm": {
+      "stars": 28,
+      "pushed": "2025-02-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-02-04"
+      }
+    },
+    "christ-cli": {
+      "stars": 139,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-07-07"
+      }
+    },
+    "clashtui": {
+      "stars": 722,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-05-26"
+      }
+    },
+    "classfi": {
+      "stars": 22,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-07-18"
+      }
+    },
+    "claudash": {
+      "stars": 4,
+      "pushed": "2026-10-17",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2026-10-17"
+      },
+      "homepage": "https://jguajardo.github.io/claudash/"
+    },
+    "claude-code-rust": {
+      "stars": 296,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-12-14"
+      },
+      "homepage": "https://srothgan.github.io/claude-code-rust/"
+    },
+    "claude-tmux": {
+      "stars": 212,
+      "pushed": "2026-04-17"
+    },
+    "claudectl": {
+      "stars": 210,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.92.4",
+        "date": "2026-11-02"
+      },
+      "homepage": "https://mercurialsolo.github.io/claudectl/"
+    },
+    "claurst": {
+      "stars": 10380,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-26"
+      },
+      "homepage": "https://claurst.kuber.studio/"
+    },
+    "clauth": {
+      "stars": 372,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.20.0",
+        "date": "2026-12-26"
+      }
+    },
+    "clavirio": {
+      "stars": 46,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-11-23"
+      },
+      "homepage": "https://clavir.io"
+    },
+    "clin-rs": {
+      "stars": 613,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-12-25"
+      }
+    },
+    "clock-tui": {
+      "stars": 258,
+      "pushed": "2025-07-01",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2025-02-16"
+      }
+    },
+    "cloofy": {
+      "stars": 97,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.5.4",
+        "date": "2026-12-11"
+      }
+    },
+    "cloudflare-speed-cli": {
+      "stars": 1122,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "1.1.0",
+        "date": "2026-12-27"
+      }
+    },
+    "clove": {
+      "stars": 205,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.1.69",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://clove.fast"
+    },
+    "cnmplayer": {
+      "stars": 190,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-12-15"
+      },
+      "homepage": "http://cnmplayer.professorlee.work/"
+    },
+    "code2prompt": {
+      "stars": 7804,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v4.4.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://code2prompt.dev"
+    },
+    "codemark": {
+      "stars": 144,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "0.10.0",
+        "date": "2026-12-21"
+      },
+      "homepage": "https://danielcardonarojas.github.io/codemark/"
+    },
+    "codewhale": {
+      "stars": 41314,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.10.5",
+        "date": "2026-12-09"
+      },
+      "homepage": "https://codewhale.net/"
+    },
+    "codex": {
+      "stars": 140397,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "rust-v0.180.0",
+        "date": "2026-12-23"
+      }
+    },
+    "color-to-tui": {
+      "downloads": 37880,
+      "recent_downloads": 1153,
+      "homepage": "https://git.uttarayan.me/uttarayan/color-to-tui",
+      "repository": "https://git.uttarayan.me/uttarayan/color-to-tui"
+    },
+    "columbus": {
+      "stars": 24,
+      "pushed": "2026-06-15",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-06-15"
+      }
+    },
+    "comchan": {
+      "stars": 181,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-08"
+      }
+    },
+    "comfygit": {
+      "stars": 3,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.39.1",
+        "date": "2026-11-02"
+      }
+    },
+    "comhad": {
+      "stars": 57,
+      "pushed": "2026-11-17",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-10-13"
+      }
+    },
+    "commandok": {
+      "stars": 45,
+      "pushed": "2026-06-16",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2026-06-16"
+      }
+    },
+    "concord": {
+      "stars": 1753,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v2.8.2",
+        "date": "2026-12-26"
+      }
+    },
+    "confetty-rs": {
+      "stars": 92,
+      "pushed": "2024-02-08"
+    },
+    "connect-four": {
+      "stars": 2,
+      "pushed": "2026-10-29"
+    },
+    "console": {
+      "stars": 4627,
+      "pushed": "2026-08-08",
+      "release": {
+        "tag": "console-subscriber-v0.5.0",
+        "date": "2025-10-30"
+      }
+    },
+    "cotp": {
+      "stars": 403,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v1.11.1",
+        "date": "2026-10-26"
+      }
+    },
+    "coven": {
+      "stars": 81,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.5.3",
+        "date": "2026-12-12"
+      },
+      "homepage": "https://opencoven.ai"
+    },
+    "cpustate-tui": {
+      "stars": 18,
+      "pushed": "2026-02-19"
+    },
+    "crashdump-viewer-cli": {
+      "stars": 71,
+      "pushed": "2026-03-13",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2025-04-26"
+      }
+    },
+    "crates-tui": {
+      "stars": 158,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2024-02-12"
+      }
+    },
+    "crepuscularity": {
+      "stars": 55,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.16.5",
+        "date": "2026-10-20"
+      },
+      "homepage": "https://crepuscularity.tsc.hk/"
+    },
+    "cretopass": {
+      "stars": 7,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2026-11-14"
+      },
+      "homepage": "https://cretopass.app/"
+    },
+    "crmux": {
+      "stars": 30,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.20.3",
+        "date": "2026-06-09"
+      }
+    },
+    "croft": {
+      "stars": 172,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.314",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://croft.software"
+    },
+    "crossfyre-toolchain": {
+      "stars": 266,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.1.54",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://crossfyre.io/toolchain"
+    },
+    "crosstui": {
+      "stars": 60,
+      "pushed": "2026-11-14"
+    },
+    "csvlens": {
+      "stars": 4076,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.15.1",
+        "date": "2026-01-08"
+      }
+    },
+    "dancode-188-reeve": {
+      "stars": 10,
+      "pushed": "2026-09-06",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-08-18"
+      }
+    },
+    "datafusion-dft": {
+      "stars": 209,
+      "pushed": "2026-12-12"
+    },
+    "datarig": {
+      "stars": 194,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.66.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://dokadev.github.io/datarig/"
+    },
+    "datui": {
+      "stars": 140,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-12-09"
+      },
+      "homepage": "https://derekwisong.github.io/datui/"
+    },
+    "ddv": {
+      "stars": 105,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-01-29"
+      },
+      "homepage": "https://lusingander.github.io/ddv/"
+    },
+    "dead-ringer": {
+      "stars": 47,
+      "pushed": "2026-03-01",
+      "release": {
+        "tag": "1.2.2",
+        "date": "2026-03-01"
+      }
+    },
+    "deadbranch": {
+      "stars": 238,
+      "pushed": "2026-03-30",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-03-30"
+      }
+    },
+    "deadline": {
+      "stars": 1,
+      "pushed": "2026-10-04",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-10-04"
+      }
+    },
+    "dealve": {
+      "stars": 251,
+      "pushed": "2026-05-08",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2026-02-23"
+      }
+    },
+    "debug-tui": {
+      "stars": 108,
+      "pushed": "2026-01-27",
+      "release": {
+        "tag": "0.3.1",
+        "date": "2026-01-26"
+      }
+    },
+    "declutter": {
+      "stars": 4,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-12-01"
+      }
+    },
+    "deezer-tui": {
+      "stars": 62,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v2.0.0",
+        "date": "2026-12-19"
+      }
+    },
+    "dela": {
+      "stars": 59,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.0.6",
+        "date": "2026-08-04"
+      }
+    },
+    "depot-rs": {
+      "stars": 25,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2025-10-04"
+      }
+    },
+    "deputui": {
+      "stars": 37,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-07-29"
+      }
+    },
+    "desed": {
+      "stars": 1222,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v1.2.3",
+        "date": "2026-11-07"
+      },
+      "homepage": "https://soptik.tech/articles/building-desed-the-sed-debugger.html"
+    },
+    "detect-terminal": {
+      "stars": 4,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-11"
+      }
+    },
+    "dfdisk": {
+      "stars": 0,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-12-08"
+      }
+    },
+    "dfdu": {
+      "stars": 432,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.6.4",
+        "date": "2026-12-18"
+      },
+      "homepage": "https://dfdu.app"
+    },
+    "dgxtop": {
+      "stars": 121,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v3.2.0",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://dennysora.me/en/projects/tools/dgxtop/"
+    },
+    "diffler": {
+      "stars": 62,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.25.0",
+        "date": "2026-12-05"
+      }
+    },
+    "discovery-rs": {
+      "stars": 39,
+      "pushed": "2025-08-21",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-08-21"
+      }
+    },
+    "diskwatch": {
+      "stars": 586,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.7.3",
+        "date": "2026-12-06"
+      },
+      "homepage": "https://www.netwatchlabs.com/labs/diskwatch"
+    },
+    "dnsglobe": {
+      "stars": 1738,
+      "pushed": "2026-11-29",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-11-29"
+      }
+    },
+    "dot-agent-deck": {
+      "stars": 146,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.52.5",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://deck.devopstoolkit.ai"
+    },
+    "dotstate": {
+      "stars": 400,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-09-23"
+      },
+      "homepage": "https://dotstate.serkan.dev"
+    },
+    "doxx": {
+      "stars": 3809,
+      "pushed": "2026-08-10",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-05-26"
+      },
+      "homepage": "https://bgreenwell.github.io/doxx/"
+    },
+    "drift": {
+      "stars": 52,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.32.0",
+        "date": "2026-12-07"
+      },
+      "homepage": "https://tothalex.github.io/drift/"
+    },
+    "drydock": {
+      "stars": 379,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.4.3",
+        "date": "2026-12-17"
+      },
+      "homepage": "https://yetidevworks.com/drydock"
+    },
+    "dsnitch": {
+      "stars": 13,
+      "pushed": "2026-09-04",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-04"
+      }
+    },
+    "dtui": {
+      "stars": 319,
+      "pushed": "2026-10-27"
+    },
+    "dua-cli": {
+      "stars": 6618,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v3.2.0",
+        "date": "2026-12-13"
+      }
+    },
+    "ducker": {
+      "stars": 933,
+      "pushed": "2026-08-03",
+      "release": {
+        "tag": "v0.6.5",
+        "date": "2026-03-21"
+      },
+      "homepage": "https://ducker.soane.io"
+    },
+    "dumo": {
+      "stars": 23,
+      "pushed": "2026-03-31"
+    },
+    "edamame": {
+      "stars": 167,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-12-06"
+      }
+    },
+    "edtui": {
+      "stars": 166,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "v0.11.11",
+        "date": "2026-12-06"
+      }
+    },
+    "egui-ratatui": {
+      "stars": 215,
+      "pushed": "2026-04-16"
+    },
+    "eilmeldung": {
+      "stars": 1102,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "2.0.1",
+        "date": "2026-12-24"
+      }
+    },
+    "eipi-boo": {
+      "stars": 71,
+      "pushed": "2026-09-22",
+      "homepage": "https://eipi.boo"
+    },
+    "ekphos": {
+      "stars": 1082,
+      "pushed": "2026-12-12",
+      "release": {
+        "tag": "v0.70.20",
+        "date": "2026-12-12"
+      },
+      "homepage": "https://ekphos.nostacks.xyz"
+    },
+    "elio": {
+      "stars": 960,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v1.16.0",
+        "date": "2026-12-12"
+      },
+      "homepage": "https://elio-fm.github.io/"
+    },
+    "emeraldian": {
+      "stars": 607,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.10.4",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://emeraldian-tui.github.io"
+    },
+    "emux": {
+      "stars": 27,
+      "pushed": "2026-04-14"
+    },
+    "envx": {
+      "stars": 238,
+      "pushed": "2025-09-19",
+      "release": {
+        "tag": "v0.6.2",
+        "date": "2025-09-19"
+      }
+    },
+    "eprofiler-tui": {
+      "stars": 118,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-11"
+      }
+    },
+    "erldash": {
+      "stars": 176,
+      "pushed": "2026-05-21",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-03-20"
+      }
+    },
+    "etop": {
+      "stars": 147,
+      "pushed": "2026-10-17"
+    },
+    "ex-ratatui": {
+      "stars": 131,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.21.0",
+        "date": "2026-11-16"
+      }
+    },
+    "exabind": {
+      "stars": 293,
+      "pushed": "2026-03-29"
+    },
+    "eye-declare": {
+      "stars": 133,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-08-10"
+      },
+      "homepage": "https://eye-declare.rs"
+    },
+    "faro": {
+      "stars": 59,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.3",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://getfaro.dev"
+    },
+    "fast-resume": {
+      "stars": 200,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v2.17.1",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://stanislas.blog/2026/01/tui-index-search-coding-agent-sessions/"
+    },
+    "fastcards": {
+      "stars": 10,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "2.0.3",
+        "date": "2026-08-26"
+      }
+    },
+    "feather": {
+      "stars": 239,
+      "pushed": "2026-10-30",
+      "homepage": "https://13unk0wn.github.io/Feather/"
+    },
+    "feedr": {
+      "stars": 458,
+      "pushed": "2026-06-11",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-05-15"
+      }
+    },
+    "ff": {
+      "stars": 30,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-11-26"
+      }
+    },
+    "ffdash": {
+      "stars": 148,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-02-18"
+      }
+    },
+    "filessh": {
+      "stars": 241,
+      "pushed": "2026-07-25",
+      "release": {
+        "tag": "v0.4.4",
+        "date": "2026-07-25"
+      }
+    },
+    "fileview": {
+      "stars": 19,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v3.3.0",
+        "date": "2026-12-26"
+      }
+    },
+    "fishtanks": {
+      "stars": 24,
+      "pushed": "2026-11-01",
+      "release": {
+        "tag": "v1.6.2",
+        "date": "2026-10-23"
+      },
+      "homepage": "https://retam.al/fishtanks"
+    },
+    "fitui": {
+      "stars": 142,
+      "pushed": "2026-07-18",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-07-18"
+      }
+    },
+    "flamelens": {
+      "stars": 651,
+      "pushed": "2026-02-24",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-02-24"
+      }
+    },
+    "flawz": {
+      "stars": 624,
+      "pushed": "2026-10-23",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-06-13"
+      }
+    },
+    "flerp": {
+      "stars": 34,
+      "pushed": "2026-11-04"
+    },
+    "flip7": {
+      "stars": 16,
+      "pushed": "2026-04-13"
+    },
+    "flow": {
+      "stars": 170,
+      "pushed": "2026-09-27"
+    },
+    "flowlens": {
+      "stars": 17,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.7.4",
+        "date": "2026-12-28"
+      }
+    },
+    "flowrs": {
+      "stars": 179,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "flowrs-tui-v0.18.10",
+        "date": "2026-12-28"
+      }
+    },
+    "flyline": {
+      "stars": 1462,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-11-16"
+      },
+      "homepage": "https://flyline.sh/"
+    },
+    "focusd": {
+      "stars": 52,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "v0.2.14",
+        "date": "2026-10-11"
+      }
+    },
+    "fontfor": {
+      "stars": 176,
+      "pushed": "2026-07-11",
+      "release": {
+        "tag": "v0.4.3",
+        "date": "2024-05-10"
+      }
+    },
+    "forge-tui": {
+      "stars": 3,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.7.2",
+        "date": "2026-12-15"
+      },
+      "homepage": "https://forge.runs-on.dev/en/"
+    },
+    "forgetop": {
+      "stars": 21,
+      "pushed": "2026-10-15",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-10-15"
+      },
+      "homepage": "https://magna-nz.github.io/forgetop/"
+    },
+    "fractouille": {
+      "stars": 90,
+      "pushed": "2026-03-19",
+      "release": {
+        "tag": "v1.1.0",
+        "date": "2025-12-14"
+      }
+    },
+    "framework-tool-tui": {
+      "stars": 366,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-12-08"
+      }
+    },
+    "franking": {
+      "stars": 3,
+      "pushed": "2026-10-25"
+    },
+    "fresh": {
+      "stars": 9870,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.5.13",
+        "date": "2026-12-18"
+      },
+      "homepage": "https://getfresh.dev/"
+    },
+    "fsel": {
+      "stars": 506,
+      "pushed": "2026-11-14",
+      "release": {
+        "tag": "4.1.0",
+        "date": "2026-11-11"
+      }
+    },
+    "fum": {
+      "stars": 283,
+      "pushed": "2026-07-11",
+      "release": {
+        "tag": "v1.3.1",
+        "date": "2025-03-02"
+      }
+    },
+    "fzf-make": {
+      "stars": 312,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.76.0",
+        "date": "2026-10-22"
+      }
+    },
+    "gameboy": {
+      "stars": 895,
+      "pushed": "2026-10-24",
+      "homepage": "https://raphamorim.io/gameboy"
+    },
+    "gdirect": {
+      "stars": 869,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.13.2",
+        "date": "2026-11-09"
+      },
+      "homepage": "https://mizore.blog/posts/gdirect/"
+    },
+    "gentooplz": {
+      "stars": 12,
+      "pushed": "2026-08-03"
+    },
+    "get-blessed-rs": {
+      "stars": 50,
+      "pushed": "2024-06-29",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2024-06-29"
+      }
+    },
+    "ggsci-ratatui": {
+      "stars": 21,
+      "pushed": "2026-07-31",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-07-31"
+      }
+    },
+    "ghgrab": {
+      "stars": 1654,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v2.3.1",
+        "date": "2026-11-05"
+      },
+      "homepage": "https://ghgrab.readthedocs.io"
+    },
+    "giff": {
+      "stars": 277,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-03-31"
+      }
+    },
+    "gimoji": {
+      "stars": 52,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "2.0.0",
+        "date": "2026-12-21"
+      }
+    },
+    "git-barber": {
+      "stars": 3,
+      "pushed": "2026-11-01",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-09-03"
+      },
+      "homepage": "https://rekurt.github.io/git-barber/"
+    },
+    "git-mq": {
+      "stars": 159,
+      "pushed": "2026-12-27"
+    },
+    "git-plumber": {
+      "stars": 37,
+      "pushed": "2026-08-02",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-08-20"
+      }
+    },
+    "git-time-machine": {
+      "stars": 74,
+      "pushed": "2026-05-31",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-05-20"
+      },
+      "homepage": "https://dinakars777.github.io/git-time-machine/"
+    },
+    "gitlogue": {
+      "stars": 5326,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.12.2",
+        "date": "2026-10-31"
+      }
+    },
+    "gitoui": {
+      "stars": 147,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.5.8",
+        "date": "2026-12-16"
+      },
+      "homepage": "https://gitoui.nayji7.xyz/"
+    },
+    "gitpane": {
+      "stars": 148,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-12-22"
+      }
+    },
+    "gitside": {
+      "stars": 22,
+      "pushed": "2026-10-30",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-30"
+      },
+      "homepage": "https://dev-bhaskar8.github.io/gitside/"
+    },
+    "gitty": {
+      "stars": 19,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://gitty.runs-on.dev"
+    },
+    "gittype": {
+      "stars": 1697,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.10.5",
+        "date": "2026-11-14"
+      }
+    },
+    "gitui": {
+      "stars": 22770,
+      "pushed": "2026-10-06",
+      "release": {
+        "tag": "v0.28.1",
+        "date": "2026-03-24"
+      }
+    },
+    "gitv": {
+      "stars": 116,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "gitv-tui-v0.4.5",
+        "date": "2026-06-28"
+      }
+    },
+    "gitwig": {
+      "stars": 95,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v2.8.3",
+        "date": "2026-11-28"
+      },
+      "homepage": "https://gitwig.dev"
+    },
+    "glab-tui": {
+      "stars": 330,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-12-06"
+      }
+    },
+    "glicol-cli": {
+      "stars": 194,
+      "pushed": "2024-12-09",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2023-03-17"
+      }
+    },
+    "glim": {
+      "stars": 233,
+      "pushed": "2025-10-13",
+      "release": {
+        "tag": "glim-v0.2.1",
+        "date": "2025-07-21"
+      }
+    },
+    "glues": {
+      "stars": 285,
+      "pushed": "2026-06-02",
+      "release": {
+        "tag": "v0.8.1",
+        "date": "2025-09-30"
+      }
+    },
+    "gmsg": {
+      "stars": 14,
+      "pushed": "2026-07-27",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2026-07-27"
+      },
+      "homepage": "https://olorikendrick.github.io/gmsg/"
+    },
+    "gpg-tui": {
+      "stars": 1786,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.11.2",
+        "date": "2026-04-23"
+      },
+      "homepage": "https://blog.orhun.dev/introducing-gpg-tui/"
+    },
+    "gping": {
+      "stars": 12793,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "gping-v1.21.0",
+        "date": "2026-08-31"
+      }
+    },
+    "grafatui": {
+      "stars": 113,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.20",
+        "date": "2026-12-16"
+      },
+      "homepage": "https://fedexist.github.io/grafatui/"
+    },
+    "graph-tui": {
+      "stars": 39,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.23.0",
+        "date": "2026-12-16"
+      }
+    },
+    "grimoire": {
+      "stars": 40,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-12-23"
+      },
+      "homepage": "https://grimoiretui.com"
+    },
+    "gsim-rs": {
+      "stars": 92,
+      "pushed": "2026-09-03"
+    },
+    "gtm": {
+      "stars": 53,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.2.99",
+        "date": "2026-11-27"
+      }
+    },
+    "gwm": {
+      "stars": 158,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-10-26"
+      },
+      "homepage": "https://gwm.kbrdn.dev"
+    },
+    "hacksguard": {
+      "stars": 221,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "0.3",
+        "date": "2026-07-10"
+      }
+    },
+    "hark": {
+      "stars": 1,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.1.11",
+        "date": "2026-12-25"
+      }
+    },
+    "hazelnut": {
+      "stars": 340,
+      "pushed": "2026-12-09",
+      "release": {
+        "tag": "v0.3.2",
+        "date": "2026-11-09"
+      },
+      "homepage": "https://hazelnut.ricardodantas.me/"
+    },
+    "heatsync-tui": {
+      "stars": 9,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.20.26",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://heatsync.org/?ref=gh"
+    },
+    "hedos": {
+      "stars": 57,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v1.6.3",
+        "date": "2026-12-01"
+      },
+      "homepage": "https://hedos.ai"
+    },
+    "heh": {
+      "stars": 506,
+      "pushed": "2026-03-30",
+      "release": {
+        "tag": "v0.6.3",
+        "date": "2026-01-16"
+      }
+    },
+    "helius-finance-tracker": {
+      "stars": 218,
+      "pushed": "2026-10-10",
+      "release": {
+        "tag": "v1.4.4",
+        "date": "2026-10-09"
+      },
+      "homepage": "https://heliusfinance.com"
+    },
+    "herdfold": {
+      "stars": 1,
+      "pushed": "2026-11-30",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-10-08"
+      }
+    },
+    "herdr": {
+      "stars": 56723,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.9.5",
+        "date": "2026-10-14"
+      },
+      "homepage": "https://herdr.dev"
+    },
+    "herdr-board": {
+      "stars": 200,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.19.1",
+        "date": "2026-10-14"
+      }
+    },
+    "herdr-reviewr": {
+      "stars": 1082,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.52.2",
+        "date": "2026-11-15"
+      }
+    },
+    "herdr-sidebar": {
+      "stars": 581,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-11-20"
+      }
+    },
+    "heretek": {
+      "stars": 399,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-08-17"
+      },
+      "homepage": "https://wcampbell0x2a.github.io/heretek/"
+    },
+    "hexhog": {
+      "stars": 280,
+      "pushed": "2026-02-16",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-11-06"
+      }
+    },
+    "hexpatch": {
+      "stars": 339,
+      "pushed": "2026-11-21",
+      "release": {
+        "tag": "v1.13.2",
+        "date": "2026-11-21"
+      },
+      "homepage": "https://etto48.github.io/HexPatch/"
+    },
+    "hncli": {
+      "stars": 51,
+      "pushed": "2026-12-15",
+      "homepage": "https://www.hncli.newstackwhodis.com/"
+    },
+    "hnr": {
+      "stars": 4,
+      "pushed": "2026-05-19"
+    },
+    "hopchat": {
+      "stars": 16,
+      "pushed": "2026-11-11",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-11-03"
+      }
+    },
+    "hostkeep": {
+      "stars": 62,
+      "pushed": "2026-10-31",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-31"
+      }
+    },
+    "hotpath-rs": {
+      "stars": 1953,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.34.0",
+        "date": "2026-12-10"
+      },
+      "homepage": "https://hotpath.rs"
+    },
+    "hud": {
+      "stars": 199,
+      "pushed": "2026-11-10",
+      "release": {
+        "tag": "v0.5.3",
+        "date": "2026-04-20"
+      }
+    },
+    "hustle-tracker": {
+      "stars": 239,
+      "pushed": "2026-03-16",
+      "release": {
+        "tag": "v0.4.20",
+        "date": "2026-03-16"
+      }
+    },
+    "hwatch": {
+      "stars": 1101,
+      "pushed": "2026-08-30",
+      "release": {
+        "tag": "0.4.2",
+        "date": "2026-04-29"
+      }
+    },
+    "hyperrat": {
+      "stars": 116,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "gitv-tui-v0.4.5",
+        "date": "2026-06-28"
+      },
+      "downloads": 16137,
+      "recent_downloads": 7111,
+      "repository": "https://github.com/jayanaxhf/gitv/"
+    },
+    "iamb": {
+      "stars": 1348,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-10-21"
+      },
+      "homepage": "https://iamb.chat"
+    },
+    "ibtop": {
+      "stars": 143,
+      "pushed": "2026-09-03",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2025-12-30"
+      }
+    },
+    "igrep": {
+      "stars": 852,
+      "pushed": "2026-09-09",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2024-09-08"
+      }
+    },
+    "ilmari": {
+      "stars": 17,
+      "pushed": "2026-08-08",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-08-08"
+      }
+    },
+    "image-auditor": {
+      "stars": 45,
+      "pushed": "2026-07-05",
+      "release": {
+        "tag": "v0.2.5",
+        "date": "2026-07-05"
+      }
+    },
+    "impala": {
+      "stars": 2910,
+      "pushed": "2026-12-06",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-08-27"
+      }
+    },
+    "inertia": {
+      "stars": 128,
+      "pushed": "2026-07-19",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-07-07"
+      }
+    },
+    "invocra": {
+      "stars": 16,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-12-26"
+      }
+    },
+    "invoicepilot": {
+      "stars": 44,
+      "pushed": "2026-03-14",
+      "release": {
+        "tag": "v0.1.24",
+        "date": "2026-03-14"
+      }
+    },
+    "iris": {
+      "stars": 6,
+      "pushed": "2026-07-08",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-07"
+      },
+      "homepage": "https://itzenata.github.io/iris-tui/"
+    },
+    "jatatui": {
+      "stars": 291,
+      "pushed": "2026-08-22",
+      "release": {
+        "tag": "v0.31.0",
+        "date": "2026-08-22"
+      }
+    },
+    "jcode": {
+      "stars": 24202,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://jcode.sh"
+    },
+    "jdtui": {
+      "stars": 12,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v1.9.2",
+        "date": "2026-09-13"
+      }
+    },
+    "jellyfin-tui": {
+      "stars": 650,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.6.3",
+        "date": "2026-12-22"
+      }
+    },
+    "jirust": {
+      "stars": 161,
+      "pushed": "2024-05-29",
+      "release": {
+        "tag": "1.2.1",
+        "date": "2024-05-29"
+      }
+    },
+    "jjfx": {
+      "stars": 39,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "v0.56.0",
+        "date": "2026-10-27"
+      }
+    },
+    "jk": {
+      "stars": 18,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "jk-v0.4.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://www.joshka.net/jk/"
+    },
+    "jolt": {
+      "stars": 584,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "1.2.0",
+        "date": "2026-02-09"
+      },
+      "homepage": "https://getjolt.sh/"
+    },
+    "joshuto": {
+      "stars": 3753,
+      "pushed": "2026-10-26"
+    },
+    "jotter": {
+      "stars": 130,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-12-12"
+      },
+      "homepage": "https://samox73.github.io/jotter/"
+    },
+    "journalview": {
+      "stars": 74,
+      "pushed": "2026-05-20",
+      "release": {
+        "tag": "v0.0.43",
+        "date": "2026-05-20"
+      }
+    },
+    "judo": {
+      "stars": 125,
+      "pushed": "2026-02-16"
+    },
+    "jwt-ui": {
+      "stars": 352,
+      "pushed": "2026-05-31",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2024-12-06"
+      },
+      "homepage": "https://jwtui.cli.rs"
+    },
+    "kanash": {
+      "stars": 35,
+      "pushed": "2026-08-03",
+      "release": {
+        "tag": "kanash-v0.1.6",
+        "date": "2026-02-06"
+      },
+      "homepage": "https://kana.rezoleo.fr"
+    },
+    "kanban": {
+      "stars": 204,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.14.1",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://kanban.rs"
+    },
+    "kbt": {
+      "stars": 389,
+      "pushed": "2025-11-26",
+      "release": {
+        "tag": "2.1.0",
+        "date": "2024-01-06"
+      }
+    },
+    "kdash": {
+      "stars": 2568,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v2.1.2",
+        "date": "2026-11-30"
+      },
+      "homepage": "https://kdash-rs.github.io"
+    },
+    "keifu": {
+      "stars": 832,
+      "pushed": "2026-11-20",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-10-12"
+      }
+    },
+    "kernwatch": {
+      "stars": 115,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.5.2",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://www.netwatchlabs.com/labs/kernwatch"
+    },
+    "keybr-tui": {
+      "stars": 27,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-19"
+      },
+      "homepage": "https://y0sif.github.io/keybr-tui/"
+    },
+    "kftui": {
+      "stars": 1583,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.37.0",
+        "date": "2026-12-04"
+      },
+      "homepage": "https://kftray.app/"
+    },
+    "kim-n": {
+      "stars": 74,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "kimun-notes-v0.27.0",
+        "date": "2026-12-15"
+      },
+      "homepage": "https://nico2sh.github.io/kimun/"
+    },
+    "kktypr": {
+      "stars": 4,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-11-28"
+      }
+    },
+    "kmon": {
+      "stars": 2978,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v1.7.1",
+        "date": "2024-12-15"
+      },
+      "homepage": "https://kmon.cli.rs"
+    },
+    "kubectl-watch": {
+      "stars": 63,
+      "pushed": "2023-10-25",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2023-08-17"
+      }
+    },
+    "kubetui": {
+      "stars": 412,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.14.0",
+        "date": "2026-06-05"
+      }
+    },
+    "kudu": {
+      "stars": 223,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-12-20"
+      }
+    },
+    "kwaak": {
+      "stars": 337,
+      "pushed": "2026-01-27",
+      "release": {
+        "tag": "v0.19.0",
+        "date": "2025-08-16"
+      },
+      "homepage": "https://bosun.ai"
+    },
+    "langspan": {
+      "stars": 5,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.76.0",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://langspan.dev"
+    },
+    "late-sh": {
+      "stars": 1568,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.54.20",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://late.sh"
+    },
+    "latuicon": {
+      "stars": 59,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-12-11"
+      }
+    },
+    "lazy-etherscan": {
+      "stars": 151,
+      "pushed": "2025-04-20",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2024-01-25"
+      },
+      "homepage": "https://woxjro.github.io/lazy-etherscan/"
+    },
+    "lazybw": {
+      "stars": 30,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.4.0",
+        "date": "2026-12-13"
+      },
+      "homepage": "https://syscallbrain.github.io/lazybw/"
+    },
+    "lazydiff": {
+      "stars": 169,
+      "pushed": "2026-07-03",
+      "release": {
+        "tag": "v0.1.0-alpha.17",
+        "date": "2026-06-07"
+      }
+    },
+    "lazyide": {
+      "stars": 109,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.6.3",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://tysonlabs.dev"
+    },
+    "lazyjj": {
+      "stars": 1238,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2025-09-10"
+      }
+    },
+    "lazymqtt": {
+      "stars": 16,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-10-22"
+      }
+    },
+    "lazyrsync": {
+      "stars": 1028,
+      "pushed": "2026-10-22",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-22"
+      },
+      "homepage": "https://lazyrsync.westpoint.io/"
+    },
+    "lazyslurm": {
+      "stars": 91,
+      "pushed": "2026-08-09",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-08-09"
+      }
+    },
+    "lazytail": {
+      "stars": 229,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-04-09"
+      }
+    },
+    "leaf": {
+      "stars": 2623,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "1.29.4",
+        "date": "2026-12-17"
+      },
+      "homepage": "https://leaf.rivolink.mg"
+    },
+    "leaves": {
+      "stars": 412,
+      "pushed": "2026-07-28",
+      "release": {
+        "tag": "v0.2.0-cross",
+        "date": "2026-07-15"
+      }
+    },
+    "leetcode-tui": {
+      "stars": 101,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-10-21"
+      }
+    },
+    "lemurs": {
+      "stars": 1372,
+      "pushed": "2026-10-16",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2025-02-22"
+      }
+    },
+    "lifecycler": {
+      "stars": 188,
+      "pushed": "2025-05-22",
+      "release": {
+        "tag": "v0.2.9",
+        "date": "2024-10-16"
+      },
+      "homepage": "https://cxreiff.itch.io/lifecycler"
+    },
+    "limitdeck": {
+      "stars": 10,
+      "pushed": "2026-09-20",
+      "release": {
+        "tag": "v0.1.13",
+        "date": "2026-09-20"
+      }
+    },
+    "linear-tui": {
+      "stars": 0,
+      "pushed": "2026-10-27"
+    },
+    "lingora-tui": {
+      "stars": 36,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.16",
+        "date": "2026-06-27"
+      }
+    },
+    "linutil": {
+      "stars": 5411,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "2026.11.14",
+        "date": "2026-11-14"
+      },
+      "homepage": "https://linutil.christitus.com"
+    },
+    "linux-boot-analyzer": {
+      "stars": 26,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v1.4.1",
+        "date": "2026-12-25"
+      }
+    },
+    "live-ascii": {
+      "stars": 250,
+      "pushed": "2026-10-21"
+    },
+    "livediff": {
+      "stars": 241,
+      "pushed": "2026-11-01",
+      "release": {
+        "tag": "v3.4.0",
+        "date": "2026-09-12"
+      },
+      "homepage": "https://socket7.github.io/Livediff/"
+    },
+    "llm-visuals": {
+      "stars": 254,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-10-24"
+      }
+    },
+    "llmrace": {
+      "stars": 3,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v1.59.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://dfbustosus.github.io/llmrace/"
+    },
+    "llmtrim": {
+      "stars": 283,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.13.9",
+        "date": "2026-11-24"
+      },
+      "homepage": "https://www.npmjs.com/package/@llmtrim/cli"
+    },
+    "lobtui": {
+      "stars": 120,
+      "pushed": "2025-05-16",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2025-05-16"
+      }
+    },
+    "localix-cli": {
+      "stars": 464,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.18.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://localix.ai/cli"
+    },
+    "logss": {
+      "stars": 296,
+      "pushed": "2026-06-08",
+      "release": {
+        "tag": "v0.0.4",
+        "date": "2025-10-15"
+      }
+    },
+    "longbridge-terminal": {
+      "stars": 1094,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.35.1",
+        "date": "2026-12-23"
+      },
+      "homepage": "https://open.longbridge.com/docs/cli"
+    },
+    "lpl": {
+      "stars": 55,
+      "pushed": "2025-04-05"
+    },
+    "lrxed": {
+      "stars": 40,
+      "pushed": "2025-11-02",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2025-07-26"
+      }
+    },
+    "lstr": {
+      "stars": 1559,
+      "pushed": "2026-10-19",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-07-14"
+      }
+    },
+    "lt": {
+      "stars": 86,
+      "pushed": "2026-01-14",
+      "release": {
+        "tag": "v0.0.11",
+        "date": "2025-12-07"
+      }
+    },
+    "lumen": {
+      "stars": 2950,
+      "pushed": "2026-09-17",
+      "release": {
+        "tag": "v2.32.0",
+        "date": "2026-07-16"
+      }
+    },
+    "lumiere": {
+      "stars": 52,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.11",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://lumiere.computer"
+    },
+    "luvus": {
+      "stars": 1037,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://luvus.dev"
+    },
+    "maccel": {
+      "stars": 218,
+      "pushed": "2026-08-02",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-02-17"
+      },
+      "homepage": "https://maccel.org"
+    },
+    "macmon": {
+      "stars": 2295,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.13.0",
+        "date": "2026-12-25"
+      }
+    },
+    "maelstrom": {
+      "stars": 739,
+      "pushed": "2026-09-26",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2025-03-21"
+      },
+      "homepage": "https://maelstrom-software.com/"
+    },
+    "maka": {
+      "stars": 6173,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.3.0-incubating",
+        "date": "2026-12-13"
+      },
+      "homepage": "https://maka.apache.org"
+    },
+    "mal-cli": {
+      "stars": 163,
+      "pushed": "2025-07-17",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2025-06-11"
+      }
+    },
+    "malevich": {
+      "stars": 209,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.25.0",
+        "date": "2026-11-02"
+      },
+      "downloads": 9927,
+      "recent_downloads": 8294,
+      "homepage": "https://shergin.github.io/malevich/",
+      "repository": "https://github.com/shergin/malevich"
+    },
+    "managarr": {
+      "stars": 798,
+      "pushed": "2026-10-14",
+      "release": {
+        "tag": "v0.8.2",
+        "date": "2026-10-14"
+      }
+    },
+    "mandible": {
+      "stars": 237,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.9.3",
+        "date": "2026-12-23"
+      }
+    },
+    "manga-tui": {
+      "stars": 963,
+      "pushed": "2026-11-15",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-11-01"
+      }
+    },
+    "martty": {
+      "stars": 89,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2026-12-21"
+      },
+      "homepage": "https://martty.sh"
+    },
+    "matchmaker": {
+      "stars": 248,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://squirreljetpack.github.io/matchmaker-docs/"
+    },
+    "material": {
+      "stars": 35,
+      "pushed": "2026-08-14",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2024-01-18"
+      }
+    },
+    "matrix-rat": {
+      "stars": 5,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.9.4",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://tergelius.de/matrix-rat/"
+    },
+    "maze-tui": {
+      "stars": 83,
+      "pushed": "2025-10-24"
+    },
+    "md-tui": {
+      "stars": 577,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-12-28"
+      }
+    },
+    "mdfried": {
+      "stars": 567,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.22.8",
+        "date": "2026-10-13"
+      }
+    },
+    "meteo-tui": {
+      "stars": 41,
+      "pushed": "2026-07-21"
+    },
+    "metrocity": {
+      "stars": 78,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-10-03"
+      }
+    },
+    "metropolis": {
+      "stars": 331,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2026-05-17"
+      },
+      "homepage": "https://5c0.github.io/metropolis"
+    },
+    "miditui": {
+      "stars": 24,
+      "pushed": "2026-09-20"
+    },
+    "mindfork": {
+      "stars": 3,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.32.3",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://mindfork.io"
+    },
+    "miniam": {
+      "stars": 5,
+      "pushed": "2026-11-18",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-11-16"
+      },
+      "homepage": "https://wian1977.github.io/miniam/"
+    },
+    "mirador": {
+      "stars": 337,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.26.0",
+        "date": "2026-12-26"
+      }
+    },
+    "mirro-rs": {
+      "stars": 118,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.2.3",
+        "date": "2024-03-02"
+      }
+    },
+    "mitos": {
+      "stars": 711,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://mitos.computer"
+    },
+    "mlbt": {
+      "stars": 170,
+      "pushed": "2026-09-06",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-09-06"
+      },
+      "homepage": "https://mlbt.sh"
+    },
+    "mlxtop": {
+      "stars": 171,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v3.11.0",
+        "date": "2026-12-28"
+      }
+    },
+    "mnyaoo32": {
+      "stars": 35,
+      "pushed": "2025-05-10"
+    },
+    "mobicat": {
+      "stars": 9,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-16"
+      }
+    },
+    "modalkit-ratatui": {
+      "stars": 95,
+      "pushed": "2026-10-19",
+      "downloads": 27056,
+      "recent_downloads": 4510,
+      "repository": "https://github.com/ulyssa/modalkit"
+    },
+    "modder-rs": {
+      "stars": 33,
+      "pushed": "2025-09-20"
+    },
+    "models": {
+      "stars": 527,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.14.1",
+        "date": "2026-08-28"
+      },
+      "homepage": "https://reyamira.github.io/models/"
+    },
+    "molerat": {
+      "stars": 36,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-09"
+      },
+      "homepage": "https://blog.orhun.dev/introducing-molerat/"
+    },
+    "monospace": {
+      "stars": 12,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://andresmoschini.github.io/monospace/"
+    },
+    "mousefood": {
+      "stars": 1359,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "mousefood-v0.5.3",
+        "date": "2026-10-28"
+      },
+      "homepage": "https://ratatui.rs/ecosystem/mousefood/"
+    },
+    "moviebox-tui": {
+      "stars": 3076,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.32",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://mesamirh.github.io/MovieBox-Tui/"
+    },
+    "mqttui": {
+      "stars": 750,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-08-09"
+      }
+    },
+    "mtui": {
+      "stars": 43,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.13.6",
+        "date": "2026-12-21"
+      },
+      "homepage": "https://inowattio.github.io/MTUI/"
+    },
+    "mullvad-tui": {
+      "stars": 83,
+      "pushed": "2026-06-24",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-06-24"
+      }
+    },
+    "music-tui": {
+      "stars": 34,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.1.13",
+        "date": "2026-10-28"
+      }
+    },
+    "mxmon": {
+      "stars": 13,
+      "pushed": "2026-07-25",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-24"
+      },
+      "homepage": "https://mxmon.com"
+    },
+    "mxr": {
+      "stars": 76,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.6.410",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://mxr.sh"
+    },
+    "myx": {
+      "stars": 276,
+      "pushed": "2026-11-30",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-11-14"
+      }
+    },
+    "napwatch": {
+      "stars": 76,
+      "pushed": "2026-07-19"
+    },
+    "neboto": {
+      "stars": 52,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-12-13"
+      },
+      "homepage": "https://neboto.dev"
+    },
+    "nereid": {
+      "stars": 67,
+      "pushed": "2026-07-11",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-07-11"
+      }
+    },
+    "netscanner": {
+      "stars": 1925,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.7.4",
+        "date": "2026-12-01"
+      }
+    },
+    "netwatch": {
+      "stars": 4791,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v1.1.0",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://www.netwatchlabs.com"
+    },
+    "nexus-code": {
+      "stars": 5,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.4.1",
+        "date": "2026-12-15"
+      },
+      "homepage": "https://nexuscode.ca"
+    },
+    "nfd2nfc": {
+      "stars": 194,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v3.0.4",
+        "date": "2026-12-11"
+      }
+    },
+    "nibble": {
+      "stars": 38,
+      "pushed": "2026-05-01"
+    },
+    "nightlight-tui": {
+      "stars": 22,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-11-19"
+      }
+    },
+    "nix-melt": {
+      "stars": 315,
+      "pushed": "2026-09-08",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2024-09-16"
+      },
+      "homepage": "https://discourse.nixos.org/t/27612"
+    },
+    "noble": {
+      "stars": 7,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v1.16.3",
+        "date": "2026-12-22"
+      }
+    },
+    "noctavox": {
+      "stars": 390,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2026-09-16"
+      }
+    },
+    "nordvpn-tui": {
+      "stars": 23,
+      "pushed": "2024-10-08"
+    },
+    "nori": {
+      "stars": 177,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.3.7",
+        "date": "2026-12-20"
+      },
+      "homepage": "https://nori.fm"
+    },
+    "norte": {
+      "stars": 9,
+      "pushed": "2026-12-28",
+      "homepage": "https://getnorte.dev"
+    },
+    "nostui": {
+      "stars": 72,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2025-12-03"
+      }
+    },
+    "nothing-less": {
+      "stars": 288,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "2.2.0",
+        "date": "2026-12-22"
+      },
+      "homepage": "https://mpryor.github.io/nothing-less/"
+    },
+    "notion": {
+      "stars": 0,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.8.3",
+        "date": "2026-12-22"
+      },
+      "homepage": "https://bitefoundry.dev/#app-notion"
+    },
+    "nucleo-picker": {
+      "stars": 38,
+      "pushed": "2026-11-23",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-11-25"
+      }
+    },
+    "numr": {
+      "stars": 324,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.12.0",
+        "date": "2026-12-27"
+      }
+    },
+    "nviwatch": {
+      "stars": 244,
+      "pushed": "2026-08-06",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-08-06"
+      }
+    },
+    "nyaa": {
+      "stars": 721,
+      "pushed": "2026-02-28",
+      "release": {
+        "tag": "v0.9.1",
+        "date": "2024-06-30"
+      }
+    },
+    "o": {
+      "stars": 55,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "0.3.8",
+        "date": "2026-11-03"
+      }
+    },
+    "oak-keyring": {
+      "stars": 239,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.8.0-preview.3",
+        "date": "2026-07-17"
+      },
+      "homepage": "https://openkeyring.com/"
+    },
+    "oatmeal": {
+      "stars": 772,
+      "pushed": "2024-06-01",
+      "release": {
+        "tag": "v0.13.0",
+        "date": "2024-03-16"
+      },
+      "homepage": "https://dustinblackman.com/posts/oatmeal/"
+    },
+    "oeis-tui": {
+      "stars": 93,
+      "pushed": "2026-02-03",
+      "release": {
+        "tag": "1.0.0",
+        "date": "2025-11-29"
+      }
+    },
+    "oha": {
+      "stars": 10838,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v1.17.0",
+        "date": "2026-11-14"
+      }
+    },
+    "omaro": {
+      "stars": 21,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.1.6",
+        "date": "2025-11-12"
+      }
+    },
+    "omnidiff": {
+      "stars": 1650,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-12-17"
+      },
+      "homepage": "https://ivankovic.github.io/omnidiff/showcase/"
+    },
+    "omnyssh": {
+      "stars": 1382,
+      "pushed": "2026-10-09",
+      "release": {
+        "tag": "v1.1.5",
+        "date": "2026-10-09"
+      }
+    },
+    "omp-manager": {
+      "stars": 78,
+      "pushed": "2026-10-07",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-03-03"
+      }
+    },
+    "oosc-rs": {
+      "stars": 26,
+      "pushed": "2024-03-04"
+    },
+    "opaline": {
+      "stars": 97,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-12-23"
+      },
+      "downloads": 56672,
+      "recent_downloads": 34422,
+      "homepage": "https://hyperb1iss.github.io/opaline",
+      "repository": "https://github.com/hyperb1iss/opaline"
+    },
+    "open-max": {
+      "stars": 7,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v2026.12.25",
+        "date": "2026-12-08"
+      },
+      "homepage": "https://useopenmax.dev"
+    },
+    "openapi-tui": {
+      "stars": 1381,
+      "pushed": "2026-05-14",
+      "release": {
+        "tag": "0.10.2",
+        "date": "2025-03-07"
+      }
+    },
+    "openbitfun": {
+      "stars": 5159,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v2.0.0-preview.2",
+        "date": "2026-12-26"
+      }
+    },
+    "opencode-stats": {
+      "stars": 82,
+      "pushed": "2026-08-04",
+      "release": {
+        "tag": "v1.4.2",
+        "date": "2026-06-02"
+      }
+    },
+    "opencrabs": {
+      "stars": 1070,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://opencrabs.com"
+    },
+    "orbit-cli": {
+      "stars": 0,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-18"
+      }
+    },
+    "orbit-tui": {
+      "stars": 96,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.11.17",
+        "date": "2026-10-17"
+      },
+      "homepage": "https://orbit-tui.vercel.app/"
+    },
+    "oryx": {
+      "stars": 2631,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-02-04"
+      }
+    },
+    "oscilla": {
+      "stars": 3,
+      "pushed": "2026-10-07",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-19"
+      }
+    },
+    "ostt": {
+      "stars": 323,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v0.0.40",
+        "date": "2026-12-08"
+      },
+      "homepage": "https://ostt.ai"
+    },
+    "otree": {
+      "stars": 528,
+      "pushed": "2026-11-02",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-07-07"
+      }
+    },
+    "outlook": {
+      "stars": 0,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.9.3",
+        "date": "2026-12-22"
+      },
+      "homepage": "https://bitefoundry.dev/#app-outlook"
+    },
+    "oxker": {
+      "stars": 2112,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.14.0",
+        "date": "2026-12-13"
+      }
+    },
+    "oxysol": {
+      "stars": 9,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.8.164",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://beoarcha.github.io/oXyFlow.Solitaire/"
+    },
+    "oyo": {
+      "stars": 372,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.73",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://oyo.victorare.mu"
+    },
+    "oyui": {
+      "stars": 183,
+      "pushed": "2026-11-23",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-06-19"
+      }
+    },
+    "p2pmux": {
+      "stars": 78,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v0.1.17",
+        "date": "2026-09-18"
+      },
+      "homepage": "https://p2pmux.com"
+    },
+    "pacman-utils": {
+      "stars": 16,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v2.4.0",
+        "date": "2026-12-23"
+      }
+    },
+    "pacsea": {
+      "stars": 309,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.8.3",
+        "date": "2026-12-05"
+      },
+      "homepage": "https://pac.firstpick.dev/"
+    },
+    "papr": {
+      "stars": 236,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-12-16"
+      },
+      "homepage": "https://saqlain-afroz.vercel.app/about"
+    },
+    "partly-claudy": {
+      "stars": 14,
+      "pushed": "2026-04-28"
+    },
+    "parui": {
+      "stars": 217,
+      "pushed": "2026-10-21",
+      "release": {
+        "tag": "1.0.18",
+        "date": "2024-04-28"
+      }
+    },
+    "passepartui": {
+      "stars": 131,
+      "pushed": "2025-05-07",
+      "release": {
+        "tag": "v0.1.7",
+        "date": "2025-01-16"
+      }
+    },
+    "patent": {
+      "stars": 572,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-26"
+      }
+    },
+    "perch": {
+      "stars": 109,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-09"
+      },
+      "homepage": "https://perch.ricardodantas.me/"
+    },
+    "petiglyph": {
+      "stars": 207,
+      "pushed": "2026-06-10",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-06-09"
+      }
+    },
+    "pgmon": {
+      "stars": 14,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "0.8.2",
+        "date": "2026-12-05"
+      }
+    },
+    "pgterm": {
+      "stars": 375,
+      "pushed": "2026-10-03",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-03"
+      },
+      "homepage": "https://pgterm.dev"
+    },
+    "phone-os": {
+      "stars": 47,
+      "pushed": "2025-09-06"
+    },
+    "pik": {
+      "stars": 595,
+      "pushed": "2026-09-22",
+      "release": {
+        "tag": "1.0.1",
+        "date": "2026-08-07"
+      }
+    },
+    "pikpaktui": {
+      "stars": 142,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.0.72",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://app.snaix.homes/pikpaktui/"
+    },
+    "pipr": {
+      "stars": 553,
+      "pushed": "2026-05-21",
+      "release": {
+        "tag": "v0.0.16",
+        "date": "2021-11-06"
+      }
+    },
+    "pixtuoid": {
+      "stars": 639,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.24.0",
+        "date": "2026-12-15"
+      },
+      "homepage": "https://pixtuoid.dev"
+    },
+    "planner123": {
+      "stars": 24,
+      "pushed": "2026-12-22"
+    },
+    "plannotator-tui": {
+      "stars": 347,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.26.0",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://plannotator.ai"
+    },
+    "plastic": {
+      "stars": 589,
+      "pushed": "2026-03-09",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2025-11-26"
+      }
+    },
+    "ploke": {
+      "stars": 96,
+      "pushed": "2026-12-28",
+      "homepage": "https://ploke.dev/"
+    },
+    "plotters-ratatui-backend": {
+      "stars": 11,
+      "pushed": "2025-04-05"
+    },
+    "plurimus": {
+      "stars": 1,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-17"
+      }
+    },
+    "pokeductor": {
+      "stars": 138,
+      "pushed": "2026-11-10",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-10-27"
+      }
+    },
+    "poketex": {
+      "stars": 220,
+      "pushed": "2026-09-21",
+      "release": {
+        "tag": "v1.17.0",
+        "date": "2026-05-05"
+      }
+    },
+    "pomodoro-time-chamber": {
+      "stars": 15,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v1.5.0",
+        "date": "2026-10-11"
+      }
+    },
+    "portfolio-rs": {
+      "stars": 97,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.12.1",
+        "date": "2026-12-26"
+      }
+    },
+    "pova": {
+      "stars": 12,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.7.0",
+        "date": "2026-12-23"
+      }
+    },
+    "private-poker": {
+      "stars": 108,
+      "pushed": "2026-07-13"
+    },
+    "procnetmon": {
+      "stars": 2,
+      "pushed": "2026-11-02"
+    },
+    "prodash": {
+      "stars": 403,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v31.0.1",
+        "date": "2026-10-01"
+      },
+      "downloads": 74000005,
+      "recent_downloads": 17418233,
+      "repository": "https://github.com/GitoxideLabs/prodash"
+    },
+    "profile-bee": {
+      "stars": 74,
+      "pushed": "2026-09-09",
+      "release": {
+        "tag": "v0.3.25",
+        "date": "2026-09-09"
+      }
+    },
+    "projclean": {
+      "stars": 164,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-12-19"
+      }
+    },
+    "proqi": {
+      "stars": 47,
+      "pushed": "2026-10-25",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-10-25"
+      },
+      "homepage": "https://oborchers.github.io/proqi/"
+    },
+    "proteinview": {
+      "stars": 345,
+      "pushed": "2026-07-30",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-03-14"
+      }
+    },
+    "proxelar": {
+      "stars": 1135,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-12-04"
+      },
+      "homepage": "https://proxelar.micheletti.io"
+    },
+    "proxy-scraper-checker": {
+      "stars": 1420,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "build-4564",
+        "date": "2026-12-28"
+      }
+    },
+    "prt": {
+      "stars": 16,
+      "pushed": "2026-10-24",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-10-24"
+      },
+      "homepage": "https://rekurt.github.io/prt/"
+    },
+    "pstop": {
+      "stars": 289,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v0.5.5",
+        "date": "2026-11-07"
+      }
+    },
+    "purple": {
+      "stars": 830,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v4.4.1",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://getpurple.sh"
+    },
+    "pyratatui": {
+      "stars": 176,
+      "pushed": "2026-09-18",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-09-17"
+      },
+      "homepage": "https://pypi.org/project/pyratatui/"
+    },
+    "qmassa": {
+      "stars": 113,
+      "pushed": "2026-12-21"
+    },
+    "qobine": {
+      "stars": 295,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v2026-12-03",
+        "date": "2026-12-03"
+      }
+    },
+    "quick-note": {
+      "stars": 11,
+      "pushed": "2026-11-18"
+    },
+    "quinjet": {
+      "stars": 341,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.0.103",
+        "date": "2026-12-17"
+      },
+      "homepage": "https://quinjet.pulkit.page"
+    },
+    "quokka": {
+      "stars": 113,
+      "pushed": "2026-07-27",
+      "release": {
+        "tag": "v0.2.7",
+        "date": "2026-06-03"
+      }
+    },
+    "raclettui": {
+      "stars": 46,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.5.5",
+        "date": "2026-12-08"
+      }
+    },
+    "rada": {
+      "stars": 18,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v0.6.1",
+        "date": "2026-11-05"
+      }
+    },
+    "raijin": {
+      "stars": 179,
+      "pushed": "2026-10-04"
+    },
+    "rail": {
+      "stars": 146,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-12-28"
+      }
+    },
+    "rainfrog": {
+      "stars": 5455,
+      "pushed": "2026-12-01",
+      "release": {
+        "tag": "v0.4.7",
+        "date": "2026-11-11"
+      }
+    },
+    "rat-commander": {
+      "stars": 169,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v1.10.3",
+        "date": "2026-12-20"
+      },
+      "homepage": "https://rat-commander.com"
+    },
+    "rat-salsa": {
+      "stars": 67,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "r2.0.0",
+        "date": "2025-10-24"
+      }
+    },
+    "rat-widget": {
+      "stars": 67,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "r2.0.0",
+        "date": "2025-10-24"
+      },
+      "downloads": 53812,
+      "recent_downloads": 7273,
+      "repository": "https://github.com/thscharler/rat-salsa"
+    },
+    "rataflow": {
+      "stars": 219,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "rataflow-v0.2.0",
+        "date": "2026-11-30"
+      },
+      "downloads": 69018,
+      "recent_downloads": 52014,
+      "homepage": "https://rataflow.furkankly.dev",
+      "repository": "https://github.com/furkankly/rataflow"
+    },
+    "ratagrid": {
+      "stars": 8,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2026-11-11"
+      },
+      "downloads": 394,
+      "recent_downloads": 394,
+      "homepage": "https://kahwee.github.io/ratagrid/",
+      "repository": "https://github.com/kahwee/ratagrid"
+    },
+    "ratatuefi": {
+      "stars": 168,
+      "pushed": "2026-12-03"
+    },
+    "ratatui-3d": {
+      "stars": 27,
+      "pushed": "2026-10-17",
+      "downloads": 954,
+      "recent_downloads": 302,
+      "repository": "https://github.com/limlabs/ratatui-3d"
+    },
+    "ratatui-binary-data-widget": {
+      "stars": 18,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-08-03"
+      }
+    },
+    "ratatui-braille-bar": {
+      "stars": 59,
+      "pushed": "2026-05-11",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-05-11"
+      },
+      "downloads": 1473,
+      "recent_downloads": 368,
+      "repository": "https://github.com/penso/ratatui-braille-bar"
+    },
+    "ratatui-cheese": {
+      "stars": 79,
+      "pushed": "2026-04-28",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-04-28"
+      },
+      "downloads": 38951,
+      "recent_downloads": 30207,
+      "repository": "https://github.com/shashanktomar/ratatui-cheese"
+    },
+    "ratatui-code-editor": {
+      "stars": 123,
+      "pushed": "2026-07-07"
+    },
+    "ratatui-comfy-tabs": {
+      "downloads": 1073,
+      "recent_downloads": 264,
+      "homepage": "https://gitlab.com/comfyhome/crates/ratatui-comfy-tabs",
+      "repository": "https://gitlab.com/comfyhome/crates/ratatui-comfy-tabs"
+    },
+    "ratatui-comfy-toaster": {
+      "downloads": 1808,
+      "recent_downloads": 801,
+      "homepage": "https://gitlab.com/comfyhome/crates/ratatui-comfy-toaster",
+      "repository": "https://gitlab.com/comfyhome/crates/ratatui-comfy-toaster"
+    },
+    "ratatui-cs": {
+      "stars": 17,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.3.3",
+        "date": "2025-09-18"
+      }
+    },
+    "ratatui-explorer": {
+      "stars": 97,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-03-06"
+      }
+    },
+    "ratatui-ffi": {
+      "stars": 57,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2025-09-18"
+      }
+    },
+    "ratatui-form": {
+      "stars": 21,
+      "pushed": "2026-04-13"
+    },
+    "ratatui-fretboard": {
+      "stars": 541,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-12-18"
+      },
+      "downloads": 1245,
+      "recent_downloads": 75,
+      "homepage": "https://orhun.dev/tuitar/",
+      "repository": "https://github.com/orhun/tuitar"
+    },
+    "ratatui-garnish": {
+      "stars": 50,
+      "pushed": "2025-10-14",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-10-14"
+      }
+    },
+    "ratatui-go": {
+      "stars": 4,
+      "pushed": "2025-09-12",
+      "release": {
+        "tag": "v0.1.3",
+        "date": "2025-09-12"
+      }
+    },
+    "ratatui-hypertile": {
+      "stars": 318,
+      "pushed": "2026-10-01",
+      "release": {
+        "tag": "v0.4.2",
+        "date": "2026-10-01"
+      }
+    },
+    "ratatui-image": {
+      "stars": 436,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v13.0.0-rc.4",
+        "date": "2026-12-25"
+      },
+      "downloads": 2120202,
+      "recent_downloads": 1177598,
+      "repository": "https://github.com/ratatui/ratatui-image"
+    },
+    "ratatui-input-manager": {
+      "downloads": 459,
+      "recent_downloads": 104
+    },
+    "ratatui-interact": {
+      "stars": 47,
+      "pushed": "2026-11-21",
+      "release": {
+        "tag": "v0.5.4",
+        "date": "2026-11-04"
+      }
+    },
+    "ratatui-kit": {
+      "stars": 61,
+      "pushed": "2026-10-11",
+      "release": {
+        "tag": "ratatui-kit-v0.12.0",
+        "date": "2026-10-11"
+      },
+      "homepage": "https://yexiyue.github.io/ratatui-kit/"
+    },
+    "ratatui-markdown": {
+      "stars": 53,
+      "pushed": "2026-12-26"
+    },
+    "ratatui-minecraft": {
+      "stars": 16,
+      "pushed": "2025-06-24"
+    },
+    "ratatui-py": {
+      "stars": 21,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2025-09-09"
+      }
+    },
+    "ratatui-splash-screen": {
+      "stars": 162,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-02-25"
+      }
+    },
+    "ratatui-stacked-bar": {
+      "stars": 9,
+      "pushed": "2026-04-07"
+    },
+    "ratatui-textarea": {
+      "stars": 102,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "ratatui-textarea-v0.9.5",
+        "date": "2026-11-28"
+      },
+      "downloads": 1897165,
+      "recent_downloads": 1200916,
+      "repository": "https://github.com/ratatui/ratatui-textarea"
+    },
+    "ratatui-toaster": {
+      "stars": 116,
+      "pushed": "2026-09-24",
+      "release": {
+        "tag": "gitv-tui-v0.4.5",
+        "date": "2026-06-28"
+      },
+      "downloads": 13511,
+      "recent_downloads": 3539,
+      "repository": "https://github.com/jayanaxhf/gitv/"
+    },
+    "ratatui-tournament": {
+      "stars": 4,
+      "pushed": "2026-09-07"
+    },
+    "ratatui-ts": {
+      "stars": 14,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.1.15",
+        "date": "2025-09-15"
+      }
+    },
+    "ratatui-uefi": {
+      "stars": 105,
+      "pushed": "2026-08-31"
+    },
+    "ratatui-wasm": {
+      "stars": 14,
+      "pushed": "2026-10-12"
+    },
+    "ratatui-wgpu": {
+      "stars": 136,
+      "pushed": "2026-10-31"
+    },
+    "ratatui-widgettable": {
+      "stars": 6,
+      "pushed": "2026-09-27",
+      "downloads": 250,
+      "recent_downloads": 221,
+      "repository": "https://github.com/gold-silver-copper/ratatui-widgettable"
+    },
+    "ratatui-wireframe": {
+      "stars": 181,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-08"
+      },
+      "downloads": 970,
+      "recent_downloads": 449,
+      "repository": "https://github.com/Vaishnav-Sabari-Girish/ComChan"
+    },
+    "ratclone": {
+      "stars": 44,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-12-01"
+      },
+      "homepage": "https://syscallbrain.github.io/ratclone/"
+    },
+    "ratcn": {
+      "stars": 190,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-12"
+      },
+      "downloads": 13041,
+      "recent_downloads": 12952,
+      "homepage": "https://ratcn.com",
+      "repository": "https://github.com/kristoferlund/ratcn"
+    },
+    "ratifact": {
+      "stars": 91,
+      "pushed": "2026-09-21",
+      "release": {
+        "tag": "v0.1.16",
+        "date": "2026-09-21"
+      }
+    },
+    "ratiform": {
+      "stars": 10,
+      "pushed": "2026-10-11",
+      "downloads": 888,
+      "recent_downloads": 681,
+      "repository": "https://github.com/marc0x71/ratiform"
+    },
+    "ratscad": {
+      "stars": 121,
+      "pushed": "2026-05-19"
+    },
+    "ratslate": {
+      "stars": 11,
+      "pushed": "2026-10-12",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-12"
+      }
+    },
+    "ratspace": {
+      "stars": 350,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://ratspace.io/"
+    },
+    "ratty": {
+      "stars": 3365,
+      "pushed": "2026-10-31",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-10-11"
+      },
+      "homepage": "https://ratty-term.org/"
+    },
+    "ratune": {
+      "stars": 105,
+      "pushed": "2026-11-22",
+      "release": {
+        "tag": "v0.17.1",
+        "date": "2026-11-22"
+      }
+    },
+    "ratzilla": {
+      "stars": 1494,
+      "pushed": "2026-10-23",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2026-06-08"
+      },
+      "homepage": "https://ratatui.github.io/ratzilla/demo/"
+    },
+    "raven-riscv": {
+      "stars": 115,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v1.30.0",
+        "date": "2026-11-09"
+      },
+      "homepage": "https://gaok1.github.io/Raven-RiscV"
+    },
+    "raygun": {
+      "stars": 1,
+      "pushed": "2026-10-16",
+      "release": {
+        "tag": "1.0.5",
+        "date": "2025-10-16"
+      },
+      "homepage": "https://yetidevworks.com/raygun"
+    },
+    "raymon": {
+      "stars": 18,
+      "pushed": "2026-07-01",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-06-28"
+      }
+    },
+    "rdmatop": {
+      "stars": 134,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.1.34",
+        "date": "2026-12-10"
+      }
+    },
+    "rdn": {
+      "stars": 82,
+      "pushed": "2026-03-17"
+    },
+    "readio": {
+      "stars": 14,
+      "pushed": "2026-09-23",
+      "release": {
+        "tag": "tui-v0.1.0",
+        "date": "2026-07-27"
+      }
+    },
+    "rebels-in-the-sky": {
+      "stars": 777,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v1.9.0",
+        "date": "2026-12-11"
+      }
+    },
+    "red-table": {
+      "stars": 16,
+      "pushed": "2026-12-23",
+      "homepage": "https://www.schukai.com/"
+    },
+    "redis-rover": {
+      "stars": 11,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-12-10"
+      }
+    },
+    "reformed-agent": {
+      "stars": 1154,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.25.10",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://duguid.com.au/reformed-agent"
+    },
+    "regect": {
+      "stars": 98,
+      "pushed": "2026-08-15",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2026-02-28"
+      }
+    },
+    "regexplain": {
+      "stars": 104,
+      "pushed": "2026-11-19",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-11-19"
+      }
+    },
+    "repeater": {
+      "stars": 445,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.1.10",
+        "date": "2026-05-07"
+      },
+      "homepage": "https://shaankhosla.github.io/repeater/"
+    },
+    "repgrep": {
+      "stars": 553,
+      "pushed": "2026-09-02",
+      "release": {
+        "tag": "0.17.1",
+        "date": "2026-09-02"
+      }
+    },
+    "respire": {
+      "stars": 12,
+      "pushed": "2026-06-22"
+    },
+    "revw": {
+      "stars": 17,
+      "pushed": "2026-04-04",
+      "release": {
+        "tag": "v0.2.9",
+        "date": "2026-01-07"
+      }
+    },
+    "rex": {
+      "stars": 68,
+      "pushed": "2026-10-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-28"
+      }
+    },
+    "rgx": {
+      "stars": 263,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.14.6",
+        "date": "2026-12-22"
+      }
+    },
+    "rigtop": {
+      "stars": 75,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.41.0",
+        "date": "2026-12-27"
+      }
+    },
+    "rip": {
+      "stars": 527,
+      "pushed": "2026-02-03",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-02-03"
+      }
+    },
+    "risso": {
+      "stars": 493,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.6.9",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://rissoagent.dev/"
+    },
+    "rivet-git": {
+      "stars": 2,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-11-25"
+      }
+    },
+    "rlt": {
+      "stars": 233,
+      "pushed": "2026-09-05",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-01-26"
+      },
+      "downloads": 621965,
+      "recent_downloads": 59729,
+      "repository": "https://github.com/wfxr/rlt"
+    },
+    "rmpc": {
+      "stars": 3625,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.12.0",
+        "date": "2026-12-06"
+      },
+      "homepage": "https://rmpc.mierak.dev"
+    },
+    "rmux": {
+      "stars": 2739,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-01"
+      },
+      "homepage": "https://rmux.io"
+    },
+    "roon-tui": {
+      "stars": 63,
+      "pushed": "2024-08-30",
+      "release": {
+        "tag": "0.3.2",
+        "date": "2024-08-30"
+      }
+    },
+    "rootle": {
+      "stars": 5,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-11-12"
+      },
+      "homepage": "https://rootle.dev"
+    },
+    "rotomdex": {
+      "stars": 57,
+      "pushed": "2026-09-25",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-16"
+      },
+      "homepage": "https://zdragg.github.io/rotomdex/"
+    },
+    "rs-pug": {
+      "stars": 85,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v2.3.0",
+        "date": "2026-12-20"
+      },
+      "homepage": "https://justroccat.github.io/rs-pug-site/"
+    },
+    "rsfrac": {
+      "stars": 21,
+      "pushed": "2026-04-23",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2025-03-23"
+      },
+      "homepage": "http://rsfrac.skwal.net/"
+    },
+    "rsstig": {
+      "stars": 8,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "0.2.4",
+        "date": "2026-12-04"
+      }
+    },
+    "rtg": {
+      "stars": 36,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://rozov1.xyz/projects/rtg/"
+    },
+    "rucola": {
+      "stars": 554,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.10.0",
+        "date": "2026-06-24"
+      }
+    },
+    "runline": {
+      "stars": 8,
+      "pushed": "2026-10-12",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-10-12"
+      }
+    },
+    "runyte": {
+      "stars": 141,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-19"
+      },
+      "homepage": "https://runyte.com"
+    },
+    "rura": {
+      "stars": 348,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "v1.14.0",
+        "date": "2026-11-07"
+      }
+    },
+    "russ": {
+      "stars": 269,
+      "pushed": "2025-10-03"
+    },
+    "rust-commander": {
+      "stars": 36,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://hbbio.org/projects/rc"
+    },
+    "rust-kanban": {
+      "stars": 272,
+      "pushed": "2025-02-13"
+    },
+    "rustfm": {
+      "stars": 4,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-08"
+      }
+    },
+    "rustlens": {
+      "stars": 155,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-12-22"
+      }
+    },
+    "rustmission": {
+      "stars": 66,
+      "pushed": "2026-03-26",
+      "release": {
+        "tag": "v0.5.1",
+        "date": "2025-01-02"
+      }
+    },
+    "rustnet": {
+      "stars": 5999,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.8.0",
+        "date": "2026-11-30"
+      }
+    },
+    "rustubble": {
+      "stars": 274,
+      "pushed": "2025-10-01",
+      "release": {
+        "tag": "0.1.3",
+        "date": "2024-05-07"
+      },
+      "downloads": 7927,
+      "recent_downloads": 57,
+      "repository": "https://github.com/warpy-ai/rustubble"
+    },
+    "rustune": {
+      "stars": 41,
+      "pushed": "2026-11-07",
+      "release": {
+        "tag": "v0.3.8",
+        "date": "2026-11-07"
+      },
+      "homepage": "https://rustune.dzulfikar.com"
+    },
+    "rusty-krab-manager": {
+      "stars": 324,
+      "pushed": "2026-08-30",
+      "release": {
+        "tag": "v2",
+        "date": "2026-07-07"
+      }
+    },
+    "rusty-pipes": {
+      "stars": 99,
+      "pushed": "2026-09-15",
+      "release": {
+        "tag": "v1.6.13",
+        "date": "2026-04-29"
+      },
+      "homepage": "https://rusty-pipes.com"
+    },
+    "rvirc": {
+      "stars": 24,
+      "pushed": "2026-12-15",
+      "homepage": "https://karazajac.github.io/rvIRC/"
+    },
+    "rwx": {
+      "stars": 212,
+      "pushed": "2026-07-24",
+      "release": {
+        "tag": "v1.0.6",
+        "date": "2026-07-24"
+      }
+    },
+    "sabiql": {
+      "stars": 332,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v3.4.0",
+        "date": "2026-12-12"
+      }
+    },
+    "sakanacode": {
+      "stars": 353,
+      "pushed": "2026-12-28",
+      "homepage": "https://sakana.ai/code"
+    },
+    "salti": {
+      "stars": 79,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "salti-0.10.0",
+        "date": "2026-10-29"
+      }
+    },
+    "sauva": {
+      "stars": 114,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-12-13"
+      },
+      "homepage": "https://lusingander.github.io/sauva/"
+    },
+    "savras": {
+      "stars": 4,
+      "pushed": "2026-10-06",
+      "release": {
+        "tag": "v0.1.11",
+        "date": "2026-09-27"
+      }
+    },
+    "sbom-tools": {
+      "stars": 279,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-12-23"
+      },
+      "homepage": "https://sbom.tools"
+    },
+    "sc-cli": {
+      "stars": 1,
+      "pushed": "2026-01-08",
+      "release": {
+        "tag": "0.3.2",
+        "date": "2026-01-08"
+      }
+    },
+    "schemaui": {
+      "stars": 105,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "schemaui-cli-v0.11.0",
+        "date": "2026-12-01"
+      },
+      "homepage": "https://yuniqueunic.github.io/schemaui/"
+    },
+    "scm-record": {
+      "stars": 117,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.10.1",
+        "date": "2026-01-22"
+      },
+      "downloads": 845186,
+      "recent_downloads": 168372,
+      "repository": "https://github.com/arxanas/scm-record"
+    },
+    "scooter": {
+      "stars": 1317,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-22"
+      }
+    },
+    "scope-tui": {
+      "stars": 784,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2026-02-20"
+      }
+    },
+    "scribe": {
+      "stars": 28,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-28"
+      }
+    },
+    "scriptor": {
+      "stars": 63,
+      "pushed": "2026-05-14",
+      "release": {
+        "tag": "v1.1.0",
+        "date": "2026-05-14"
+      }
+    },
+    "sdrtop": {
+      "stars": 452,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.8.5",
+        "date": "2026-12-22"
+      }
+    },
+    "see": {
+      "stars": 95,
+      "pushed": "2026-04-30",
+      "release": {
+        "tag": "0.1.7",
+        "date": "2026-04-30"
+      }
+    },
+    "sensor-vision": {
+      "stars": 9,
+      "pushed": "2025-04-26"
+    },
+    "seqsizzle": {
+      "stars": 27,
+      "pushed": "2026-10-01",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-09-29"
+      }
+    },
+    "seqtui": {
+      "stars": 48,
+      "pushed": "2026-03-10",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-01-14"
+      }
+    },
+    "serenit": {
+      "stars": 49,
+      "pushed": "2025-11-20"
+    },
+    "serie": {
+      "stars": 2249,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.11.3",
+        "date": "2026-12-15"
+      },
+      "homepage": "https://lusingander.github.io/serie/"
+    },
+    "serpl": {
+      "stars": 867,
+      "pushed": "2026-10-10",
+      "release": {
+        "tag": "0.3.11",
+        "date": "2026-10-10"
+      }
+    },
+    "setrixtui": {
+      "stars": 156,
+      "pushed": "2026-03-13",
+      "release": {
+        "tag": "0.4.1",
+        "date": "2026-02-26"
+      }
+    },
+    "settings-tui": {
+      "stars": 15,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.23",
+        "date": "2026-10-26"
+      },
+      "homepage": "https://settings-tui.vercel.app/"
+    },
+    "sgram-tui": {
+      "stars": 9,
+      "pushed": "2026-08-16",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-08-16"
+      }
+    },
+    "shai": {
+      "stars": 641,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2026-10-09"
+      }
+    },
+    "sharad-ratatui": {
+      "stars": 67,
+      "pushed": "2025-07-06",
+      "release": {
+        "tag": "0.2.9",
+        "date": "2025-05-26"
+      }
+    },
+    "sheetsui": {
+      "stars": 252,
+      "pushed": "2026-12-08"
+    },
+    "shiki": {
+      "stars": 346,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.11.2",
+        "date": "2026-12-16"
+      },
+      "homepage": "https://shiki.sazardev.stream/"
+    },
+    "shoin": {
+      "stars": 105,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.2.7",
+        "date": "2026-12-23"
+      }
+    },
+    "siggy": {
+      "stars": 205,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v1.18.0",
+        "date": "2026-12-21"
+      },
+      "homepage": "http://siggy.chat"
+    },
+    "sigye": {
+      "stars": 141,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-11-17"
+      }
+    },
+    "skim": {
+      "stars": 7054,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v5.9.0",
+        "date": "2026-10-27"
+      }
+    },
+    "slumber": {
+      "stars": 1246,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v5.4.4",
+        "date": "2026-10-27"
+      },
+      "homepage": "https://slumber.lucaspickering.me/"
+    },
+    "slurmer": {
+      "stars": 109,
+      "pushed": "2026-11-25",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2025-07-26"
+      }
+    },
+    "smyx": {
+      "stars": 17,
+      "pushed": "2026-08-02",
+      "release": {
+        "tag": "v0.2.7",
+        "date": "2026-07-28"
+      }
+    },
+    "snake": {
+      "stars": 44,
+      "pushed": "2025-03-16",
+      "release": {
+        "tag": "v0.1",
+        "date": "2024-06-12"
+      }
+    },
+    "snipt": {
+      "stars": 150,
+      "pushed": "2026-04-02",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-05-08"
+      }
+    },
+    "socktop": {
+      "stars": 201,
+      "pushed": "2026-11-12",
+      "release": {
+        "tag": "v1.60.2",
+        "date": "2026-08-24"
+      },
+      "homepage": "https://socktop.io"
+    },
+    "sofka": {
+      "stars": 2096,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.44.1",
+        "date": "2026-12-09"
+      },
+      "homepage": "https://sofka.rs"
+    },
+    "soft-ratatui": {
+      "stars": 109,
+      "pushed": "2026-11-21"
+    },
+    "sonora-tui": {
+      "stars": 33,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.40.0",
+        "date": "2026-12-26"
+      }
+    },
+    "sotf": {
+      "stars": 66,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://sotf.spinorama.org"
+    },
+    "soundscope": {
+      "stars": 196,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v1.13.0",
+        "date": "2026-12-22"
+      }
+    },
+    "sparkplayer": {
+      "stars": 56,
+      "pushed": "2026-09-19",
+      "release": {
+        "tag": "v1.3.2",
+        "date": "2026-08-18"
+      },
+      "homepage": "https://sparkplayer.playspoon.com"
+    },
+    "splashboard": {
+      "stars": 238,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v2.10.4",
+        "date": "2026-11-07"
+      },
+      "homepage": "http://splashboard.unhappychoice.com/"
+    },
+    "spotatui": {
+      "stars": 1952,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.50.0",
+        "date": "2026-12-13"
+      },
+      "homepage": "https://spotatui.com"
+    },
+    "spotify-player": {
+      "stars": 7376,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.26.0",
+        "date": "2026-12-24"
+      }
+    },
+    "sprout": {
+      "stars": 69,
+      "pushed": "2026-10-02",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-09-21"
+      },
+      "homepage": "https://kb019.github.io/sprout/"
+    },
+    "sqv": {
+      "stars": 199,
+      "pushed": "2026-09-30",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-09-30"
+      },
+      "homepage": "https://mendrik-private.github.io/sqv/"
+    },
+    "sqwatch": {
+      "stars": 19,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-28"
+      }
+    },
+    "ssh-list": {
+      "stars": 224,
+      "pushed": "2025-10-27",
+      "release": {
+        "tag": "v1.5.1",
+        "date": "2025-10-27"
+      }
+    },
+    "ssh-portfolio": {
+      "stars": 96,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2025-09-21"
+      },
+      "homepage": "https://devcomp.xyz"
+    },
+    "sshattrick": {
+      "stars": 146,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-05-18"
+      }
+    },
+    "sshs": {
+      "stars": 1665,
+      "pushed": "2026-08-29",
+      "release": {
+        "tag": "4.8.0",
+        "date": "2026-08-28"
+      }
+    },
+    "stakpak": {
+      "stars": 1930,
+      "pushed": "2026-07-06",
+      "release": {
+        "tag": "v0.3.88",
+        "date": "2026-06-10"
+      },
+      "homepage": "https://stakpak.dev"
+    },
+    "steer": {
+      "stars": 137,
+      "pushed": "2026-11-04",
+      "release": {
+        "tag": "steer-v0.19.0",
+        "date": "2026-03-08"
+      }
+    },
+    "stevedore": {
+      "stars": 12,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-09-02"
+      }
+    },
+    "strace-tui": {
+      "stars": 290,
+      "pushed": "2026-11-08",
+      "release": {
+        "tag": "v1.0.1",
+        "date": "2026-03-01"
+      }
+    },
+    "streamtop": {
+      "stars": 137,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v1.10.0",
+        "date": "2026-12-10"
+      },
+      "homepage": "https://jorji49.github.io/streamtop/"
+    },
+    "stu": {
+      "stars": 933,
+      "pushed": "2026-12-02",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2026-11-25"
+      },
+      "homepage": "https://lusingander.github.io/stu/"
+    },
+    "sued-rs": {
+      "stars": 11,
+      "pushed": "2026-08-13",
+      "release": {
+        "tag": "v0.1.2",
+        "date": "2026-08-13"
+      }
+    },
+    "superseedr": {
+      "stars": 702,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v1.0.18",
+        "date": "2026-12-07"
+      }
+    },
+    "surfpool": {
+      "stars": 632,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-12-23"
+      },
+      "homepage": "https://surfpool.run"
+    },
+    "suvadu": {
+      "stars": 135,
+      "pushed": "2026-11-11",
+      "release": {
+        "tag": "v0.5.3",
+        "date": "2026-11-11"
+      },
+      "homepage": "https://suvadu.sh"
+    },
+    "suzui-rs": {
+      "stars": 112,
+      "pushed": "2026-08-19",
+      "homepage": "https://hackaday.com/2025/07/20/engine-data-displayed-live-on-dash/"
+    },
+    "swaptop": {
+      "stars": 160,
+      "pushed": "2026-11-25",
+      "release": {
+        "tag": "v1.0.6",
+        "date": "2026-05-13"
+      }
+    },
+    "swarmy": {
+      "stars": 160,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.2.16",
+        "date": "2026-12-27"
+      }
+    },
+    "sxtetris": {
+      "stars": 40,
+      "pushed": "2025-08-26",
+      "release": {
+        "tag": "1.4.0",
+        "date": "2025-08-23"
+      }
+    },
+    "synapscli": {
+      "stars": 63,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.13.1",
+        "date": "2026-12-22"
+      }
+    },
+    "synd": {
+      "stars": 156,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-07-29"
+      }
+    },
+    "systemctl-tui": {
+      "stars": 2144,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v0.9.2",
+        "date": "2026-12-16"
+      }
+    },
+    "systemd-manager-tui": {
+      "stars": 1610,
+      "pushed": "2026-10-18",
+      "release": {
+        "tag": "v1.3.0",
+        "date": "2026-10-10"
+      }
+    },
+    "systeroid": {
+      "stars": 1477,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.4.6",
+        "date": "2025-09-07"
+      },
+      "homepage": "https://systeroid.cli.rs"
+    },
+    "syswatch": {
+      "stars": 980,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://www.netwatchlabs.com/"
+    },
+    "tabiew": {
+      "stars": 3211,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-10-26"
+      }
+    },
+    "tachyonfx": {
+      "stars": 1341,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "tachyonfx-v0.25.3",
+        "date": "2026-12-05"
+      }
+    },
+    "tage": {
+      "stars": 48,
+      "pushed": "2024-08-13",
+      "release": {
+        "tag": "v0.1",
+        "date": "2024-06-26"
+      }
+    },
+    "talos-pilot": {
+      "stars": 251,
+      "pushed": "2026-07-24",
+      "release": {
+        "tag": "v0.1.11",
+        "date": "2026-07-24"
+      }
+    },
+    "tapin": {
+      "stars": 6,
+      "pushed": "2026-10-15",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-15"
+      }
+    },
+    "taria-ratatui": {
+      "stars": 0,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-10-31"
+      },
+      "downloads": 2198,
+      "recent_downloads": 2140,
+      "homepage": "https://y0sif.github.io/taria/",
+      "repository": "https://github.com/y0sif/taria"
+    },
+    "taskfinder": {
+      "downloads": 22648,
+      "recent_downloads": 70,
+      "repository": "https://codeberg.org/kdwarn/taskfinder"
+    },
+    "taskim": {
+      "stars": 102,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2025-10-10"
+      }
+    },
+    "taskui": {
+      "stars": 24,
+      "pushed": "2024-08-11",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2024-08-11"
+      }
+    },
+    "taskwarrior-tui": {
+      "stars": 2170,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.27.0",
+        "date": "2026-04-09"
+      },
+      "homepage": "https://kdheepak.com/taskwarrior-tui"
+    },
+    "tatuin": {
+      "stars": 146,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.27.0",
+        "date": "2026-09-16"
+      }
+    },
+    "td": {
+      "stars": 47,
+      "pushed": "2026-05-19"
+    },
+    "tdf": {
+      "stars": 2047,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2025-12-03"
+      }
+    },
+    "tdl-next": {
+      "stars": 3106,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.5",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://www.npmjs.com/package/tdl-next"
+    },
+    "teams": {
+      "stars": 0,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.14.3",
+        "date": "2026-12-22"
+      },
+      "homepage": "https://bitefoundry.dev/#app-teams"
+    },
+    "tegratop": {
+      "stars": 87,
+      "pushed": "2026-11-27",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2025-12-14"
+      }
+    },
+    "television": {
+      "stars": 6490,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "0.15.9",
+        "date": "2026-06-14"
+      },
+      "homepage": "https://alexpasmantier.github.io/television/"
+    },
+    "tenere": {
+      "stars": 691,
+      "pushed": "2026-05-10",
+      "release": {
+        "tag": "v0.11.3",
+        "date": "2025-09-01"
+      }
+    },
+    "tenki": {
+      "stars": 170,
+      "pushed": "2026-07-23",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-07-23"
+      }
+    },
+    "term-rustdoc": {
+      "stars": 34,
+      "pushed": "2025-04-20",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2024-03-16"
+      }
+    },
+    "termca": {
+      "stars": 18,
+      "pushed": "2026-03-03"
+    },
+    "termfarm": {
+      "stars": 30,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "2.2.1",
+        "date": "2026-09-03"
+      }
+    },
+    "termi": {
+      "stars": 13,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-10-29"
+      }
+    },
+    "termide": {
+      "stars": 204,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "0.54.0",
+        "date": "2026-12-26"
+      },
+      "homepage": "https://termide.github.io"
+    },
+    "terminal": {
+      "stars": 674,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-12-06"
+      },
+      "homepage": "https://browser-use.com/terminal"
+    },
+    "terminal-pong": {
+      "stars": 35,
+      "pushed": "2025-07-09"
+    },
+    "terminput": {
+      "stars": 20,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "terminput-web-sys-v0.2.12",
+        "date": "2026-10-28"
+      },
+      "downloads": 1332809,
+      "recent_downloads": 696986,
+      "repository": "https://github.com/aschey/terminput"
+    },
+    "terminusdm": {
+      "stars": 52,
+      "pushed": "2024-08-22",
+      "release": {
+        "tag": "v1.0.2",
+        "date": "2024-04-10"
+      }
+    },
+    "termirs": {
+      "stars": 224,
+      "pushed": "2026-12-09",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2026-12-09"
+      }
+    },
+    "termixer": {
+      "stars": 241,
+      "pushed": "2026-08-14",
+      "release": {
+        "tag": "v0.1.9",
+        "date": "2026-08-14"
+      }
+    },
+    "termprofile": {
+      "stars": 33,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-12-11"
+      }
+    },
+    "termrain": {
+      "stars": 18,
+      "pushed": "2026-12-22",
+      "release": {
+        "tag": "v0.5.2",
+        "date": "2026-12-20"
+      }
+    },
+    "termscp": {
+      "stars": 3205,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v1.2.3",
+        "date": "2026-11-28"
+      },
+      "homepage": "https://termscp.rs"
+    },
+    "termtastic": {
+      "stars": 173,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.8.3",
+        "date": "2026-12-21"
+      },
+      "homepage": "https://termtastic.app"
+    },
+    "tetris-tui": {
+      "stars": 9,
+      "pushed": "2026-08-15"
+    },
+    "texaform": {
+      "stars": 116,
+      "pushed": "2025-12-28"
+    },
+    "texo": {
+      "stars": 45,
+      "pushed": "2026-12-20",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-12"
+      }
+    },
+    "tgt": {
+      "stars": 1075,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v1.0.0-rc1",
+        "date": "2026-05-25"
+      }
+    },
+    "tgv": {
+      "stars": 495,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-18"
+      },
+      "homepage": "https://tgvproject.org/"
+    },
+    "theattyr": {
+      "stars": 174,
+      "pushed": "2024-10-26",
+      "release": {
+        "tag": "v0.1.10",
+        "date": "2024-10-11"
+      },
+      "homepage": "http://artscene.textfiles.com/vt100/"
+    },
+    "therapist": {
+      "stars": 29,
+      "pushed": "2026-11-22"
+    },
+    "thinkfan-tui": {
+      "stars": 79,
+      "pushed": "2026-07-29",
+      "release": {
+        "tag": "0.3.1",
+        "date": "2025-12-23"
+      }
+    },
+    "thinkterm": {
+      "stars": 290,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "0.7.3",
+        "date": "2026-12-24"
+      },
+      "homepage": "https://closex.org/thinkterm/"
+    },
+    "thokr": {
+      "stars": 605,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.7.1",
+        "date": "2026-12-17"
+      }
+    },
+    "threatdeck": {
+      "stars": 113,
+      "pushed": "2026-12-13",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-12-11"
+      },
+      "homepage": "https://threatdeck.io"
+    },
+    "throbber-widgets-tui": {
+      "stars": 55,
+      "pushed": "2026-08-19",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-06-19"
+      },
+      "downloads": 1449297,
+      "recent_downloads": 508790,
+      "repository": "https://github.com/arkbig/throbber-widgets-tui"
+    },
+    "thurbox": {
+      "stars": 121,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v3.46.3",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://thurbox.thurbeen.eu/"
+    },
+    "tic-tac-toe": {
+      "stars": 18,
+      "pushed": "2024-10-29"
+    },
+    "tickrs": {
+      "stars": 1719,
+      "pushed": "2026-05-19",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2025-12-15"
+      }
+    },
+    "timr-tui": {
+      "stars": 388,
+      "pushed": "2026-11-13",
+      "release": {
+        "tag": "v1.12.0",
+        "date": "2026-10-22"
+      }
+    },
+    "tincan": {
+      "stars": 258,
+      "pushed": "2026-12-03",
+      "release": {
+        "tag": "v0.4.2",
+        "date": "2026-12-03"
+      },
+      "homepage": "https://tincan.rs"
+    },
+    "tiza": {
+      "stars": 116,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2026-11-08"
+      }
+    },
+    "tmail": {
+      "stars": 78,
+      "pushed": "2026-12-10",
+      "release": {
+        "tag": "v1.0.6",
+        "date": "2026-12-06"
+      }
+    },
+    "tmmpr": {
+      "stars": 352,
+      "pushed": "2026-11-02",
+      "archived": true,
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-02-19"
+      }
+    },
+    "tmpmail": {
+      "stars": 52,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.3.9",
+        "date": "2026-12-27"
+      }
+    },
+    "token-monitor": {
+      "stars": 0,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.2.22",
+        "date": "2026-12-19"
+      }
+    },
+    "toktop": {
+      "stars": 176,
+      "pushed": "2025-12-07",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2025-12-07"
+      }
+    },
+    "toktrack": {
+      "stars": 199,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v2.23.1",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://www.npmjs.com/package/toktrack"
+    },
+    "tomatui": {
+      "stars": 9,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.2.4",
+        "date": "2026-12-23"
+      }
+    },
+    "tomeshelf": {
+      "stars": 6,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v2.77",
+        "date": "2026-12-23"
+      }
+    },
+    "tongo": {
+      "stars": 75,
+      "pushed": "2026-10-29",
+      "release": {
+        "tag": "v0.15.7",
+        "date": "2026-10-29"
+      }
+    },
+    "tonus": {
+      "stars": 2,
+      "pushed": "2026-11-14",
+      "release": {
+        "tag": "0.1.0",
+        "date": "2026-11-14"
+      }
+    },
+    "toptop": {
+      "stars": 22,
+      "pushed": "2026-09-21",
+      "release": {
+        "tag": "v1.1.1",
+        "date": "2026-09-21"
+      }
+    },
+    "traceview": {
+      "stars": 7,
+      "pushed": "2026-11-22",
+      "release": {
+        "tag": "v2.2.1",
+        "date": "2026-11-22"
+      }
+    },
+    "tracexec": {
+      "stars": 450,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-09-06"
+      },
+      "homepage": "https://tracexec.kxxt.dev"
+    },
+    "tracker": {
+      "stars": 335,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.3",
+        "date": "2026-12-08"
+      }
+    },
+    "traxor": {
+      "stars": 0,
+      "pushed": "2026-11-27"
+    },
+    "tray-tui": {
+      "stars": 179,
+      "pushed": "2026-03-15",
+      "release": {
+        "tag": "0.3.3",
+        "date": "2025-12-18"
+      }
+    },
+    "tree-ring-memory": {
+      "stars": 24,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.15.18",
+        "date": "2026-12-14"
+      },
+      "homepage": "https://terminallylazy.github.io/Tree-Ring-Memory/"
+    },
+    "treemd": {
+      "stars": 764,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-12-21"
+      }
+    },
+    "trex": {
+      "stars": 14,
+      "pushed": "2026-09-28",
+      "release": {
+        "tag": "v0.6.4",
+        "date": "2026-09-28"
+      }
+    },
+    "trill": {
+      "stars": 5,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-12-25"
+      }
+    },
+    "trippy": {
+      "stars": 8304,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "0.13.0",
+        "date": "2025-05-05"
+      },
+      "homepage": "https://trippy.rs"
+    },
+    "trmt": {
+      "stars": 85,
+      "pushed": "2026-07-03",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2025-07-01"
+      }
+    },
+    "trnovel": {
+      "stars": 86,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "trnovel-v0.19.1",
+        "date": "2026-12-07"
+      },
+      "homepage": "https://yexiyue.github.io/TRNovel/"
+    },
+    "trollstov": {
+      "stars": 37,
+      "pushed": "2026-12-04",
+      "release": {
+        "tag": "trollstov-v0.1.0",
+        "date": "2026-09-24"
+      }
+    },
+    "try-rs": {
+      "stars": 293,
+      "pushed": "2026-11-26",
+      "release": {
+        "tag": "v1.7.17",
+        "date": "2026-11-26"
+      },
+      "homepage": "https://try-rs.org"
+    },
+    "tshts": {
+      "stars": 58,
+      "pushed": "2026-05-28"
+    },
+    "tsk": {
+      "stars": 328,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.15.0",
+        "date": "2026-12-23"
+      },
+      "homepage": "https://www.gettsk.sh/"
+    },
+    "tsql": {
+      "stars": 470,
+      "pushed": "2026-11-03",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-08-14"
+      }
+    },
+    "tsuchita": {
+      "stars": 9,
+      "pushed": "2026-04-30"
+    },
+    "ttl": {
+      "stars": 1516,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.28.0",
+        "date": "2026-12-22"
+      }
+    },
+    "tts-tui": {
+      "stars": 13,
+      "pushed": "2024-01-26",
+      "release": {
+        "tag": "0.1.5",
+        "date": "2024-01-26"
+      }
+    },
+    "ttymap": {
+      "stars": 190,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.19.0",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://kohei-wada.github.io/ttymap/"
+    },
+    "ttyper": {
+      "stars": 1628,
+      "pushed": "2026-10-13",
+      "release": {
+        "tag": "v1.6.0",
+        "date": "2024-08-12"
+      }
+    },
+    "ttypr": {
+      "stars": 76,
+      "pushed": "2026-11-02",
+      "archived": true,
+      "release": {
+        "tag": "v0.3.6",
+        "date": "2026-03-21"
+      }
+    },
+    "ttysvr": {
+      "stars": 489,
+      "pushed": "2026-07-04",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2024-11-27"
+      }
+    },
+    "tubetui": {
+      "stars": 121,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.14.4",
+        "date": "2026-12-27"
+      },
+      "homepage": "https://polblancoo.github.io/tubetui/"
+    },
+    "tui-additions": {
+      "stars": 5,
+      "pushed": "2026-03-23",
+      "downloads": 41942,
+      "recent_downloads": 2685,
+      "repository": "https://github.com/Siriusmart/tui-additions"
+    },
+    "tui-bar-graph": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 66869,
+      "recent_downloads": 18144,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-big-text": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 668534,
+      "recent_downloads": 150504,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-box-text": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 41974,
+      "recent_downloads": 3431,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-candlestick-chart": {
+      "stars": 33,
+      "pushed": "2026-07-10"
+    },
+    "tui-cards": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 43645,
+      "recent_downloads": 3605,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-checkbox": {
+      "stars": 19,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.6.3",
+        "date": "2026-12-10"
+      },
+      "downloads": 31424,
+      "recent_downloads": 26793,
+      "repository": "https://github.com/sorinirimies/tui-checkbox"
+    },
+    "tui-confirm-dialog": {
+      "stars": 5,
+      "pushed": "2026-01-07",
+      "downloads": 34143,
+      "recent_downloads": 3133,
+      "repository": "https://github.com/sephiroth74/tui-confirm-dialog"
+    },
+    "tui-dialog": {
+      "downloads": 1825,
+      "recent_downloads": 336,
+      "repository": "https://codeberg.org/kdwarn/tui-dialog"
+    },
+    "tui-equalizer": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 24985,
+      "recent_downloads": 4107,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-globe": {
+      "stars": 29,
+      "pushed": "2026-05-30"
+    },
+    "tui-input": {
+      "stars": 209,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.15.6",
+        "date": "2026-12-11"
+      },
+      "downloads": 2988622,
+      "recent_downloads": 869583,
+      "repository": "https://github.com/sayanarijit/tui-input"
+    },
+    "tui-journal": {
+      "stars": 796,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.18.0",
+        "date": "2026-09-06"
+      }
+    },
+    "tui-logger": {
+      "stars": 319,
+      "pushed": "2026-08-12",
+      "downloads": 2869375,
+      "recent_downloads": 397832,
+      "repository": "https://github.com/gin66/tui-logger"
+    },
+    "tui-markdown": {
+      "stars": 119,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "markdown-reader-v0.1.35",
+        "date": "2026-12-10"
+      }
+    },
+    "tui-menu": {
+      "stars": 58,
+      "pushed": "2025-12-30",
+      "release": {
+        "tag": "v0.3.1",
+        "date": "2025-12-30"
+      }
+    },
+    "tui-nodes": {
+      "downloads": 31574,
+      "recent_downloads": 9990,
+      "repository": "https://git.sr.ht/~jaxter184/tui-nodes"
+    },
+    "tui-overlay": {
+      "stars": 49,
+      "pushed": "2026-04-07",
+      "downloads": 5438,
+      "recent_downloads": 2596,
+      "repository": "https://github.com/jharsono/tui-overlay"
+    },
+    "tui-pantry": {
+      "stars": 31,
+      "pushed": "2026-04-15",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-04-15"
+      },
+      "downloads": 1086,
+      "recent_downloads": 435,
+      "repository": "https://github.com/taho-inc/tui-pantry"
+    },
+    "tui-piechart": {
+      "stars": 73,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.4.6",
+        "date": "2026-12-10"
+      },
+      "downloads": 45580,
+      "recent_downloads": 32098,
+      "repository": "https://github.com/sorinirimies/tui-piechart"
+    },
+    "tui-popup": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 1643365,
+      "recent_downloads": 846879,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-prompts": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 223466,
+      "recent_downloads": 35505,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-qrcode": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 61252,
+      "recent_downloads": 9493,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-rain": {
+      "stars": 80,
+      "pushed": "2024-11-30"
+    },
+    "tui-react": {
+      "stars": 27,
+      "pushed": "2026-01-08",
+      "release": {
+        "tag": "crosstermion-v0.16.0",
+        "date": "2026-01-08"
+      },
+      "downloads": 500596,
+      "recent_downloads": 68439,
+      "repository": "https://github.com/Byron/tui-crates"
+    },
+    "tui-realm": {
+      "stars": 1024,
+      "pushed": "2026-10-24",
+      "release": {
+        "tag": "v4.1.0",
+        "date": "2026-05-02"
+      },
+      "downloads": 289589,
+      "recent_downloads": 48747,
+      "repository": "https://github.com/veeso/tui-realm"
+    },
+    "tui-scrollbar": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 1927797,
+      "recent_downloads": 512589,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-scrollview": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 613920,
+      "recent_downloads": 140668,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tui-shader": {
+      "stars": 69,
+      "pushed": "2026-04-09",
+      "downloads": 6004,
+      "recent_downloads": 100,
+      "repository": "https://github.com/pemattern/tui-shader"
+    },
+    "tui-shimmer": {
+      "stars": 31,
+      "pushed": "2026-10-23",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-05-22"
+      },
+      "homepage": "https://vinhnx.github.io"
+    },
+    "tui-skeleton": {
+      "stars": 41,
+      "pushed": "2026-03-31",
+      "downloads": 4232,
+      "recent_downloads": 2839,
+      "repository": "https://github.com/jharsono/tui-skeleton"
+    },
+    "tui-slider": {
+      "stars": 49,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.11",
+        "date": "2026-12-17"
+      },
+      "downloads": 27724,
+      "recent_downloads": 17124,
+      "repository": "https://github.com/sorinirimies/tui-slider"
+    },
+    "tui-slides": {
+      "stars": 86,
+      "pushed": "2024-09-12",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2024-09-12"
+      }
+    },
+    "tui-spinner": {
+      "stars": 17,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.5.6",
+        "date": "2026-12-10"
+      }
+    },
+    "tui-syntax-highlight": {
+      "stars": 33,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-syntax-highlight-v0.2.0",
+        "date": "2025-12-26"
+      }
+    },
+    "tui-tabs": {
+      "stars": 32,
+      "pushed": "2026-03-24",
+      "downloads": 10753,
+      "recent_downloads": 1897,
+      "repository": "https://github.com/jharsono/tui-tabs"
+    },
+    "tui-term": {
+      "stars": 234,
+      "pushed": "2026-12-07",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2026-04-07"
+      },
+      "downloads": 1730113,
+      "recent_downloads": 399739,
+      "repository": "https://github.com/a-kenji/tui-term"
+    },
+    "tui-tree-widget": {
+      "stars": 129,
+      "pushed": "2026-12-24",
+      "release": {
+        "tag": "v0.24.1",
+        "date": "2026-08-09"
+      },
+      "downloads": 2745467,
+      "recent_downloads": 1072788,
+      "repository": "https://github.com/EdJoPaTo/tui-rs-tree-widget"
+    },
+    "tui-wave": {
+      "stars": 44,
+      "pushed": "2026-11-24",
+      "release": {
+        "tag": "v2.20.2",
+        "date": "2026-11-25"
+      }
+    },
+    "tui-widget-list": {
+      "stars": 53,
+      "pushed": "2026-11-15",
+      "release": {
+        "tag": "v0.15.4",
+        "date": "2026-11-15"
+      },
+      "downloads": 492260,
+      "recent_downloads": 140549,
+      "repository": "https://github.com/preiter93/tui-widget-list"
+    },
+    "tui-widgets": {
+      "stars": 250,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "tui-widgets-v0.7.12",
+        "date": "2026-09-24"
+      },
+      "downloads": 107403,
+      "recent_downloads": 28860,
+      "repository": "https://github.com/ratatui/tui-widgets"
+    },
+    "tuiba": {
+      "stars": 30,
+      "pushed": "2026-11-18",
+      "release": {
+        "tag": "v0.18.0",
+        "date": "2026-11-18"
+      }
+    },
+    "tuicr": {
+      "stars": 3843,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.31.0",
+        "date": "2026-12-12"
+      },
+      "homepage": "https://tuicr.dev/"
+    },
+    "tuigreet": {
+      "stars": 1926,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "0.11.2",
+        "date": "2026-11-25"
+      }
+    },
+    "tuisky": {
+      "stars": 164,
+      "pushed": "2025-12-28",
+      "release": {
+        "tag": "v0.2.2",
+        "date": "2025-12-28"
+      }
+    },
+    "tuistash": {
+      "stars": 109,
+      "pushed": "2026-04-10",
+      "release": {
+        "tag": "v0.7.3",
+        "date": "2026-04-10"
+      }
+    },
+    "tuitar": {
+      "stars": 541,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-12-18"
+      },
+      "homepage": "https://orhun.dev/tuitar/"
+    },
+    "tuitree": {
+      "stars": 12,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-11-08"
+      }
+    },
+    "tur": {
+      "stars": 131,
+      "pushed": "2026-04-25",
+      "release": {
+        "tag": "tur-tui-v0.1.0",
+        "date": "2025-08-10"
+      },
+      "homepage": "https://rezigned.com/tur/"
+    },
+    "turm": {
+      "stars": 523,
+      "pushed": "2026-11-09",
+      "release": {
+        "tag": "v0.17.0",
+        "date": "2026-10-19"
+      }
+    },
+    "tusic": {
+      "stars": 22,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-12-21"
+      }
+    },
+    "tuxedo": {
+      "stars": 1931,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v2026.12.1",
+        "date": "2026-12-10"
+      }
+    },
+    "twig": {
+      "stars": 185,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v3.3.0",
+        "date": "2026-12-16"
+      },
+      "homepage": "https://twig.wtf/"
+    },
+    "twitch-tui": {
+      "stars": 639,
+      "pushed": "2026-12-16",
+      "release": {
+        "tag": "v3.0.4",
+        "date": "2026-12-16"
+      },
+      "homepage": "https://xithrius.github.io/twitch-tui/"
+    },
+    "txm": {
+      "stars": 325,
+      "pushed": "2026-10-28",
+      "release": {
+        "tag": "v0.1.5",
+        "date": "2026-07-17"
+      }
+    },
+    "unifly": {
+      "stars": 293,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.18.0",
+        "date": "2026-12-23"
+      },
+      "homepage": "https://hyperb1iss.github.io/unifly/"
+    },
+    "upmd": {
+      "stars": 333,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.2.8",
+        "date": "2026-11-24"
+      },
+      "homepage": "http://upmd.dev"
+    },
+    "usbtree": {
+      "stars": 723,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v0.1.4",
+        "date": "2026-11-27"
+      },
+      "homepage": "https://gnomeria.github.io/usbtree/"
+    },
+    "v4l-tui": {
+      "stars": 35,
+      "pushed": "2026-11-16",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-07-02"
+      }
+    },
+    "vault-tasks": {
+      "stars": 90,
+      "pushed": "2026-06-05",
+      "release": {
+        "tag": "v2.0.4",
+        "date": "2026-06-05"
+      }
+    },
+    "vaultbook-lite": {
+      "stars": 0,
+      "pushed": "2026-12-05",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-05"
+      }
+    },
+    "vector": {
+      "stars": 23239,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.64.0",
+        "date": "2026-12-14"
+      },
+      "homepage": "https://vector.dev"
+    },
+    "vib": {
+      "stars": 34,
+      "pushed": "2026-07-25",
+      "release": {
+        "tag": "v0.1.0-beta.1",
+        "date": "2026-07-25"
+      }
+    },
+    "vibex": {
+      "stars": 419,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://vibex-ai.dev"
+    },
+    "viddy": {
+      "stars": 5465,
+      "pushed": "2026-08-16",
+      "release": {
+        "tag": "v1.3.1",
+        "date": "2026-06-14"
+      }
+    },
+    "vincenzo": {
+      "stars": 160,
+      "pushed": "2026-04-05"
+    },
+    "virsh-tui": {
+      "stars": 42,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-12-01"
+      },
+      "homepage": "https://syscallbrain.github.io/virsh-tui/"
+    },
+    "visualvault": {
+      "stars": 67,
+      "pushed": "2026-12-21",
+      "release": {
+        "tag": "v0.8.0",
+        "date": "2025-07-30"
+      }
+    },
+    "vle": {
+      "stars": 8,
+      "pushed": "2026-12-17",
+      "release": {
+        "tag": "v1.24.3",
+        "date": "2026-12-17"
+      }
+    },
+    "vm-curator": {
+      "stars": 564,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.5.2",
+        "date": "2026-12-28"
+      }
+    },
+    "voff": {
+      "stars": 103,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-10-28"
+      }
+    },
+    "void": {
+      "stars": 8,
+      "pushed": "2026-11-15",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-09-29"
+      }
+    },
+    "vortix": {
+      "stars": 831,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.7.0",
+        "date": "2026-12-05"
+      }
+    },
+    "vt-code": {
+      "stars": 938,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "0.195.2",
+        "date": "2026-12-28"
+      },
+      "homepage": "https://vinhnx.github.io/VTCode/"
+    },
+    "vtui": {
+      "stars": 14,
+      "pushed": "2026-12-11",
+      "release": {
+        "tag": "v0.2.10",
+        "date": "2026-11-25"
+      }
+    },
+    "wadkeep": {
+      "stars": 0,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v1.4.0",
+        "date": "2026-12-25"
+      }
+    },
+    "webatui": {
+      "stars": 132,
+      "pushed": "2024-09-30"
+    },
+    "whathaveidone": {
+      "stars": 54,
+      "pushed": "2026-06-05",
+      "release": {
+        "tag": "v0.6.2",
+        "date": "2026-06-05"
+      },
+      "homepage": "https://heroheman.github.io/whathaveidone/"
+    },
+    "whycodes": {
+      "stars": 30,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.6.45",
+        "date": "2026-12-25"
+      },
+      "homepage": "https://why.codes"
+    },
+    "winproc-tui": {
+      "stars": 127,
+      "pushed": "2026-12-15",
+      "release": {
+        "tag": "v1.8.0",
+        "date": "2026-11-08"
+      }
+    },
+    "wiper": {
+      "stars": 254,
+      "pushed": "2026-09-30",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2024-05-24"
+      }
+    },
+    "wireguard-tui": {
+      "stars": 15,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.10.0",
+        "date": "2026-11-05"
+      }
+    },
+    "wireman": {
+      "stars": 185,
+      "pushed": "2026-12-26",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-12-07"
+      },
+      "homepage": "https://preiter93.github.io/wireman/"
+    },
+    "wiremix": {
+      "stars": 1123,
+      "pushed": "2026-12-25"
+    },
+    "wiretui": {
+      "stars": 19,
+      "pushed": "2026-12-28"
+    },
+    "wopr-tui-2026": {
+      "stars": 19,
+      "pushed": "2026-07-07"
+    },
+    "wordl": {
+      "stars": 39,
+      "pushed": "2024-03-16",
+      "release": {
+        "tag": "v0.3.0",
+        "date": "2024-03-16"
+      }
+    },
+    "work-tuimer": {
+      "stars": 264,
+      "pushed": "2026-05-18",
+      "release": {
+        "tag": "v0.6.0",
+        "date": "2026-04-15"
+      }
+    },
+    "workspace-climate-control": {
+      "stars": 131,
+      "pushed": "2026-07-04"
+    },
+    "wptui": {
+      "stars": 210,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.0",
+        "date": "2026-11-19"
+      }
+    },
+    "writui": {
+      "stars": 8,
+      "pushed": "2026-11-21",
+      "archived": true,
+      "release": {
+        "tag": "v0.21.0",
+        "date": "2026-11-21"
+      },
+      "homepage": "https://writui.com"
+    },
+    "wrkflw": {
+      "stars": 3378,
+      "pushed": "2026-11-26",
+      "release": {
+        "tag": "v0.9.0",
+        "date": "2026-11-26"
+      }
+    },
+    "wryme": {
+      "stars": 2,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "v1.11.0",
+        "date": "2026-10-27"
+      },
+      "homepage": "https://adiled.github.io/wryme/"
+    },
+    "wsltop": {
+      "stars": 15,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2026-12-06"
+      }
+    },
+    "wtfi2": {
+      "stars": 111,
+      "pushed": "2026-12-25",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-12-17"
+      }
+    },
+    "xan": {
+      "stars": 4597,
+      "pushed": "2026-12-18",
+      "release": {
+        "tag": "0.61.0",
+        "date": "2026-09-11"
+      }
+    },
+    "xfr": {
+      "stars": 604,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.16.0",
+        "date": "2026-12-22"
+      }
+    },
+    "xleak": {
+      "stars": 1539,
+      "pushed": "2026-12-14",
+      "release": {
+        "tag": "v0.2.6",
+        "date": "2026-05-24"
+      }
+    },
+    "xnano": {
+      "stars": 25,
+      "pushed": "2026-12-08",
+      "release": {
+        "tag": "xnano-core/v2.2.3",
+        "date": "2026-11-11"
+      },
+      "homepage": "https://xnano.hammad.app"
+    },
+    "xplr": {
+      "stars": 4877,
+      "pushed": "2026-11-17",
+      "release": {
+        "tag": "v1.2.2",
+        "date": "2026-10-25"
+      },
+      "homepage": "https://xplr.dev"
+    },
+    "xylem": {
+      "stars": 10,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.11.0",
+        "date": "2026-12-13"
+      }
+    },
+    "yadb": {
+      "stars": 53,
+      "pushed": "2026-02-24",
+      "release": {
+        "tag": "v0.3.5",
+        "date": "2025-11-09"
+      }
+    },
+    "yap": {
+      "stars": 136,
+      "pushed": "2026-06-18",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2025-08-05"
+      }
+    },
+    "yatui": {
+      "stars": 68,
+      "pushed": "2026-07-17"
+    },
+    "yazi": {
+      "stars": 44364,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v26.9.1",
+        "date": "2026-09-01"
+      },
+      "homepage": "https://yazi-rs.github.io"
+    },
+    "yetidevworks-reeve": {
+      "stars": 110,
+      "pushed": "2026-12-09",
+      "release": {
+        "tag": "v1.2.0",
+        "date": "2026-12-09"
+      },
+      "homepage": "https://yetidevworks.com/reeve"
+    },
+    "ygrep": {
+      "stars": 64,
+      "pushed": "2026-10-21",
+      "release": {
+        "tag": "v4.0.4",
+        "date": "2026-10-21"
+      },
+      "homepage": "https://yetidevworks.com/ygrep"
+    },
+    "youta": {
+      "stars": 14,
+      "pushed": "2026-11-28",
+      "release": {
+        "tag": "v1.26.0",
+        "date": "2026-11-28"
+      }
+    },
+    "youtube-chat-rs": {
+      "stars": 31,
+      "pushed": "2026-06-04",
+      "release": {
+        "tag": "v0.1.1",
+        "date": "2026-06-04"
+      }
+    },
+    "youtube-tui": {
+      "stars": 1214,
+      "pushed": "2026-05-29",
+      "release": {
+        "tag": "v0.9.4",
+        "date": "2026-03-17"
+      },
+      "homepage": "https://tui.siri.ws/youtube"
+    },
+    "yozefu": {
+      "stars": 357,
+      "pushed": "2026-08-27",
+      "release": {
+        "tag": "v0.0.32",
+        "date": "2026-08-27"
+      },
+      "homepage": "https://maif.github.io/yozefu/"
+    },
+    "yscan": {
+      "stars": 13,
+      "pushed": "2026-08-04",
+      "release": {
+        "tag": "0.1.1",
+        "date": "2026-08-04"
+      },
+      "homepage": "https://yetidevworks.com/yscan"
+    },
+    "ytermusic": {
+      "stars": 702,
+      "pushed": "2026-05-13"
+    },
+    "ytkew": {
+      "stars": 119,
+      "pushed": "2026-12-19",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-09-05"
+      },
+      "homepage": "https://dtdhruv.github.io/ytkew/"
+    },
+    "ytmusic-tui": {
+      "stars": 10,
+      "pushed": "2026-11-28",
+      "archived": true,
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-06-18"
+      }
+    },
+    "ytsub": {
+      "stars": 97,
+      "pushed": "2026-12-23",
+      "release": {
+        "tag": "v0.11.1",
+        "date": "2026-10-22"
+      }
+    },
+    "ytui-music": {
+      "stars": 779,
+      "pushed": "2025-03-03",
+      "release": {
+        "tag": "main",
+        "date": "2024-11-09"
+      }
+    },
+    "ytunnel": {
+      "stars": 80,
+      "pushed": "2026-11-30",
+      "release": {
+        "tag": "v1.1.2",
+        "date": "2026-11-30"
+      },
+      "homepage": "https://yetidevworks.com/ytunnel"
+    },
+    "zch": {
+      "stars": 8,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v3.5.0",
+        "date": "2026-12-27"
+      }
+    },
+    "zenith": {
+      "stars": 3080,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "0.15.2",
+        "date": "2026-12-24"
+      }
+    },
+    "zeph": {
+      "stars": 75,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.25.0",
+        "date": "2026-11-24"
+      },
+      "homepage": "https://bug-ops.github.io/zeph/"
+    },
+    "zoetrope": {
+      "stars": 1257,
+      "pushed": "2026-12-27",
+      "release": {
+        "tag": "v0.2.0",
+        "date": "2026-09-10"
+      }
+    },
+    "zonetimeline-tui": {
+      "stars": 80,
+      "pushed": "2026-12-28",
+      "release": {
+        "tag": "v0.4.1",
+        "date": "2026-09-24"
+      }
+    }
+  }
+}
