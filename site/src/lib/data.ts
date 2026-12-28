@@ -5,6 +5,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import type { ImageMetadata } from "astro";
 import { parse } from "smol-toml";
+import { recentSlugs } from "./recent";
 
 const DATA = resolve(process.cwd(), "../data");
 const STATS_URL =
@@ -127,6 +128,16 @@ function siteOrder(all: Section[]): Section[] {
 export const sections = siteOrder(loadSections());
 const stats = await loadStats();
 export const entries = loadEntries(stats);
+
+export function recentlyAdded(): Entry[] {
+  const bySlug = new Map(entries.map((entry) => [entry.slug, entry]));
+  return recentSlugs(resolve(DATA, ".."))
+    .flatMap((slug) => {
+      const entry = bySlug.get(slug);
+      return entry ? [entry] : [];
+    })
+    .slice(0, 6);
+}
 
 export const sectionById = new Map(sections.map((section) => [section.id, section]));
 
