@@ -1,0 +1,5 @@
+name = "Elma"
+url = "https://github.com/roblillack/elma"
+section = "communications-and-social"
+description = "A keyboard-driven email client for Gmail, JMAP, and IMAP with threads, labels, server-side search, and OpenPGP."
+screenshot = "https://raw.githubusercontent.com/roblillack/elma/master/demo.gif"
