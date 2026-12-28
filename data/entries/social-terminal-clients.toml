@@ -1,0 +1,5 @@
+name = "social-terminal-clients"
+url = "https://github.com/nao1215/social-terminal-clients"
+section = "communications-and-social"
+description = "Read threads and view photos on Bluesky, Misskey, Mastodon and Nostr without leaving the terminal."
+screenshot = "https://raw.githubusercontent.com/nao1215/social-terminal-clients/ef963b9adb011e0286f04b9c7246df28c38c35e4/awesome-ratatui/timeline-landscapes.gif"
