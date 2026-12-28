@@ -618,6 +618,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [Chat-gRPC](https://github.com/Atheer2104/chat-grpc) - A Real-time Chat Microservice built in Rust using gRPC, including a TUI client.
 - [concord](https://github.com/chojs23/concord) - A TUI client for Discord.
 - [eipi.boo](https://github.com/bytehunt/eipi.boo) - A 2D world of anonymous confession cards served over SSH.
+- [Elma](https://github.com/roblillack/elma) - A keyboard-driven email client for Gmail, JMAP, and IMAP with threads, labels, server-side search, and OpenPGP.
 - [faro](https://github.com/harababurel/faro) - An unofficial Signal client for the terminal, built for tmux and SSH.
 - [Franking](https://github.com/blackopsrepl/Franking) - A TUI email client with an app-owned IMAP/SMTP engine, PGP and S/MIME, and a local maildir backend.
 - [heatsync-tui](https://github.com/mellen9999/heatsync-tui) - Twitch, Kick and YouTube live chat in the terminal, with real emotes and vim keys.
