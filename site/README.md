@@ -4,6 +4,8 @@ The site for Awesome Ratatui, built with [Astro](https://astro.build) from the s
 README:
 
 - `../data/entries/*.toml` and `../data/sections.toml`: the list.
+- The home page shows the six latest projects added to `data/entries/` in the checkout's Git
+  history. A shallow checkout fetches the missing history from `origin` during the build.
 - `stats.json` on the `stats` branch: stars, activity, releases and websites, refreshed weekly by
   `.github/workflows/stats.yml`. A local `../data/stats.json` (from `cargo run --bin stats`) is used
   instead when it exists.
