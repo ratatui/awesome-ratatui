@@ -484,6 +484,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [nothing-less](https://github.com/mpryor/nothing-less) - Pager with advanced tabular data support.
 - [otree](https://github.com/fioncat/otree) - A command line tool to view objects (JSON/YAML/TOML) in TUI tree widget.
 - [projclean](https://github.com/sigoden/projclean) - Cleanup tool for project dependencies and build artifacts.
+- [Pure](https://github.com/roblillack/pure) - A word processor for Markdown, AsciiDoc, and HTML files that only rewrites the parts you edit.
 - [rada](https://github.com/FormikaDesk/rada-fm) - A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery.
 - [rat-commander](https://github.com/dividebysandwich/rat-commander) - A fully-featured modern spiritual successor to Midnight-Commander with truecolor support and built-in process- and disk-explorer.
 - [rdn](https://github.com/apatrushev/rdn) - Rust port of well known old Dos Navigator.

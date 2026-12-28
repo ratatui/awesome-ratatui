@@ -1,0 +1,5 @@
+name = "Pure"
+url = "https://github.com/roblillack/pure"
+section = "files-data-and-documents"
+description = "A word processor for Markdown, AsciiDoc, and HTML files that only rewrites the parts you edit."
+screenshot = "https://raw.githubusercontent.com/roblillack/pure/main/demo.gif"
