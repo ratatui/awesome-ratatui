@@ -356,6 +356,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [claurst](https://github.com/Kuberwastaken/claurst) - A Rust coding agent.
 - [Codewhale](https://github.com/codewhale-hq/Codewhale) - A Rust coding agent for the terminal, web, and desktop with multi-agent fleets.
 - [codex](https://github.com/openai/codex) - OpenAI's terminal-based coding agent.
+- [Elpis](https://github.com/MasihMoafi/Elpis) - A Linux coding agent based on Codex that lets you inspect and exclude individual instruction files before sending a prompt.
 - [grok-build](https://github.com/xai-org/grok-build) - A full-screen, mouse-interactive coding agent harness.
 - [jcode](https://github.com/1jehuang/jcode) - A high-performance coding agent harness built for heavy multi-agent workflows.
 - [kwaak](https://github.com/bosun-ai/kwaak) - Runs teams of AI agents to burn through tech debt.
