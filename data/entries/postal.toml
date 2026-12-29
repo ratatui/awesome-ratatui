@@ -1,0 +1,5 @@
+name = "Postal"
+url = "https://github.com/kryptamine/postal"
+section = "communications-and-social"
+description = "A keyboard-driven email client for Gmail, Outlook, iCloud, and any IMAP server that shows HTML mail with its layout and keeps everything on your machine."
+screenshot = "https://raw.githubusercontent.com/kryptamine/postal/main/assets/tour.gif"

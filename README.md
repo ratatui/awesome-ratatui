@@ -634,6 +634,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [omaro](https://github.com/Rolv-Apneseth/omaro) - TUI for the lobste.rs website.
 - [outlook](https://github.com/BiteFoundry/outlook) - Terminal UI, CLI, local HTTP API, and MCP server for Microsoft Outlook mail, calendar, contacts, and To Do with offline SQLite FTS5 search.
 - [perch](https://github.com/ricardodantas/perch) - Social client for Mastodon and Bluesky.
+- [Postal](https://github.com/kryptamine/postal) - A keyboard-driven email client for Gmail, Outlook, iCloud, and any IMAP server that shows HTML mail with its layout and keeps everything on your machine.
 - [rail](https://github.com/vitosans/rail) - A local-first terminal mail client for Gmail and Microsoft 365.
 - [rtg](https://github.com/bercly0b/rtg) - Fast, vim-like Telegram TUI client, built on TDLib.
 - [rvIRC](https://github.com/KaraZajac/rvIRC) - A TUI client for IRC.
