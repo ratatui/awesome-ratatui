@@ -879,7 +879,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [cargo-thesaurust](https://github.com/quietpigeon/cargo-thesaurust) - A terminal-based dictionary app.
 - [christ-cli](https://github.com/whoisyurii/christ-cli) - Bible reader.
 - [clavirio](https://github.com/alexylon/clavirio) - A touch-typing tutor with lessons for QWERTY, Dvorak and Colemak, an on-screen keyboard with finger hints, and drills of your weakest keys.
-- [Didakt](https://github.com/hexaquarks/didakt) - Search research papers, annotate PDFs, and take page-linked Markdown notes.
+- [Didakt](https://github.com/hexaquarks/didakt) - Search millions of research papers, read and annotate PDFs, and take Markdown notes without leaving your terminal.
 - [eilmeldung](https://github.com/christo-auer/eilmeldung) - A TUI RSS reader based on the news_flash library inspired by Neovim and co.
 - [fastcards](https://github.com/indium114/fastcards) - A CLI spaced-repetition flashcard study tool.
 - [feedr](https://github.com/bahdotsh/feedr) - A terminal-based RSS/Atom feed reader with a TUI.
