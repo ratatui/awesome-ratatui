@@ -1,0 +1,5 @@
+name = "Didakt"
+url = "https://github.com/hexaquarks/didakt"
+section = "reading-and-learning"
+description = "Search research papers, annotate PDFs, and take page-linked Markdown notes."
+screenshot = "https://raw.githubusercontent.com/hexaquarks/didakt/main/docs/assets/didakt-demo.png"
