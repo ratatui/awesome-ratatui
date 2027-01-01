@@ -1,0 +1,5 @@
+name = "lumen"
+url = "https://github.com/jnsahaj/lumen"
+section = "source-control-and-collaboration"
+description = "Git diff viewer with AI-generated commit messages and change summaries."
+screenshot = "https://github.com/user-attachments/assets/dc425871-3826-4368-88d8-931b9403f0ec"

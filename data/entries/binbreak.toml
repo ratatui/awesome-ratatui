@@ -1,0 +1,5 @@
+name = "binbreak"
+url = "https://github.com/epic-64/binbreak"
+section = "games-and-entertainment"
+description = "Binary number guessing game."
+screenshot = "https://raw.githubusercontent.com/epic-64/binbreak/main/docs/sc10.png"

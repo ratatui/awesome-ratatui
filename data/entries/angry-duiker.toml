@@ -1,0 +1,4 @@
+name = "angry-duiker"
+url = "https://gitlab.com/fizzizist/angry-duiker-2"
+section = "players-and-streaming-clients"
+description = "A TUI for streaming music from network media servers using DLNA."

@@ -1,0 +1,5 @@
+name = "matchmaker"
+url = "https://github.com/Squirreljetpack/matchmaker"
+section = "terminal-workflow"
+description = "A fast, configurable fuzzy searcher for terminal data."
+screenshot = "https://raw.githubusercontent.com/Squirreljetpack/matchmaker/main/matchmaker-lib/assets/ripgrep.png"

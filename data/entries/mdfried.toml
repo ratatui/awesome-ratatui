@@ -1,0 +1,5 @@
+name = "mdfried"
+url = "https://github.com/benjajaja/mdfried"
+section = "files-data-and-documents"
+description = "Markdown viewer that renders images and big headers."
+screenshot = "https://raw.githubusercontent.com/benjajaja/mdfried/master/assets/screenshot.png"

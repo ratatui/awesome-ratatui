@@ -1,0 +1,5 @@
+name = "grafatui"
+url = "https://github.com/fedexist/grafatui"
+section = "monitoring-diagnostics-and-logs"
+description = "Viewer for Prometheus metrics and Grafana dashboards."
+screenshot = "https://raw.githubusercontent.com/fedexist/grafatui/main/.github/assets/demo.gif"

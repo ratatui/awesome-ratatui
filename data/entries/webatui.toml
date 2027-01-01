@@ -1,0 +1,4 @@
+name = "webatui"
+url = "https://github.com/TylerBloom/webatui"
+section = "frameworks"
+description = "An integration between the Yew and Ratatui crates for making TUI-themed WebAssembly webapps."

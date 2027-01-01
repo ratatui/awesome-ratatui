@@ -1,0 +1,4 @@
+name = "crepuscularity"
+url = "https://github.com/softwarecorporation/crepuscularity"
+section = "frameworks"
+description = "One UI codebase for desktop, web, mobile, terminal, browser extensions, and embedded devices. Write React JSX or our lightweight DSL, get GPUI, Ratatui, SwiftUI, LVGL, and more. Batteries included."

@@ -1,0 +1,4 @@
+name = "gdirect"
+url = "https://github.com/mizorewww/gdirect"
+section = "files-data-and-documents"
+description = "A resumable Google Drive browser with an rclone mount."

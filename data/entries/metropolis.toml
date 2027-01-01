@@ -1,0 +1,5 @@
+name = "metropolis"
+url = "https://github.com/5c0/metropolis"
+section = "monitoring-diagnostics-and-logs"
+description = "Cyberpunk system monitor that renders kernel metrics as a city skyline."
+screenshot = "https://raw.githubusercontent.com/5c0/metropolis/main/docs/clean.gif"

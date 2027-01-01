@@ -1,0 +1,5 @@
+name = "clove"
+url = "https://github.com/pierre-borckmans/clove"
+section = "source-control-and-collaboration"
+description = "Copy-on-write Git worktrees with dependencies preinstalled."
+screenshot = "https://clove.fast/shots/tui-main.png"

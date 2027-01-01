@@ -1,0 +1,5 @@
+name = "spotatui"
+url = "https://github.com/LargeModGames/spotatui"
+section = "players-and-streaming-clients"
+description = "Spotify client with native streaming, synced lyrics, and audio visualization. A direct fork of spotify-tui with continued development and new features."
+screenshot = "https://raw.githubusercontent.com/LargeModGames/spotatui/main/.github/demo.gif"

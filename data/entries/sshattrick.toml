@@ -1,0 +1,5 @@
+name = "ssHattrick"
+url = "https://github.com/ricott1/sshattrick"
+section = "games-and-entertainment"
+description = "A multiplayer terminal version of the Hattrick football-management game, playable over SSH."
+screenshot = "https://raw.githubusercontent.com/ricott1/sshattrick/main/demo.gif"

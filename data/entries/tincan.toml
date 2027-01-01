@@ -1,0 +1,5 @@
+name = "tincan"
+url = "https://github.com/bilalyazicioglu/tincan-cli"
+section = "communications-and-social"
+description = "Peer-to-peer voice and text chat with no server."
+screenshot = "https://raw.githubusercontent.com/bilalyazicioglu/tincan-cli/main/assets/demo.gif"

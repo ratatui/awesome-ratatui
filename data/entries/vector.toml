@@ -1,0 +1,4 @@
+name = "vector"
+url = "https://github.com/vectordotdev/vector"
+section = "monitoring-diagnostics-and-logs"
+description = "A high-performance observability data pipeline."

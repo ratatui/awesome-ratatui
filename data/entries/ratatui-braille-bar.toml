@@ -1,0 +1,5 @@
+name = "ratatui-braille-bar"
+url = "https://crates.io/crates/ratatui-braille-bar"
+section = "charts-and-data-display"
+description = "Braille-style progress bars."
+screenshot = "https://raw.githubusercontent.com/penso/ratatui-braille-bar/main/.github/media/demo.gif"

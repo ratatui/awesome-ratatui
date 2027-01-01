@@ -1,0 +1,5 @@
+name = "lt"
+url = "https://github.com/markmarkoh/lt"
+section = "tasks-projects-and-calendars"
+description = "An unofficial TUI client for Linear.app."
+screenshot = "https://github.com/user-attachments/assets/dd29d164-4ec8-4bb6-b469-667680b2d739"

@@ -1,0 +1,5 @@
+name = "glab-tui"
+url = "https://github.com/rcieri/glab-tui"
+section = "source-control-and-collaboration"
+description = "A TUI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, pipelines, and releases."
+screenshot = "https://raw.githubusercontent.com/rcieri/glab-tui/main/assets/demo-overview.gif"

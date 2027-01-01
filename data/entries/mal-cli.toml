@@ -1,0 +1,5 @@
+name = "mal-cli"
+url = "https://github.com/L4z3x/mal-cli"
+section = "books-video-and-creative-media"
+description = "A terminal client for MyAnimeList."
+screenshot = "https://raw.githubusercontent.com/L4z3x/mal-cli/master/assets/demo.gif"

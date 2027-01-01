@@ -1,0 +1,5 @@
+# Skip crate releases less than a week old. Renovate waits the same time before
+# updating (`minimumReleaseAge` in renovate.json), but Cargo would otherwise pick
+# a newer release when it updates Cargo.lock.
+[registry]
+global-min-publish-age = "7 days"

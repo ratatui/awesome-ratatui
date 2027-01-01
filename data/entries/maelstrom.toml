@@ -1,0 +1,5 @@
+name = "Maelstrom"
+url = "https://github.com/maelstrom-software/maelstrom"
+section = "build-packages-and-debugging"
+description = "A fast test runner that runs every test in its own container locally or distributed."
+screenshot = "https://github.com/maelstrom-software/maelstrom/assets/146376379/7b46a1c1-e67f-412a-b618-42f7e2c25139"

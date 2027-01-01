@@ -1,0 +1,5 @@
+name = "pokeductor"
+url = "https://github.com/Huseynteymurzade28/pokeductor"
+section = "games-and-entertainment"
+description = "A terminal Pokédex and evolution analyzer with sprite cards."
+screenshot = "https://raw.githubusercontent.com/Huseynteymurzade28/pokeductor/main/assets/ui-main.png"

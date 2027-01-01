@@ -1,0 +1,5 @@
+name = "Shoin"
+url = "https://github.com/nol00p/Shoin"
+section = "notes-and-journaling"
+description = "A distraction-free Markdown editor with Vim keys, live preview, math and Mermaid diagrams."
+screenshot = "https://raw.githubusercontent.com/nol00p/Shoin/main/docs/media/hero.gif"

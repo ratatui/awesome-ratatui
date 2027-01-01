@@ -1,0 +1,4 @@
+name = "whycodes"
+url = "https://github.com/whycorporation/whycodes"
+section = "coding-agents"
+description = "A fast, provider-independent AI coding agent for the terminal that works with hosted APIs, local models, or any OpenAI-compatible endpoint."

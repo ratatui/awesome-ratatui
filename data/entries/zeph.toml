@@ -1,0 +1,5 @@
+name = "zeph"
+url = "https://github.com/bug-ops/zeph"
+section = "coding-agents"
+description = "A memory-first AI agent that runs on local or hosted models."
+screenshot = "https://raw.githubusercontent.com/bug-ops/zeph/main/book/src/assets/zeph_v8_github.png"

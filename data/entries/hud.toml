@@ -1,0 +1,5 @@
+name = "hud"
+url = "https://github.com/cong-or/hud"
+section = "build-packages-and-debugging"
+description = "eBPF tool for finding code that blocks Tokio workers."
+screenshot = "https://raw.githubusercontent.com/cong-or/hud/main/docs/demo.gif"

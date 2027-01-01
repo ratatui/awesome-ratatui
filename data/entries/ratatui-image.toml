@@ -1,0 +1,5 @@
+name = "ratatui-image"
+url = "https://crates.io/crates/ratatui-image"
+section = "text-images-and-terminals"
+description = "Displays images using Sixel graphics or Unicode half-blocks."
+screenshot = "https://raw.githubusercontent.com/ratatui/ratatui-image/master/assets/showcase.gif"

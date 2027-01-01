@@ -1,0 +1,5 @@
+name = "xfr"
+url = "https://github.com/lance0/xfr"
+section = "network-operations-and-infrastructure"
+description = "An iperf3 alternative with QUIC support."
+screenshot = "https://raw.githubusercontent.com/lance0/xfr/master/docs/demo.gif"

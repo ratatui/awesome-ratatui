@@ -1,0 +1,43 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:best-practices", "schedule:weekly"],
+  "ignorePresets": [":pinDevDependencies"],
+  "minimumReleaseAge": "7 days",
+  "labels": ["dependencies"],
+  "constraints": {
+    "ghActionsLock": "v0.5.1"
+  },
+  "packageRules": [
+    {
+      "description": "Merge everything except major versions once checks pass",
+      "matchUpdateTypes": ["!major"],
+      "automerge": true
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions"
+    },
+    {
+      "matchManagers": ["cargo"],
+      "groupName": "Rust crates"
+    },
+    {
+      "matchManagers": ["npm"],
+      "groupName": "Site packages"
+    },
+    {
+      "matchManagers": ["mise", "custom.regex"],
+      "groupName": "mise tools"
+    }
+  ],
+  "customManagers": [
+    {
+      "description": "Keep ghActionsLock at the same version as gh-actions-lock in mise.toml",
+      "customType": "regex",
+      "managerFilePatterns": ["/^renovate\\.json$/"],
+      "matchStrings": ["\"ghActionsLock\": \"(?<currentValue>v[^\"]+)\""],
+      "depNameTemplate": "github/gh-actions-lock",
+      "datasourceTemplate": "github-releases"
+    }
+  ]
+}

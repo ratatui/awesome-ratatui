@@ -1,0 +1,5 @@
+name = "cotp"
+url = "https://github.com/replydev/cotp"
+section = "security-and-identity"
+description = "An encrypted command-line authenticator for time- and counter-based one-time passwords."
+screenshot = "https://raw.githubusercontent.com/replydev/cotp/main/img/cotp_demo.gif"

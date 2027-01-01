@@ -1,0 +1,5 @@
+name = "ratatui-garnish"
+url = "https://github.com/franklaranja/ratatui-garnish"
+section = "utilities"
+description = "A powerful composition system for Ratatui widgets."
+screenshot = "https://raw.githubusercontent.com/franklaranja/ratatui-garnish/main/images/borders.webp"

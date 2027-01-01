@@ -1,0 +1,5 @@
+name = "reeve"
+url = "https://github.com/yetidevworks/reeve"
+section = "containers-and-orchestration"
+description = "Manages a local web stack as per-user services: Caddy, Apache or nginx, per-vhost PHP-FPM versions, databases, local SSL, and wildcard DNS."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/reeve/main/screenshot.png"

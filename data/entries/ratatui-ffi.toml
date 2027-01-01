@@ -1,0 +1,4 @@
+name = "ratatui-ffi"
+url = "https://github.com/holo-q/ratatui-ffi"
+section = "bindings"
+description = "Foreign Function Interface bindings for Ratatui."

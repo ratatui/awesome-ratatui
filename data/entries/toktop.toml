@@ -1,0 +1,5 @@
+name = "toktop"
+url = "https://github.com/htin1/toktop"
+section = "usage-and-cost-tracking"
+description = "A terminal dashboard for monitoring OpenAI and Anthropic token usage and costs."
+screenshot = "https://vhs.charm.sh/vhs-2oaQsyOnZGZSgoxN13DrQS.gif"

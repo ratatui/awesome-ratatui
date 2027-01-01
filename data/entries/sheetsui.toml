@@ -1,0 +1,5 @@
+name = "sheetsui"
+url = "https://github.com/zaphar/sheetsui"
+section = "files-data-and-documents"
+description = "A terminal based spreadsheet application."
+screenshot = "https://raw.githubusercontent.com/zaphar/sheetsui/main/assets/screenshot.png"

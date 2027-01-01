@@ -1,0 +1,5 @@
+name = "basalt"
+url = "https://github.com/erikjuhani/basalt"
+section = "notes-and-journaling"
+description = "Obsidian note manager."
+screenshot = "https://raw.githubusercontent.com/erikjuhani/basalt/main/assets/dark/demo.avif"

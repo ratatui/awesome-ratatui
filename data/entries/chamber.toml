@@ -1,0 +1,5 @@
+name = "chamber"
+url = "https://github.com/mikeleppane/chamber"
+section = "security-and-identity"
+description = "A TUI for managing secrets."
+screenshot = "https://raw.githubusercontent.com/mikeleppane/chamber/main/images/main.png"

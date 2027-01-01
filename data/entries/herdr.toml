@@ -1,0 +1,5 @@
+name = "herdr"
+url = "https://github.com/herdrdev/herdr"
+section = "agent-sessions-and-orchestration"
+description = "A runtime and multiplexer for running and supervising terminal coding agents."
+screenshot = "https://github.com/user-attachments/assets/043ec09f-4bdd-41d5-aee0-8fda6b83e267"

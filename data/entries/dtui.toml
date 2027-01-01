@@ -1,0 +1,5 @@
+name = "dtui"
+url = "https://github.com/Troels51/dtui"
+section = "build-packages-and-debugging"
+description = "Inspects D-Bus system and session state."
+screenshot = "https://raw.githubusercontent.com/Troels51/dtui/main/images/dtui.png"

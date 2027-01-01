@@ -1,0 +1,5 @@
+name = "ratiform"
+url = "https://crates.io/crates/ratiform"
+section = "input-navigation-and-layout"
+description = "A stateful form widget with typed field identifiers, so your data model stays your own, not the library's."
+screenshot = "https://github.com/user-attachments/assets/8bd8d183-d46e-4234-9619-c64f2dac3124"

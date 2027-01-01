@@ -1,0 +1,5 @@
+name = "Texo"
+url = "https://github.com/hexaquarks/texo"
+section = "files-data-and-documents"
+description = "A LaTeX resume editor with live PDF preview and optional AI assistance."
+screenshot = "https://raw.githubusercontent.com/hexaquarks/texo/main/assets/workspace-example.png"

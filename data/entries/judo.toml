@@ -1,0 +1,5 @@
+name = "judo"
+url = "https://github.com/giacomopiccinini/judo"
+section = "tasks-projects-and-calendars"
+description = "A multi-database TUI for ToDo lists."
+screenshot = "https://raw.githubusercontent.com/giacomopiccinini/judo/main/assets/demo.gif"

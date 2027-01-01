@@ -1,0 +1,28 @@
+---
+import { entriesIn, sections } from "../lib/data";
+
+interface Props {
+  /** The section being viewed, if any; nav links then go to section pages. */
+  current?: string;
+}
+
+const { current } = Astro.props;
+const href = (id: string) => (current === undefined ? `/#${id}` : `/s/${id}/`);
+---
+
+<nav class="section-nav" aria-label="Sections">
+  <p class="nav-title">Sections</p>
+  <ul>
+    {
+      sections.map((section) => (
+        <li class={`nav-level-${section.level}`}>
+          <a href={href(section.id)} aria-current={section.id === current ? "page" : undefined}>
+            {section.emoji && <span class="emoji">{section.emoji}</span>}
+            <span class="nav-name">{section.name}</span>
+            <span class="nav-count">{entriesIn(section.id).length}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

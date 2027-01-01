@@ -1,0 +1,5 @@
+name = "agent-monitor"
+url = "https://github.com/danielfnfaria/agent-manager"
+section = "agent-sessions-and-orchestration"
+description = "A read-only terminal monitor for running AI coding agents (Claude Code, Antigravity CLI, and OpenCode) with live sub-agent trees and animated pixel-art mascots."
+screenshot = "https://raw.githubusercontent.com/danielfnfaria/agent-manager/main/assets/demo.gif"

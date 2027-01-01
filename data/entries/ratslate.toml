@@ -1,0 +1,5 @@
+name = "ratslate"
+url = "https://github.com/azihsoyn/ratslate"
+section = "books-video-and-creative-media"
+description = "An infinite-canvas whiteboard driven by the mouse."
+screenshot = "https://raw.githubusercontent.com/azihsoyn/ratslate/main/demo.gif"

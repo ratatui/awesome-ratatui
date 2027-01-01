@@ -1,0 +1,5 @@
+name = "superseedr"
+url = "https://github.com/Jagalite/superseedr"
+section = "remote-access-apis-and-file-transfer"
+description = "BitTorrent client with themes, BitTorrent v2, and VPN-aware Docker setups."
+screenshot = "https://raw.githubusercontent.com/Jagalite/superseedr-assets/main/superseedr_landing.webp"

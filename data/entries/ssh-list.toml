@@ -1,0 +1,5 @@
+name = "ssh-list"
+url = "https://github.com/akinoiro/ssh-list"
+section = "remote-access-apis-and-file-transfer"
+description = "SSH connection manager."
+screenshot = "https://raw.githubusercontent.com/akinoiro/ssh-list/main/images/demo.gif"

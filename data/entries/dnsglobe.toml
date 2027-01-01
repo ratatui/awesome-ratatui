@@ -1,0 +1,5 @@
+name = "dnsglobe"
+url = "https://github.com/514-labs/dnsglobe"
+section = "network-operations-and-infrastructure"
+description = "Global DNS propagation checker querying 34 resolvers worldwide, with a world map."
+screenshot = "https://raw.githubusercontent.com/514-labs/dnsglobe/main/demo/demo.gif"

@@ -1,0 +1,5 @@
+name = "WOPR TUI 2026"
+url = "https://github.com/ankurCES/WOPR_TUI_2026"
+section = "games-and-entertainment"
+description = "A WarGames-inspired Cold War simulation TUI with AI-powered scenarios, DEFCON escalation, and multi-language intelligence intercepts."
+screenshot = "https://raw.githubusercontent.com/ankurCES/WOPR_TUI_2026/main/screenshots/gameplay-comms.png"

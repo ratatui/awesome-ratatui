@@ -1,0 +1,5 @@
+name = "NoctaVox"
+url = "https://github.com/Jaxx497/noctavox"
+section = "players-and-streaming-clients"
+description = "A lightweight, customizable TUI music player for local files."
+screenshot = "https://raw.githubusercontent.com/Jaxx497/NoctaVox/master/docs/header.gif"

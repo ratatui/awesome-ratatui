@@ -1,0 +1,5 @@
+name = "tracker"
+url = "https://github.com/ShenMian/tracker"
+section = "science-math-and-exploration"
+description = "A terminal-based real-time satellite tracking and orbit prediction application."
+screenshot = "https://raw.githubusercontent.com/ShenMian/tracker/main/docs/screenshot_1.png"

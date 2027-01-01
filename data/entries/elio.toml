@@ -1,0 +1,5 @@
+name = "elio"
+url = "https://github.com/elio-fm/elio"
+section = "files-data-and-documents"
+description = "Snappy, batteries-included file manager."
+screenshot = "https://raw.githubusercontent.com/elio-fm/elio/main/examples/themes/default/screenshot.webp"

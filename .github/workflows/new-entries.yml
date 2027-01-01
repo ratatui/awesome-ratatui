@@ -1,53 +1,64 @@
 name: New entries
 
-# Checks projects added to README.md and leaves a friendly PR comment on
-# failure. This uses pull_request_target so it can comment, and checks out only
-# the trusted base commit; the script reads the PR diff through the GitHub API.
+# Checks projects added to README.md, and labels the pull request with the result:
+# - "still baking": a project is too new. A comment explains why, and a daily run
+#   checks it again until it's ready.
+# - "needs manual check": an entry doesn't link to GitHub, so it can't be measured.
+#
+# Maintainers can add "exception" to list a project anyway. The next run then
+# clears the other two labels. A failed run means the check itself broke.
+#
+# This uses pull_request_target because pull requests from forks otherwise get a
+# read-only token, which can't comment. To keep that safe:
+# - Only code from the base branch is checked out and run. Never check out, build
+#   or run anything from the pull request here. The check reads its diff through
+#   the GitHub API and treats it as text.
+# - The token can only read the repository and write to pull requests.
+#
+# GitHub blocks this event by default on public repositories. An Actions policy in
+# the repository settings allows it for this file only.
 on:
+  # Safe for the reasons above.
+  # zizmor: ignore[dangerous-triggers]
   pull_request_target:
     branches: [main]
     paths: [README.md]
+  # Check the pull requests that are still baking again.
+  schedule:
+    - cron: "30 17 * * *"
+  workflow_dispatch:
+    inputs:
+      pull_request:
+        description: Pull request number. Leave empty to check all that are still baking.
+        required: false
+        type: string
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || inputs.pull_request || 'baking' }}
   cancel-in-progress: true
 
-permissions:
-  contents: read
-  issues: write
-  pull-requests: write
-
-# Cargo scripts (`cargo -Zscript`) are still nightly-only. A dated nightly keeps
-# the build from breaking when nightly changes, and keeps the cache valid until
-# this date is bumped.
-env:
-  RUST_TOOLCHAIN: nightly-2026-11-25
+permissions: {}
 
 jobs:
   check:
     name: Check new entries
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: write # to label and comment on the pull request
     steps:
+      # With no ref, pull_request_target checks out the latest base branch commit,
+      # so pull requests opened before this code changed still work.
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@v7.0.1
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
-      - name: Install Rust ${{ env.RUST_TOOLCHAIN }}
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # master
-        with:
-          toolchain: ${{ env.RUST_TOOLCHAIN }}
-      # Cargo builds scripts under ~/.cargo/build, so caching it with the
-      # registry skips recompiling the dependencies on every run.
-      - name: Cache cargo script build
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: |
-            ~/.cargo/registry
-            ~/.cargo/build
-          key: new-entries-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('.github/scripts/check-new-entries.rs') }}
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2.9.3
       - name: Check project age and activity
-        run: cargo "+$RUST_TOOLCHAIN" -Zscript .github/scripts/check-new-entries.rs "$PR_NUMBER"
+        # With no number, this checks every pull request that is still baking.
+        run: cargo run --locked -- ${PR_NUMBER:+"$PR_NUMBER"}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_NUMBER: ${{ github.event.pull_request.number || inputs.pull_request }}

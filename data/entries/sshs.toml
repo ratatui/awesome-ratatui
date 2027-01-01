@@ -1,0 +1,5 @@
+name = "sshs"
+url = "https://github.com/quantumsheep/sshs"
+section = "remote-access-apis-and-file-transfer"
+description = "Browse and connect to hosts from your ~/.ssh/config."
+screenshot = "https://raw.githubusercontent.com/quantumsheep/sshs/master/.github/demo/demo.gif"

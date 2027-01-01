@@ -1,0 +1,5 @@
+name = "Papr"
+url = "https://github.com/AfrozSaqlain/Papr"
+section = "reading-and-learning"
+description = "Find, download, and organize arXiv papers."
+screenshot = "https://raw.githubusercontent.com/AfrozSaqlain/Papr/main/assets/papr2.gif"

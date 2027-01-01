@@ -1,0 +1,5 @@
+name = "crmux"
+url = "https://github.com/maedana/crmux"
+section = "agent-sessions-and-orchestration"
+description = "A TUI viewer for monitoring and managing multiple Claude Code sessions in tmux."
+screenshot = "https://raw.githubusercontent.com/maedana/crmux/main/demos/demo.gif"

@@ -1,0 +1,5 @@
+name = "lazyide"
+url = "https://github.com/TysonLabs/lazyide"
+section = "code-search-editing-and-review"
+description = "IDE-style editor that works over SSH."
+screenshot = "https://raw.githubusercontent.com/TysonLabs/lazyide/main/demo.gif"

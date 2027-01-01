@@ -1,0 +1,5 @@
+name = "perch"
+url = "https://github.com/ricardodantas/perch"
+section = "communications-and-social"
+description = "Social client for Mastodon and Bluesky."
+screenshot = "https://raw.githubusercontent.com/ricardodantas/perch/main/screenshots/01-timeline.png"

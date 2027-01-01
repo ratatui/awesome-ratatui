@@ -1,0 +1,5 @@
+name = "systemd-manager-tui"
+url = "https://github.com/matheus-git/systemd-manager-tui"
+section = "os-storage-and-package-management"
+description = "A program for managing systemd services through a TUI."
+screenshot = "https://raw.githubusercontent.com/matheus-git/systemd-manager-tui/main/assets/systemd-manager-tui.gif"

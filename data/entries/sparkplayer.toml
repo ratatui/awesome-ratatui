@@ -1,0 +1,5 @@
+name = "sparkplayer"
+url = "https://github.com/dividebysandwich/sparkplayer/tree/main"
+section = "players-and-streaming-clients"
+description = "A fun terminal based media player with album art and video support."
+screenshot = "https://github.com/user-attachments/assets/6f7388cb-c2fb-4b06-8d11-93f82e916906"

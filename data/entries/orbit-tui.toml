@@ -1,0 +1,5 @@
+name = "orbit-tui"
+url = "https://github.com/ziuus/orbit-tui"
+section = "monitoring-diagnostics-and-logs"
+description = "Keyboard-driven terminal system dashboard (~3MB, 0.5% CPU) with CPU, memory, disk, network, GPU, processes, and audio visualizer."
+screenshot = "https://raw.githubusercontent.com/ziuus/orbit-tui/main/docs/orbit-demo.gif"

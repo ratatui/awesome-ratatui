@@ -1,0 +1,5 @@
+name = "commandOK"
+url = "https://github.com/64bit/commandOK"
+section = "assistants-chat-and-models"
+description = "A Spotlight-like terminal command generator powered by major large-language-model providers."
+screenshot = "https://raw.githubusercontent.com/64bit/commandOK/refs/heads/main/commandok.gif"

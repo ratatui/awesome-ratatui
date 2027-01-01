@@ -1,0 +1,5 @@
+name = "xnano"
+url = "https://github.com/hsaeed3/xnano"
+section = "frameworks"
+description = "A declarative terminal framework for Python built on ratatui & ratzilla."
+screenshot = "https://raw.githubusercontent.com/hsaeed3/xnano-examples/main/assets/xnano-showcase-dark.gif"

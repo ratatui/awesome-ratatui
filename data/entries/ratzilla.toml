@@ -1,0 +1,5 @@
+name = "ratzilla"
+url = "https://github.com/ratatui/ratzilla"
+section = "frameworks"
+description = "Build terminal-themed web applications with Ratatui and WebAssembly."
+screenshot = "https://raw.githubusercontent.com/ratatui/ratzilla/main/assets/ratzilla.gif"

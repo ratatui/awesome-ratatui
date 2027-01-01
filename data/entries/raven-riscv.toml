@@ -1,0 +1,5 @@
+name = "Raven-RiscV"
+url = "https://github.com/Gaok1/Raven-RiscV"
+section = "science-math-and-exploration"
+description = "RISC-V simulator and IDE for learning assembly."
+screenshot = "https://raw.githubusercontent.com/Gaok1/Raven-RiscV/main/docs/assets/raven-example.gif"

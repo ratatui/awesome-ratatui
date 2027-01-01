@@ -1,0 +1,5 @@
+name = "pgmon"
+url = "https://github.com/nbari/pgmon"
+section = "batch-database-and-cluster-operations"
+description = "A TUI for monitoring PostgreSQL databases."
+screenshot = "https://raw.githubusercontent.com/nbari/pgmon/main/pgmon.png"

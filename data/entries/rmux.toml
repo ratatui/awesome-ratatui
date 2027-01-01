@@ -1,0 +1,4 @@
+name = "rmux"
+url = "https://github.com/Helvesec/rmux"
+section = "terminal-workflow"
+description = "Terminal multiplexer with a typed SDK for driving CLI and TUI apps."

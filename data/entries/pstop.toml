@@ -1,0 +1,5 @@
+name = "pstop"
+url = "https://github.com/psmux/pstop"
+section = "monitoring-diagnostics-and-logs"
+description = "An htop-style monitor for Windows with per-core CPU bars and a tree view."
+screenshot = "https://raw.githubusercontent.com/psmux/pstop/master/pstop-demo.gif"

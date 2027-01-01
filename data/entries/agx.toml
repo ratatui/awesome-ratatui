@@ -1,0 +1,5 @@
+name = "agx"
+url = "https://github.com/brevity1swos/agx"
+section = "build-packages-and-debugging"
+description = "A step-through debugger for AI agent execution traces."
+screenshot = "https://raw.githubusercontent.com/brevity1swos/agx/main/assets/demo.gif"

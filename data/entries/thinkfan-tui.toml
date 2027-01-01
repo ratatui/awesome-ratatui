@@ -1,0 +1,5 @@
+name = "thinkfan-tui"
+url = "https://github.com/karjonas/thinkfan-tui"
+section = "hardware-and-embedded"
+description = "A terminal-based Linux application for fan control and temperature monitoring on ThinkPad laptops."
+screenshot = "https://raw.githubusercontent.com/karjonas/thinkfan-tui/main/screenshot.gif"

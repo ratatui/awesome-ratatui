@@ -1,0 +1,5 @@
+name = "cretopass"
+url = "https://github.com/Dmitrytuk/cretopass"
+section = "security-and-identity"
+description = "An offline password manager that stores a tree of secrets with custom fields in a single age-encrypted file."
+screenshot = "https://raw.githubusercontent.com/Dmitrytuk/cretopass/master/docs/demo.gif"

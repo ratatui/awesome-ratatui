@@ -1,0 +1,5 @@
+name = "workspace-climate-control"
+url = "https://github.com/dmtrKovalenko/workspace-climate-control"
+section = "hardware-and-embedded"
+description = "CO2 sensor dashboard for an open-source sensor."
+screenshot = "https://raw.githubusercontent.com/dmtrKovalenko/workspace-climate-control/main/docs/screenshot.png"

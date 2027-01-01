@@ -1,0 +1,5 @@
+name = "tui-spinner"
+url = "https://github.com/sorinirimies/tui-spinner"
+section = "effects-feedback-and-overlays"
+description = "Customizable spinner widgets with linear, braille ring, bar, and glyph styles."
+screenshot = "https://raw.githubusercontent.com/sorinirimies/tui-spinner/main/examples/vhs/generated/spinner-demo.gif"

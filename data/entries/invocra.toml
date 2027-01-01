@@ -1,0 +1,5 @@
+name = "Invocra"
+url = "https://github.com/dsszs3333/invocra"
+section = "source-control-and-collaboration"
+description = "A terminal dashboard for GitLab CI across projects and servers, with per-project branch selection, searchable logs, and job actions."
+screenshot = "https://raw.githubusercontent.com/dsszs3333/invocra/main/assets/ci-workflow.gif"

@@ -1,0 +1,5 @@
+name = "vib"
+url = "https://github.com/ayanchavand/vib"
+section = "files-data-and-documents"
+description = "A terminal file browser with LocalSend built in, for managing, organizing and transferring files across devices."
+screenshot = "https://raw.githubusercontent.com/ayanchavand/vib/main/assets/img1.png"

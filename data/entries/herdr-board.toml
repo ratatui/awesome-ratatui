@@ -1,0 +1,5 @@
+name = "herdr-board"
+url = "https://github.com/nelsonPires5/herdr-board"
+section = "agent-sessions-and-orchestration"
+description = "A Kanban board whose cards dispatch prompts to AI agents."
+screenshot = "https://raw.githubusercontent.com/nelsonPires5/herdr-board/main/docs/assets/readme/board-overview.png"

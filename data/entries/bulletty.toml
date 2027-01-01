@@ -1,0 +1,5 @@
+name = "bulletty"
+url = "https://github.com/crocidb/bulletty"
+section = "reading-and-learning"
+description = "Feed reader that stores articles as Markdown."
+screenshot = "https://raw.githubusercontent.com/crocidb/bulletty/main/img/screenshot.gif"

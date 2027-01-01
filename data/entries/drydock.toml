@@ -1,0 +1,5 @@
+name = "drydock"
+url = "https://github.com/yetidevworks/drydock"
+section = "source-control-and-collaboration"
+description = "A live dashboard for a fleet of Git repos, showing what's uncommitted, unpushed, and unreleased across all of them."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/drydock/main/screenshot.png"

@@ -1,0 +1,4 @@
+name = "ratatui-ts"
+url = "https://github.com/holo-q/ratatui-ts"
+section = "bindings"
+description = "TypeScript bindings for ratatui."

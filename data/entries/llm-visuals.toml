@@ -1,0 +1,4 @@
+name = "llm-visuals"
+url = "https://github.com/DingoOz/llm-visuals"
+section = "assistants-chat-and-models"
+description = "A live truecolor dashboard for a local LLM: tokens per second, GPUs, context and mixture-of-experts routing."

@@ -1,0 +1,5 @@
+name = "termixer"
+url = "https://github.com/l00sed/termixer"
+section = "audio-tools-and-production"
+description = "A two-deck mixer with sample pads and a sequencer."
+screenshot = "https://raw.githubusercontent.com/l00sed/termixer/main/screenshot.gif"

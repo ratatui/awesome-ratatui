@@ -1,0 +1,5 @@
+name = "atlassian"
+url = "https://github.com/BiteFoundry/atlassian"
+section = "tasks-projects-and-calendars"
+description = "Unified Jira and Confluence TUI, CLI, HTTP API, and MCP server with local SQLite FTS5 search and inline image previews."
+screenshot = "https://bitefoundry.dev/assets/demos/atlassian.gif"

@@ -1,0 +1,5 @@
+name = "TomeShelf"
+url = "https://github.com/Tuareg0xFFFF/TomeShelf-PUB-"
+section = "books-video-and-creative-media"
+description = "A client for Audiobookshelf audiobooks and podcasts, with cover images, offline downloads, and media keys."
+screenshot = "https://raw.githubusercontent.com/Tuareg0xFFFF/TomeShelf-PUB-/main/screenshots/linux/apps.webp"

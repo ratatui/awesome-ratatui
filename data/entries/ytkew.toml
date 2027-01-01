@@ -1,0 +1,5 @@
+name = "ytkew"
+url = "https://github.com/dtDhruv/ytkew"
+section = "players-and-streaming-clients"
+description = "A YouTube Music player inspired by kew."
+screenshot = "https://raw.githubusercontent.com/dtDhruv/ytkew/main/assets/ytkew_track_1.png"

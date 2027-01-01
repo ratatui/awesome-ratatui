@@ -1,0 +1,5 @@
+name = "lazyrsync"
+url = "https://github.com/westpoint-io/lazyrsync"
+section = "os-storage-and-package-management"
+description = "A TUI for rsync: reusable profiles, a dry-run diff preview, and live run progress."
+screenshot = "https://raw.githubusercontent.com/westpoint-io/lazyrsync/main/assets/preview.gif"

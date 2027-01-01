@@ -1,0 +1,5 @@
+name = "FlowLens"
+url = "https://github.com/power4j/flowlens"
+section = "network-operations-and-infrastructure"
+description = "A cross-platform network traffic analyzer with process, IP, and outbound-domain attribution."
+screenshot = "https://raw.githubusercontent.com/power4j/flowlens/main/assets/screen/screen-main.jpg"

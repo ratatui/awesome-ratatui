@@ -1,0 +1,5 @@
+name = "rigtop"
+url = "https://github.com/akivajp/rigtop"
+section = "monitoring-diagnostics-and-logs"
+description = "System monitor for workstations, laptops and NAS with storage health, per-process GPU memory and many hosts over SSH."
+screenshot = "https://raw.githubusercontent.com/akivajp/rigtop/main/docs/images/rigtop-tui-tour.gif"

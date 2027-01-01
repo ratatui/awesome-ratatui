@@ -1,0 +1,5 @@
+name = "deputui"
+url = "https://github.com/twiddler/deputui"
+section = "build-packages-and-debugging"
+description = "Review and install JavaScript package updates from npm."
+screenshot = "https://github.com/user-attachments/assets/f69533fc-7c89-4208-a0c1-e81c75dbc6fd"

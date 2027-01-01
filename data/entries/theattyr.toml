@@ -1,0 +1,5 @@
+name = "theattyr"
+url = "https://github.com/orhun/theattyr"
+section = "games-and-entertainment"
+description = "A terminal theater for playing VT100 text art and animations."
+screenshot = "https://raw.githubusercontent.com/orhun/theattyr/main/demo/theattyr-demo1.gif"

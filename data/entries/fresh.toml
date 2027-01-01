@@ -1,0 +1,5 @@
+name = "fresh"
+url = "https://github.com/sinelaw/fresh"
+section = "code-search-editing-and-review"
+description = "Terminal IDE and text editor that is fast and easy to pick up."
+screenshot = "https://raw.githubusercontent.com/sinelaw/fresh/master/docs/fresh-demo2.gif"

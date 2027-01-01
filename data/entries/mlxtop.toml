@@ -1,0 +1,5 @@
+name = "mlxtop"
+url = "https://github.com/maximpri/mlxtop"
+section = "assistants-chat-and-models"
+description = "A top for local LLM engines like Ollama, llama.cpp, vLLM and MLX, showing memory, GPU and tokens per second with a diagnosis of what slows the model."
+screenshot = "https://raw.githubusercontent.com/maximpri/mlxtop/main/assets/demo/mlxtop-demo.gif"

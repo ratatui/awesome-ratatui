@@ -1,0 +1,5 @@
+name = "Tree Ring Memory"
+url = "https://github.com/TerminallyLazy/Tree-Ring-Memory"
+section = "assistants-chat-and-models"
+description = "A local-first memory system for AI agents with SQLite full-text search, auditing, forgetting, consolidation, and a Ratatui operator console."
+screenshot = "https://raw.githubusercontent.com/TerminallyLazy/Tree-Ring-Memory/main/docs/assets/readme-tui-dashboard.png"

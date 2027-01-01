@@ -1,0 +1,4 @@
+name = "pyratatui"
+url = "https://github.com/programmersd21/pyratatui"
+section = "bindings"
+description = "Python bindings for Ratatui, implemented in Rust with PyO3."

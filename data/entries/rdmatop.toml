@@ -1,0 +1,5 @@
+name = "rdmatop"
+url = "https://github.com/uccl-project/rdmatop"
+section = "monitoring-diagnostics-and-logs"
+description = "An htop-like monitor for RDMA networking."
+screenshot = "https://raw.githubusercontent.com/uccl-project/rdmatop/main/images/rdmatop.gif"

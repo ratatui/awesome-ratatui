@@ -1,0 +1,5 @@
+name = "omnyssh"
+url = "https://github.com/timhartmann7/omnyssh"
+section = "remote-access-apis-and-file-transfer"
+description = "SSH client and server manager with a metrics dashboard, tabbed terminal, and SFTP."
+screenshot = "https://raw.githubusercontent.com/timhartmann7/omnyssh/main/assets/demo.gif"

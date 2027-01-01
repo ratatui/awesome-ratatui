@@ -1,0 +1,5 @@
+name = "twitch-tui"
+url = "https://github.com/Xithrius/twitch-tui"
+section = "communications-and-social"
+description = "Twitch chat in the terminal."
+screenshot = "https://raw.githubusercontent.com/Xithrius/twitch-tui/main/assets/preview.png"

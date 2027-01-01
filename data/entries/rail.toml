@@ -1,0 +1,5 @@
+name = "rail"
+url = "https://github.com/vitosans/rail"
+section = "communications-and-social"
+description = "A local-first terminal mail client for Gmail and Microsoft 365."
+screenshot = "https://raw.githubusercontent.com/vitosans/rail/main/assets/screenshots/tour.gif"

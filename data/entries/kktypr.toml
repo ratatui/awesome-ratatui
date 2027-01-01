@@ -1,0 +1,5 @@
+name = "kktypr"
+url = "https://github.com/kk376/kktypr"
+section = "reading-and-learning"
+description = "Terminal touch typing academy and developer code syntax trainer in pure Rust."
+screenshot = "https://raw.githubusercontent.com/kk376/kktypr/main/screenshots/07-developer-syntax-drill.png"

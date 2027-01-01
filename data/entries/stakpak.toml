@@ -1,0 +1,5 @@
+name = "Stakpak"
+url = "https://github.com/stakpak/agent"
+section = "coding-agents"
+description = "AI DevOps agent to help you secure, deploy, and maintain production-ready infrastructure."
+screenshot = "https://raw.githubusercontent.com/stakpak/agent/main/assets/stakpak-overview.gif"

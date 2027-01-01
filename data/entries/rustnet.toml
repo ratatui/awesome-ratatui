@@ -1,0 +1,5 @@
+name = "rustnet"
+url = "https://github.com/domcyrus/rustnet"
+section = "network-operations-and-infrastructure"
+description = "A cross-platform network monitoring tool with deep packet inspection."
+screenshot = "https://raw.githubusercontent.com/domcyrus/rustnet/main/assets/rustnet.gif"

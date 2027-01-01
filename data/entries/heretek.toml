@@ -1,0 +1,5 @@
+name = "heretek"
+url = "https://github.com/wcampbell0x2a/heretek"
+section = "build-packages-and-debugging"
+description = "GDB dashboard for reverse engineering."
+screenshot = "https://raw.githubusercontent.com/wcampbell0x2a/heretek/master/images/readme.gif"

@@ -1,0 +1,5 @@
+name = "enimtui"
+url = "https://codeberg.org/tranzystorekk/enimtui"
+section = "games-and-entertainment"
+description = "Terminal-based minesweeper knockoff."
+screenshot = "https://codeberg.org/tranzystorekk/enimtui/raw/branch/main/assets/demo.gif"

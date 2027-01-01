@@ -1,0 +1,5 @@
+name = "forgetop"
+url = "https://github.com/magna-nz/forgetop"
+section = "source-control-and-collaboration"
+description = "Pull requests, work items, and CI pipelines from GitHub, GitLab, Azure DevOps, Bitbucket, Linear, and Jira in one queue."
+screenshot = "https://raw.githubusercontent.com/magna-nz/forgetop/main/docs/terminal-live.gif"

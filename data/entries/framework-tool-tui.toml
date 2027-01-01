@@ -1,0 +1,5 @@
+name = "framework-tool-tui"
+url = "https://github.com/grouzen/framework-tool-tui"
+section = "hardware-and-embedded"
+description = "A TUI for controlling and monitoring Framework Computers hardware."
+screenshot = "https://raw.githubusercontent.com/grouzen/framework-tool-tui/main/docs/screenshots/demo-v0.7.2.gif"

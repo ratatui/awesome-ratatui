@@ -1,0 +1,5 @@
+name = "projclean"
+url = "https://github.com/sigoden/projclean"
+section = "files-data-and-documents"
+description = "Cleanup tool for project dependencies and build artifacts."
+screenshot = "https://github.com/sigoden/projclean/assets/4012553/82c28551-6d68-4e56-8565-f7aee1987723"

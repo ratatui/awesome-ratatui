@@ -1,0 +1,5 @@
+name = "herdr-sidebar"
+url = "https://github.com/alexarthurs/herdr-sidebar"
+section = "agent-sessions-and-orchestration"
+description = "A file explorer and Git source control sidebar plugin for herdr."
+screenshot = "https://raw.githubusercontent.com/alexarthurs/herdr-sidebar/main/plugins/herdr-sidebar/docs/media/hero.png"

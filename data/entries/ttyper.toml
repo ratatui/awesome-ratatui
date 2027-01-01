@@ -1,0 +1,5 @@
+name = "ttyper"
+url = "https://github.com/max-niederman/ttyper"
+section = "reading-and-learning"
+description = "Terminal-based typing test."
+screenshot = "https://raw.githubusercontent.com/max-niederman/ttyper/main/resources/recording.gif"

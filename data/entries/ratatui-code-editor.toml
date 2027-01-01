@@ -1,0 +1,5 @@
+name = "ratatui-code-editor"
+url = "https://github.com/vipmax/ratatui-code-editor"
+section = "text-images-and-terminals"
+description = "A code editor with syntax highlighting powered by tree-sitter."
+screenshot = "https://raw.githubusercontent.com/vipmax/ratatui-code-editor/master/demo.gif"

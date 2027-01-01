@@ -1,0 +1,5 @@
+name = "netscanner"
+url = "https://github.com/Chleba/netscanner"
+section = "network-operations-and-infrastructure"
+description = "Network scanning tool."
+screenshot = "https://raw.githubusercontent.com/Chleba/netscanner/main/demo.gif"

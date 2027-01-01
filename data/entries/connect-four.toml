@@ -1,0 +1,5 @@
+name = "Connect-four"
+url = "https://github.com/jesper-olsen/connect-four"
+section = "games-and-entertainment"
+description = "Connect-four; interactive game + perfect solver."
+screenshot = "https://raw.githubusercontent.com/jesper-olsen/connect-four/main/demo.gif"

@@ -1,0 +1,5 @@
+name = "Franking"
+url = "https://github.com/blackopsrepl/Franking"
+section = "communications-and-social"
+description = "A TUI email client with an app-owned IMAP/SMTP engine, PGP and S/MIME, and a local maildir backend."
+screenshot = "https://raw.githubusercontent.com/blackopsrepl/Franking/main/assets/screenshots/envelope-list.png"

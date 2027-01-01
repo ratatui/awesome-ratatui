@@ -1,0 +1,5 @@
+name = "ratatui-comfy-toaster"
+url = "https://crates.io/crates/ratatui-comfy-toaster"
+section = "effects-feedback-and-overlays"
+description = "An advanced toast-notification engine for terminal UI applications."
+screenshot = "https://raw.githubusercontent.com/comfy-home/misc-RatatuiComfyToaster/main/assets/examples/0-MessageOnly.png"

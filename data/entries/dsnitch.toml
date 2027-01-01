@@ -1,0 +1,5 @@
+name = "dsnitch"
+url = "https://github.com/infomaniac777/dsnitch"
+section = "network-operations-and-infrastructure"
+description = "Real-time network and DNS egress inspector TUI for Docker containers powered by eBPF."
+screenshot = "https://raw.githubusercontent.com/infomaniac777/dsnitch/main/res/demo.gif"

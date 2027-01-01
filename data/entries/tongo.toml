@@ -1,0 +1,5 @@
+name = "tongo"
+url = "https://github.com/drewzemke/tongo"
+section = "databases"
+description = "A TUI for MongoDB."
+screenshot = "https://raw.githubusercontent.com/drewzemke/tongo/main/assets/recordings/demo.gif"

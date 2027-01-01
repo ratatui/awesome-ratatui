@@ -1,0 +1,5 @@
+name = "snipt"
+url = "https://github.com/snipt/snipt"
+section = "terminal-workflow"
+description = "A text snippet expansion tool with a TUI for managing snippets."
+screenshot = "https://raw.githubusercontent.com/snipt/snipt/main/assets/images/snipt-tui-screenshot.png"

@@ -1,0 +1,5 @@
+name = "jellyfin-tui"
+url = "https://github.com/dhonus/jellyfin-tui"
+section = "players-and-streaming-clients"
+description = "A music streaming client for Jellyfin."
+screenshot = "https://raw.githubusercontent.com/dhonus/jellyfin-tui/main/.github/screen.jpeg"

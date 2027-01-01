@@ -1,0 +1,5 @@
+name = "ratatui-fretboard"
+url = "https://crates.io/crates/ratatui-fretboard"
+section = "charts-and-data-display"
+description = "Displays musical note positions on a fretboard."
+screenshot = "https://raw.githubusercontent.com/orhun/tuitar/main/assets/tuitar-fretboard-live.gif"

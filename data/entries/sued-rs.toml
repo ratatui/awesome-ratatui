@@ -1,0 +1,5 @@
+name = "sued-rs"
+url = "https://github.com/Danilo-Guedes/sued-rs"
+section = "games-and-entertainment"
+description = "A horror-themed recreation of SueD, the 2000s Brazilian prank oracle."
+screenshot = "https://raw.githubusercontent.com/Danilo-Guedes/sued-rs/main/docs/screenshots/intro_sangue.png"

@@ -1,0 +1,5 @@
+name = "cctrail"
+url = "https://github.com/vladkens/cctrail"
+section = "usage-and-cost-tracking"
+description = "Active time, tokens and estimated cost per project from the local history of Claude Code, Codex, pi and other coding agents."
+screenshot = "https://raw.githubusercontent.com/vladkens/cctrail/main/docs/images/demo.gif"

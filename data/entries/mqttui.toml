@@ -1,0 +1,5 @@
+name = "mqttui"
+url = "https://github.com/EdJoPaTo/mqttui"
+section = "network-operations-and-infrastructure"
+description = "A terminal client for subscribing to and publishing messages over MQTT."
+screenshot = "https://raw.githubusercontent.com/EdJoPaTo/mqttui/main/media/tui.png"

@@ -1,0 +1,4 @@
+name = "trill"
+url = "https://github.com/junaydirfan/trill"
+section = "players-and-streaming-clients"
+description = "A lean Spotify client that plays through Spotify's own player, with synced lyrics, an EQ and local suggestions."

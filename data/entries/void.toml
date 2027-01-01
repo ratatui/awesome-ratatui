@@ -1,0 +1,5 @@
+name = "void"
+url = "https://github.com/p6laris/Void"
+section = "focus-habits-and-time"
+description = "A focus app with built-in task management, streak tracking, and customizable break schedules."
+screenshot = "https://raw.githubusercontent.com/p6laris/Void/main/assets/showcase.png"

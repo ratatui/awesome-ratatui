@@ -1,0 +1,5 @@
+name = "metrocity"
+url = "https://github.com/Itz-Agasta/metrocity"
+section = "games-and-entertainment"
+description = "Animated pixel-art idle scenes that take over your shell until a keypress."
+screenshot = "https://raw.githubusercontent.com/Itz-Agasta/metrocity/main/docs/media/demo.webp"

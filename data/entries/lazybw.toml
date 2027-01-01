@@ -1,0 +1,5 @@
+name = "lazybw"
+url = "https://github.com/SyscallBrain/lazybw"
+section = "security-and-identity"
+description = "A keyboard-first TUI for the Bitwarden vault, built on the official Bitwarden CLI."
+screenshot = "https://raw.githubusercontent.com/SyscallBrain/lazybw/main/book/src/images/demo.gif"

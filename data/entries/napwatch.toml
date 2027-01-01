@@ -1,0 +1,5 @@
+name = "napwatch"
+url = "https://github.com/Tuguberk/napwatch"
+section = "hardware-and-embedded"
+description = "Diagnoses and controls macOS power/battery behavior: dark wakes, Power Nap, live drain rate, and per-process power draw."
+screenshot = "https://raw.githubusercontent.com/Tuguberk/napwatch/main/screenshots/main.png"

@@ -1,0 +1,5 @@
+name = "rusty-krab-manager"
+url = "https://github.com/aryakaul/rusty-krab-manager"
+section = "focus-habits-and-time"
+description = "A terminal time-management TUI inspired by the Pomodoro technique."
+screenshot = "https://raw.githubusercontent.com/aryakaul/rusty-krab-manager/master/assets/example_scrot.png"

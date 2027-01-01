@@ -1,0 +1,5 @@
+name = "jwt-ui"
+url = "https://github.com/jwt-rs/jwt-ui"
+section = "security-and-identity"
+description = "A command line UI for decoding/encoding JSON Web Tokens."
+screenshot = "https://raw.githubusercontent.com/jwt-rs/jwt-ui/main/screenshots/decoder.png"

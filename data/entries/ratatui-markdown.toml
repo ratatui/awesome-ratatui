@@ -1,0 +1,4 @@
+name = "ratatui-markdown"
+url = "https://github.com/celestia-island/ratatui-markdown"
+section = "text-images-and-terminals"
+description = "A Rust library providing markdown rendering, Mermaid diagrams, syntax highlighting, collapsible JSON/TOML tree views, and a rich hybrid scroll system."

@@ -1,0 +1,4 @@
+name = "crosstui"
+url = "https://github.com/matrixfrog/crossword"
+section = "games-and-entertainment"
+description = "Terminal-based crossword puzzle player."

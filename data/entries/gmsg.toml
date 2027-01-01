@@ -1,0 +1,5 @@
+name = "gmsg"
+url = "https://github.com/olorikendrick/gmsg"
+section = "assistants-chat-and-models"
+description = "Generate, edit, and commit AI-powered Git commit messages from a single TUI."
+screenshot = "https://github.com/user-attachments/assets/fe77704f-4b55-4e45-bd03-a894a4706824"

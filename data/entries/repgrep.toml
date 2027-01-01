@@ -1,0 +1,5 @@
+name = "repgrep"
+url = "https://github.com/acheronfail/repgrep"
+section = "code-search-editing-and-review"
+description = "An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line."
+screenshot = "https://raw.githubusercontent.com/acheronfail/repgrep/master/doc/demo.png"

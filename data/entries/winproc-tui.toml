@@ -1,0 +1,5 @@
+name = "winproc-tui"
+url = "https://github.com/TX230/winproc-tui"
+section = "monitoring-diagnostics-and-logs"
+description = "Process monitoring tool with live metrics, time-series graphs, A/B comparison."
+screenshot = "https://raw.githubusercontent.com/TX230/winproc-tui/main/assets/screenshots/main-screen.png"

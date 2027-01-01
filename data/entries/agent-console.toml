@@ -1,0 +1,5 @@
+name = "agent-console"
+url = "https://github.com/buhuipao/agent-console"
+section = "agent-sessions-and-orchestration"
+description = "A local dashboard for Codex and Claude Code."
+screenshot = "https://raw.githubusercontent.com/buhuipao/agent-console/main/docs/assets/demo.gif"

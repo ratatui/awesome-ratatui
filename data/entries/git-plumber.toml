@@ -1,0 +1,5 @@
+name = "git-plumber"
+url = "https://github.com/ejiektpobehuk/git-plumber"
+section = "source-control-and-collaboration"
+description = "Explores Git internals."
+screenshot = "https://raw.githubusercontent.com/ejiektpobehuk/git-plumber/preview-assets/git-plumber.gif"

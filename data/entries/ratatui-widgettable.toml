@@ -1,0 +1,5 @@
+name = "ratatui-widgettable"
+url = "https://crates.io/crates/ratatui-widgettable"
+section = "charts-and-data-display"
+description = "A table widget whose cells can contain arbitrary widgets."
+screenshot = "https://raw.githubusercontent.com/gold-silver-copper/ratatui-widgettable/master/assets/demo.webp"

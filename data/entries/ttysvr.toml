@@ -1,0 +1,5 @@
+name = "ttysvr"
+url = "https://github.com/cxreiff/ttysvr"
+section = "games-and-entertainment"
+description = "Screen saver for your terminal."
+screenshot = "https://assets.cxreiff.com/github/ttysvr_bubbles.gif"

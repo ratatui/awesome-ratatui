@@ -1,0 +1,5 @@
+name = "partly-claudy"
+url = "https://github.com/taho-inc/partly-claudy"
+section = "agent-sessions-and-orchestration"
+description = "Terminal view of Claude status page (status.claude.com)."
+screenshot = "https://raw.githubusercontent.com/taho-inc/partly-claudy/main/screenshots/partly-claudy.gif"

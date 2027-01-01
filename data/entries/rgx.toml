@@ -1,0 +1,5 @@
+name = "rgx"
+url = "https://github.com/brevity1swos/rgx"
+section = "code-search-editing-and-review"
+description = "A terminal regex debugger with real-time matching, 3 engines, capture group highlighting, replace mode, and plain-English explanations."
+screenshot = "https://raw.githubusercontent.com/brevity1swos/rgx/main/assets/demo.gif"

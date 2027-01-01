@@ -1,0 +1,5 @@
+name = "atuin"
+url = "https://github.com/atuinsh/atuin"
+section = "terminal-workflow"
+description = "A shell history manager with fast search and optional sync."
+screenshot = "https://atuin-demos.pages.dev/search-dark.webp"

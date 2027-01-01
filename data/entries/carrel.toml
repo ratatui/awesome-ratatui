@@ -1,0 +1,5 @@
+name = "carrel"
+url = "https://github.com/VaHughes/carrel"
+section = "files-data-and-documents"
+description = "A markdown reader with a file-list home screen, clickable links and folding, and search that survives resize."
+screenshot = "https://raw.githubusercontent.com/VaHughes/carrel/main/assets/screenshot.png"

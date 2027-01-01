@@ -1,0 +1,5 @@
+name = "hncli"
+url = "https://github.com/pierreyoda/hncli"
+section = "reading-and-learning"
+description = "Hacker News read-only TUI."
+screenshot = "https://raw.githubusercontent.com/pierreyoda/hncli/main/screenshots/home-screen.png"

@@ -1,0 +1,5 @@
+name = "gwm"
+url = "https://github.com/kbrdn1/gwm-cli"
+section = "source-control-and-collaboration"
+description = "A Git worktree manager: CLI and TUI in one binary, native libgit2, per-repo declarative bootstrap, and AI agent session tracking."
+screenshot = "https://raw.githubusercontent.com/kbrdn1/gwm-cli/main/docs/2.tui/_assets/hero.png"

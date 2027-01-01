@@ -1,0 +1,4 @@
+name = "ratatui-go"
+url = "https://github.com/holo-q/ratatui-go"
+section = "bindings"
+description = "Go bindings for ratatui."

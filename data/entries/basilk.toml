@@ -1,0 +1,5 @@
+name = "basilk"
+url = "https://github.com/GabAlpha/basilk"
+section = "tasks-projects-and-calendars"
+description = "A TUI to manage your tasks with minimal kanban logic."
+screenshot = "https://raw.githubusercontent.com/GabAlpha/basilk/master/assets/basilk.gif"

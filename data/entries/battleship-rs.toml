@@ -1,0 +1,5 @@
+name = "Battleship.rs"
+url = "https://github.com/deepu105/battleship-rs"
+section = "games-and-entertainment"
+description = "Terminal-based Battleship game."
+screenshot = "https://raw.githubusercontent.com/deepu105/battleship-rs/main/demo.gif"

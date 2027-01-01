@@ -1,0 +1,5 @@
+name = "xleak"
+url = "https://github.com/bgreenwell/xleak"
+section = "files-data-and-documents"
+description = "Excel viewer with search and formula display."
+screenshot = "https://raw.githubusercontent.com/bgreenwell/xleak/devel/assets/demo.gif"

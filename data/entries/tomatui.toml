@@ -1,0 +1,5 @@
+name = "Tomatui"
+url = "https://github.com/Hiro-Chiba/tomatui"
+section = "focus-habits-and-time"
+description = "A terminal Pomodoro timer with a one-line mode, a full-screen display, and local focus statistics."
+screenshot = "https://raw.githubusercontent.com/Hiro-Chiba/tomatui/main/assets/demo.gif"

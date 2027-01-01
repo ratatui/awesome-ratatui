@@ -1,0 +1,5 @@
+name = "rada"
+url = "https://github.com/FormikaDesk/rada-fm"
+section = "files-data-and-documents"
+description = "A terminal file manager that shows a plan before every operation, with a journal, undo and crash recovery."
+screenshot = "https://raw.githubusercontent.com/FormikaDesk/rada-fm/main/docs/media/demo-panels.gif"

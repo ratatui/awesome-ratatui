@@ -1,0 +1,5 @@
+name = "rataflow"
+url = "https://crates.io/crates/rataflow"
+section = "charts-and-data-display"
+description = "Interactive node-based graph editor widgets."
+screenshot = "https://raw.githubusercontent.com/furkankly/rataflow/main/assets/overview.gif"

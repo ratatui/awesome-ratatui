@@ -1,0 +1,5 @@
+name = "term-rustdoc"
+url = "https://github.com/zjp-CN/term-rustdoc"
+section = "text-images-and-terminals"
+description = "A TUI for Rust docs that aims to improve the UX on tree view and generic code."
+screenshot = "https://github.com/zjp-CN/term-rustdoc/assets/25300418/62166720-ba49-49af-9da4-77faaef03d02"

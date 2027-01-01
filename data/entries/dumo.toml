@@ -1,0 +1,5 @@
+name = "dumo"
+url = "https://github.com/iddey/dumo"
+section = "frameworks"
+description = "An embedded-graphics backend that is built on [mplusfonts](https://github.com/iddey/mplusfonts) and has kanji support."
+screenshot = "https://raw.githubusercontent.com/iddey/dumo/main/assets/ratatui-tabs-cropped.gif"

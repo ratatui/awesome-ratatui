@@ -1,0 +1,5 @@
+name = "faro"
+url = "https://github.com/harababurel/faro"
+section = "communications-and-social"
+description = "An unofficial Signal client for the terminal, built for tmux and SSH."
+screenshot = "https://raw.githubusercontent.com/harababurel/faro/main/docs/images/faro-demo.gif"

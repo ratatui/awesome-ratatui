@@ -1,0 +1,5 @@
+name = "trippy"
+url = "https://github.com/fujiapple852/trippy"
+section = "network-operations-and-infrastructure"
+description = "Network diagnostic tool."
+screenshot = "https://raw.githubusercontent.com/fujiapple852/trippy/master/assets/0.12.0/demo.gif"

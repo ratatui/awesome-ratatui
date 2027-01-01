@@ -1,0 +1,5 @@
+name = "ratclone"
+url = "https://github.com/SyscallBrain/ratclone"
+section = "remote-access-apis-and-file-transfer"
+description = "Browse rclone remotes in one or two panes, and copy or move between them with transfers that keep running in the background."
+screenshot = "https://raw.githubusercontent.com/SyscallBrain/ratclone/main/book/src/images/dual-pane.png"

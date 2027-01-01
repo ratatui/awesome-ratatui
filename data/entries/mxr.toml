@@ -1,0 +1,4 @@
+name = "mxr"
+url = "https://github.com/planetaryescape/mxr"
+section = "communications-and-social"
+description = "Local-first email client with Vim-style navigation, multi-account sync, and full-text search."

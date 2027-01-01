@@ -1,0 +1,5 @@
+name = "DEADLINE"
+url = "https://github.com/pinkpixel-dev/deadline"
+section = "games-and-entertainment"
+description = "A haunted late-90s BBS text adventure for your terminal."
+screenshot = "https://raw.githubusercontent.com/pinkpixel-dev/deadline/main/deadline.gif"

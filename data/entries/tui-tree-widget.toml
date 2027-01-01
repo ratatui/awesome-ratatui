@@ -1,0 +1,5 @@
+name = "tui-tree-widget"
+url = "https://crates.io/crates/tui-tree-widget"
+section = "input-navigation-and-layout"
+description = "A tree view."
+screenshot = "https://raw.githubusercontent.com/EdJoPaTo/tui-rs-tree-widget/main/media/screenshot.png"

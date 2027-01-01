@@ -1,0 +1,5 @@
+name = "claudectl"
+url = "https://github.com/mercurialsolo/claudectl"
+section = "agent-sessions-and-orchestration"
+description = "Mission control for multiple Claude Code sessions with live dashboard, cost tracking, and budget enforcement."
+screenshot = "https://raw.githubusercontent.com/mercurialsolo/claudectl/main/assets/hive-demo.gif"

@@ -1,0 +1,5 @@
+name = "hustle-tracker"
+url = "https://github.com/adolfousier/hustle-tracker"
+section = "focus-habits-and-time"
+description = "A privacy-first TUI to track what apps you use and how long you spend on them."
+screenshot = "https://raw.githubusercontent.com/adolfousier/hustle-tracker/main/src/screenshots/hustle-tracker-demo.png"

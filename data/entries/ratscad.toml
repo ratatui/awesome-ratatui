@@ -1,0 +1,5 @@
+name = "ratscad"
+url = "https://github.com/qewer33/ratscad"
+section = "science-math-and-exploration"
+description = "CAD tool for the terminal."
+screenshot = "https://raw.githubusercontent.com/qewer33/ratscad/main/assets/screenshot_full.png"

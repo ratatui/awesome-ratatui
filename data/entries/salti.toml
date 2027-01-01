@@ -1,0 +1,5 @@
+name = "salti"
+url = "https://github.com/Sam-Sims/salti"
+section = "science-math-and-exploration"
+description = "A fast, feature rich multiple sequence alignment browser for FASTA files, built for the terminal."
+screenshot = "https://raw.githubusercontent.com/Sam-Sims/salti/main/assets/command_palette.gif"

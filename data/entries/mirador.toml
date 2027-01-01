@@ -1,0 +1,5 @@
+name = "mirador"
+url = "https://github.com/jchultarsky/mirador"
+section = "tasks-projects-and-calendars"
+description = "A personal dashboard with world clocks, calendar, weather, tasks, notes, a market watchlist and live CPU and network graphs."
+screenshot = "https://raw.githubusercontent.com/jchultarsky/mirador/main/docs/demo.gif"

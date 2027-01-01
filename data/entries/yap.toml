@@ -1,0 +1,5 @@
+name = "yap"
+url = "https://github.com/nullstalgia/yap"
+section = "hardware-and-embedded"
+description = "Friendly serial terminal."
+screenshot = "https://raw.githubusercontent.com/nullstalgia/yap/master/demos/yap-1.png"

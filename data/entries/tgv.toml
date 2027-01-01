@@ -1,0 +1,5 @@
+name = "tgv"
+url = "https://github.com/zeqianli/tgv"
+section = "science-math-and-exploration"
+description = "A terminal genome browser with Vim-style navigation."
+screenshot = "https://github.com/user-attachments/assets/d1132b5d-7719-4e84-9f3f-a3d53c06293f"

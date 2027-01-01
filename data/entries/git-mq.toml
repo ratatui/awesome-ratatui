@@ -1,0 +1,4 @@
+name = "git-mq"
+url = "https://github.com/stefanpenner/git-mq"
+section = "source-control-and-collaboration"
+description = "Local PRs, stacked worktrees and a merge queue in Git refs."

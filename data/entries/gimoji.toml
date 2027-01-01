@@ -1,0 +1,5 @@
+name = "gimoji"
+url = "https://github.com/zeenix/gimoji"
+section = "source-control-and-collaboration"
+description = "Makes it easy to add emojis to your Git commit messages."
+screenshot = "https://raw.githubusercontent.com/zeenix/gimoji/main/screencast.gif"

@@ -1,0 +1,5 @@
+name = "TermiRs"
+url = "https://github.com/caelansar/termirs"
+section = "remote-access-apis-and-file-transfer"
+description = "A modern, async SSH terminal client."
+screenshot = "https://raw.githubusercontent.com/caelansar/termirs/master/assets/demo.gif"

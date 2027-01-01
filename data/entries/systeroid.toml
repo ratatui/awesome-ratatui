@@ -1,0 +1,5 @@
+name = "systeroid"
+url = "https://github.com/orhun/systeroid"
+section = "os-storage-and-package-management"
+description = "A terminal UI for reading and changing Linux kernel parameters."
+screenshot = "https://raw.githubusercontent.com/orhun/systeroid/main/assets/systeroid-demo.gif"

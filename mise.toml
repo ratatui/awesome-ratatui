@@ -1,0 +1,63 @@
+# The tools that check this repo, for CI and local use. mise.lock records the
+# checksum of each download. See docs/github-actions.md before changing a version.
+
+# Older versions may not be able to read mise.lock.
+min_version = "2026.12.14"
+
+# Install only what mise.lock records. This applies to the tools below, not to the ones in your
+# global mise config.
+[tool_config]
+locked = true
+
+[tools]
+"github:github/gh-actions-lock" = { version = "0.5.1", bin = "gh-actions-lock" }
+arbitre = "3.1.0"
+shellcheck = "0.12.0" # arbitre runs it on the scripts in `run:` steps
+typos = "1.53.0"
+# The site (site/): keep in step with site/.node-version and packageManager in site/package.json.
+node = "26.15.1"
+pnpm = "12.30.1"
+
+[tasks.check]
+description = "Run the checks that CI requires, except the link check"
+depends = ["check:*"]
+
+[tasks."check:list"]
+description = "Check the format of README.md"
+run = "npx --yes awesome-lint"
+
+[tasks."check:readme"]
+description = "Check that README.md matches the files in data/"
+run = "cargo run --locked --bin readme -- --check"
+
+[tasks.readme]
+description = "Generate README.md from the files in data/"
+run = "cargo run --locked --bin readme"
+
+[tasks.stats]
+description = "Fetch stars and downloads into data/stats.json (needs GITHUB_TOKEN)"
+run = "cargo run --locked --bin stats"
+
+[tasks.screenshots]
+description = "Download and convert missing screenshots into data/screenshots (as LFS pointers)"
+run = "scripts/screenshots.sh"
+
+[tasks."check:typos"]
+description = "Check spelling"
+run = "typos"
+
+[tasks."check:workflows"]
+description = "Check the GitHub Actions workflows"
+run = "arbitre"
+
+[tasks."check:actions-lock"]
+description = "Check that actions.lock matches the workflows"
+run = "gh-actions-lock --verify"
+
+[tasks."check:crate"]
+description = "Test the new entries check"
+run = "cargo test --locked"
+
+[tasks.lock-actions]
+description = "Update actions.lock after changing a workflow's actions"
+run = "gh-actions-lock"

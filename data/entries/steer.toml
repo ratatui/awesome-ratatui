@@ -1,0 +1,5 @@
+name = "steer"
+url = "https://github.com/BrendanGraham14/steer"
+section = "coding-agents"
+description = "A coding agent with a Ratatui front end and a multi-provider agent core."
+screenshot = "https://github.com/user-attachments/assets/5a31ccc9-6a96-4005-ab5a-ae3aa7ae34c4"

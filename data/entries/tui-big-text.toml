@@ -1,0 +1,5 @@
+name = "tui-big-text"
+url = "https://crates.io/crates/tui-big-text"
+section = "text-images-and-terminals"
+description = "Displays big text using the `font8x8` crate."
+screenshot = "https://vhs.charm.sh/vhs-7DFJFGwBEnUjjLCFSqwEm9.gif"

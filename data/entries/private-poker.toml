@@ -1,0 +1,5 @@
+name = "private_poker"
+url = "https://github.com/theOGognf/private_poker"
+section = "games-and-entertainment"
+description = "A poker library, server, client, and TUI."
+screenshot = "https://raw.githubusercontent.com/theOGognf/private_poker/main/assets/demo.gif"

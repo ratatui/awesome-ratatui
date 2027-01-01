@@ -1,0 +1,5 @@
+name = "taskfinder"
+url = "https://crates.io/crates/taskfinder"
+section = "tasks-projects-and-calendars"
+description = "Extract and display tasks from plain text files, hooking into your default terminal-based editor for editing."
+screenshot = "https://kdwarn.net/static/images/tf_demo/tf-2.14-pre-release.mp4"

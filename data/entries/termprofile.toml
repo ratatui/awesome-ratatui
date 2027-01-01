@@ -1,0 +1,4 @@
+name = "termprofile"
+url = "https://github.com/aschey/termprofile"
+section = "utilities"
+description = "Detect and handle terminal color/styling support. Supports converting Ratatui color and style objects."

@@ -1,0 +1,5 @@
+name = "mxmon"
+url = "https://github.com/yusufmo1/mxmon"
+section = "hardware-and-embedded"
+description = "Sudoless Apple Silicon monitor with per-process watts, a live chassis heat map, and a JSON contract for scripts and agents."
+screenshot = "https://raw.githubusercontent.com/yusufmo1/mxmon/main/docs/overview-neon.png"

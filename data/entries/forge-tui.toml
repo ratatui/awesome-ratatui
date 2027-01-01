@@ -1,0 +1,5 @@
+name = "Forge TUI"
+url = "https://github.com/creature-studio/forge"
+section = "source-control-and-collaboration"
+description = "Terminal file manager, Git client, code search, and integrated terminal with mouse and keyboard support."
+screenshot = "https://raw.githubusercontent.com/creature-studio/forge/master/web/public/assets/current/workspace.webp"

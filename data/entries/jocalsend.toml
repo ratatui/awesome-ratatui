@@ -1,0 +1,4 @@
+name = "JocalSend"
+url = "https://git.kittencollective.com/nebkor/joecalsend"
+section = "remote-access-apis-and-file-transfer"
+description = "Peer to peer local file and data transfer, compatible with [LocalSend](https://github.com/localsend/localsend)"

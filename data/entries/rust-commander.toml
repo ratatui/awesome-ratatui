@@ -1,0 +1,4 @@
+name = "Rust Commander"
+url = "https://github.com/hbbio/rc"
+section = "files-data-and-documents"
+description = "Dual-pane file manager with Midnight Commander keys, live directory updates and read-only SFTP browsing."

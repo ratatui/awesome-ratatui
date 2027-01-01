@@ -1,0 +1,4 @@
+name = "sc-cli"
+url = "https://github.com/lnds/sc-cli"
+section = "tasks-projects-and-calendars"
+description = "A TUI for Shortcut (formerly know as Clubhouse) a project management tool for teams."

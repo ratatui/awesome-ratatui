@@ -2,30 +2,22 @@ name: Links
 
 # How this workflow works:
 #
-# - Pull requests run a blocking link check, so newly introduced broken links
-#   appear as a normal check failure before the PR is merged.
-# - The daily scheduled run uses the same check after links have had time to
-#   break externally. It does not fail the workflow; instead, the report is
-#   passed to the issue job below.
-# - Manual runs behave like pull-request runs and fail on broken links.
-# - PR runs share a concurrency group, so updating a PR cancels its stale check.
-#   Scheduled and manual runs use the branch/ref as their group instead.
-# - Only the issue job can write issues. Keeping that permission off the checker
-#   job means pull requests can run with read-only repository access.
+# - The daily run finds links that broke after they were merged. Broken links don't
+#   fail the run; the report is passed to the issue job below.
+# - Manual runs fail on broken links instead of opening an issue.
+# - Pull requests are checked in check.yml, which only checks the links they add.
+# - Only the issue job can write issues.
 on:
-  # PR checks catch broken links introduced by a change.
-  pull_request:
-    branches: [main]
-  # The scheduled run catches links that break after a change is merged.
   schedule:
     - cron: "00 18 * * *"
   # Useful for rerunning the check without opening a PR.
   workflow_dispatch:
 
-# Cancel stale PR checks when a newer commit is pushed. A scheduled or manual run
-# gets its own group because it has no pull request number.
+permissions: {}
+
+# Only one run at a time for each branch.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -35,18 +27,21 @@ jobs:
   link-checker:
     name: Check links
     runs-on: ubuntu-latest
+    # Normally under 2 minutes, but it depends on hundreds of other sites, and timing out
+    # would lose the report.
+    timeout-minutes: 10
     outputs:
       exit_code: ${{ steps.lychee.outputs.exit_code }}
     permissions:
       contents: read
     steps:
       - name: Checkout the repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
       - name: Check links
         id: lychee
-        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           fail: ${{ github.event_name != 'schedule' }}
           failIfEmpty: true
@@ -57,30 +52,30 @@ jobs:
       # Keep the report available to the scheduled issue-creation job.
       - name: Save link checker report
         if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: lychee-report
           path: lychee/out.md
           if-no-files-found: ignore
 
   # Scheduled failures are reported as issues so they can be fixed without
-  # requiring a contributor to discover the broken URL first. PR failures remain
-  # ordinary required checks and do not receive issue-writing permissions.
+  # requiring a contributor to discover the broken URL first.
   create-issue:
     name: Report scheduled link failures
     if: github.event_name == 'schedule' && needs.link-checker.outputs.exit_code != '0'
     needs: link-checker
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     permissions:
-      issues: write
+      issues: write # to open an issue for broken links
     steps:
       - name: Download link checker report
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        uses: actions/download-artifact@v8.0.2
         with:
           name: lychee-report
           path: lychee
       - name: Create issue from report
-        uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+        uses: peter-evans/create-issue-from-file@v6.1.0
         with:
           title: Link Checker Report
           content-filepath: ./lychee/out.md

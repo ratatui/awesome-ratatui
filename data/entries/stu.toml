@@ -1,0 +1,5 @@
+name = "stu"
+url = "https://github.com/lusingander/stu"
+section = "files-data-and-documents"
+description = "A TUI for AWS S3."
+screenshot = "https://raw.githubusercontent.com/lusingander/stu/master/img/demo.gif"

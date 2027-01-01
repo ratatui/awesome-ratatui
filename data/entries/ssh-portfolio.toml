@@ -1,0 +1,5 @@
+name = "ssh-portfolio"
+url = "https://github.com/CompeyDev/ssh-portfolio"
+section = "terminal-workflow"
+description = "Portfolio served as an app over SSH."
+screenshot = "https://raw.githubusercontent.com/CompeyDev/ssh-portfolio/main/.github/assets/about.png"

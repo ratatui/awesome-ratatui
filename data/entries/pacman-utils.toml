@@ -1,0 +1,5 @@
+name = "pacman-utils"
+url = "https://github.com/ankur3-101106/pacman-utils"
+section = "os-storage-and-package-management"
+description = "A keyboard-driven Arch Linux system manager with pacman, AUR, and reflector tools."
+screenshot = "https://raw.githubusercontent.com/ankur3-101106/pacman-utils/main/img/snapshot.png"

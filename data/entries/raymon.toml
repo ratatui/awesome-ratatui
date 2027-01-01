@@ -1,0 +1,5 @@
+name = "raymon"
+url = "https://github.com/bnomei/raymon"
+section = "assistants-chat-and-models"
+description = "A terminal UI and Model Context Protocol (MCP) server for receiving and searching Ray-style debug logs."
+screenshot = "https://raw.githubusercontent.com/bnomei/raymon/main/screenshot.png"

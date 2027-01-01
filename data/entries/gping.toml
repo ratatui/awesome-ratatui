@@ -1,0 +1,5 @@
+name = "gping"
+url = "https://github.com/orf/gping/"
+section = "network-operations-and-infrastructure"
+description = "Ping tool with a graph."
+screenshot = "https://raw.githubusercontent.com/orf/gping/main/images/readme-example.gif"

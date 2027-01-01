@@ -1,0 +1,5 @@
+name = "cargo-selector"
+url = "https://github.com/lusingander/cargo-selector"
+section = "build-packages-and-debugging"
+description = "Cargo subcommand to select and execute binary/example targets."
+screenshot = "https://raw.githubusercontent.com/lusingander/cargo-selector/master/img/demo.gif"

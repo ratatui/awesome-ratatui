@@ -1,0 +1,5 @@
+name = "p2pmux"
+url = "https://github.com/pelazas/p2pmux"
+section = "terminal-workflow"
+description = "A peer-to-peer terminal multiplexer for sharing sessions across machines."
+screenshot = "https://raw.githubusercontent.com/pelazas/p2pmux/main/assets/demo.gif"

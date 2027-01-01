@@ -1,0 +1,5 @@
+name = "hacksguard"
+url = "https://github.com/Rhacknarok/hacksguard"
+section = "security-and-identity"
+description = "Static malware analysis with PE, ELF and Mach-O parsing and YARA scanning."
+screenshot = "https://raw.githubusercontent.com/Rhacknarok/hacksguard/main/assets/hacksguard.gif"

@@ -1,0 +1,5 @@
+name = "unifly"
+url = "https://github.com/hyperb1iss/unifly"
+section = "network-operations-and-infrastructure"
+description = "CLI and TUI for Ubiquiti UniFi networks with live traffic charts, topology, firewall views, an offline demo fleet, and an agent skill."
+screenshot = "https://raw.githubusercontent.com/hyperb1iss/unifly/HEAD/docs/images/cli-pipeline.png"

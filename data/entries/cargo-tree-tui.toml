@@ -1,0 +1,5 @@
+name = "cargo-tree-tui"
+url = "https://github.com/orhun/cargo-tree-tui"
+section = "build-packages-and-debugging"
+description = "Interactive tree view of your Rust dependency graph."
+screenshot = "https://raw.githubusercontent.com/orhun/cargo-tree-tui/main/assets/cargo-tree-tui.gif"

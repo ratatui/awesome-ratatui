@@ -1,0 +1,5 @@
+name = "norte"
+url = "https://github.com/compilando/norte"
+section = "files-data-and-documents"
+description = "Two-pane file manager on one Rust core: terminal, native window, CLI and MCP server for AI agents with scoped permissions."
+screenshot = "https://raw.githubusercontent.com/compilando/norte/main/docs/assets/readme/tour.webp"

@@ -1,0 +1,5 @@
+name = "toktrack"
+url = "https://github.com/mag123c/toktrack"
+section = "usage-and-cost-tracking"
+description = "A token and cost tracker for LLM usage such as Claude Code."
+screenshot = "https://raw.githubusercontent.com/mag123c/toktrack/main/assets/demo.gif"

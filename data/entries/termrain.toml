@@ -1,0 +1,5 @@
+name = "termrain"
+url = "https://github.com/iorinu/termrain"
+section = "science-math-and-exploration"
+description = "Weather forecast and rain radar."
+screenshot = "https://raw.githubusercontent.com/iorinu/termrain/main/docs/screenshots/main.png"

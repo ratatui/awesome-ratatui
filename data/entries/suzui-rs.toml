@@ -1,0 +1,5 @@
+name = "suzui-rs"
+url = "https://github.com/thatdevsherry/suzui-rs"
+section = "hardware-and-embedded"
+description = "A terminal viewer for Suzuki engine data over the Suzuki Serial Data Line."
+screenshot = "https://github.com/user-attachments/assets/00b2e278-38be-4710-a888-27c678bb7f0d"

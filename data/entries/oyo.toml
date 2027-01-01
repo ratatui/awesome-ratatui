@@ -1,0 +1,5 @@
+name = "oyo"
+url = "https://github.com/ahkohd/oyo"
+section = "code-search-editing-and-review"
+description = "Code review tool."
+screenshot = "https://raw.githubusercontent.com/ahkohd/oyo/main/docs/assets/demo.gif"

@@ -1,0 +1,5 @@
+name = "bridle"
+url = "https://github.com/neiii/bridle"
+section = "agent-sessions-and-orchestration"
+description = "A config manager for agent harnesses like Claude Code and Goose."
+screenshot = "https://raw.githubusercontent.com/neiii/bridle/master/assets/screenshot.png"

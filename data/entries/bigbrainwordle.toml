@@ -1,0 +1,5 @@
+name = "bigbrainwordle"
+url = "https://github.com/kloki/bigbrainwordle"
+section = "games-and-entertainment"
+description = "A tool to help you cheat with the daily wordle."
+screenshot = "https://raw.githubusercontent.com/kloki/bigbrainwordle/master/example.png"

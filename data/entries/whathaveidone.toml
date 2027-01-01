@@ -1,0 +1,5 @@
+name = "whathaveidone"
+url = "https://github.com/heroheman/whathaveidone"
+section = "source-control-and-collaboration"
+description = "Summarizes your Git history for daily standups."
+screenshot = "https://heroheman.github.io/whathaveidone/images/screenshot1-overview.png"

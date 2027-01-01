@@ -1,0 +1,5 @@
+name = "ratatui-toaster"
+url = "https://crates.io/crates/ratatui-toaster"
+section = "effects-feedback-and-overlays"
+description = "An extremely lightweight toast engine."
+screenshot = "https://vhs.charm.sh/vhs-WEyf76YrrGK3OgECWA3pI.gif"

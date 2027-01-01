@@ -1,0 +1,5 @@
+name = "oxker"
+url = "https://github.com/mrjackwills/oxker"
+section = "containers-and-orchestration"
+description = "Simple TUI to view & control Docker containers."
+screenshot = "https://raw.githubusercontent.com/mrjackwills/oxker/main/.github/screenshot_01.png"

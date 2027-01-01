@@ -1,0 +1,5 @@
+name = "hostkeep"
+url = "https://github.com/volodymyr-malishevskyi/hostkeep"
+section = "network-operations-and-infrastructure"
+description = "A TUI for editing /etc/hosts: toggle entries, organize them into groups, save with a diff preview and backups."
+screenshot = "https://raw.githubusercontent.com/volodymyr-malishevskyi/hostkeep/main/assets/demo.gif"

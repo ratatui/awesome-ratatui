@@ -1,0 +1,5 @@
+name = "vaultbook-lite"
+url = "https://github.com/franvault/vaultbook-lite"
+section = "finance-and-markets"
+description = "Pure-Rust, read-only Polymarket CLOB V2 L2 orderbook TUI, latency/gap monitor, deterministic shadow simulator, and local SQLite audit logger with compile-time egress host allowlisting."
+screenshot = "https://raw.githubusercontent.com/franvault/vaultbook-lite/main/docs/tui-live.png"

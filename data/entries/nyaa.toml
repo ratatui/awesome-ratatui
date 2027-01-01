@@ -1,0 +1,5 @@
+name = "nyaa"
+url = "https://github.com/Beastwick18/nyaa"
+section = "remote-access-apis-and-file-transfer"
+description = "A nyaa.si tui tool for browsing and downloading torrents."
+screenshot = "https://raw.githubusercontent.com/Beastwick18/nyaa/main/assets/tty.gif"

@@ -1,0 +1,5 @@
+name = "flawz"
+url = "https://github.com/orhun/flawz"
+section = "security-and-identity"
+description = "A TUI for browsing software vulnerabilities from the Common Vulnerabilities and Exposures (CVE) database."
+screenshot = "https://raw.githubusercontent.com/orhun/flawz/main/assets/demo.gif"

@@ -1,0 +1,4 @@
+name = "datafusion-dft"
+url = "https://github.com/datafusion-contrib/datafusion-dft"
+section = "databases"
+description = "Batteries-included CLI, TUI, and server for Apache DataFusion."

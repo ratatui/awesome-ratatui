@@ -1,0 +1,5 @@
+name = "SynapsCLI"
+url = "https://github.com/HaseebKhalid1507/SynapsCLI"
+section = "coding-agents"
+description = "Lightning fast terminal native agent harness with tools, extensions and subagents. 15MB, 2ms boot."
+screenshot = "https://github.com/user-attachments/assets/3d82937b-e486-48fd-be69-f7fe82085e70"

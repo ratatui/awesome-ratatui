@@ -1,0 +1,5 @@
+name = "rura"
+url = "https://github.com/tlipinski/rura"
+section = "terminal-workflow"
+description = "Builds shell pipelines interactively."
+screenshot = "https://vhs.charm.sh/vhs-1Fv1rbJ2qMfPYx21lF5tDG.gif"

@@ -1,0 +1,5 @@
+name = "ratatui-comfy-tabs"
+url = "https://crates.io/crates/ratatui-comfy-tabs"
+section = "input-navigation-and-layout"
+description = "A feature-rich tab navigation for TUI. Highly customizable."
+screenshot = "https://gitlab.com/comfyhome/crates/ratatui-comfy-tabs/-/raw/main/assets/demo-0-5-9.gif"

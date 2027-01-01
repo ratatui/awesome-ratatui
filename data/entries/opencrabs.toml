@@ -1,0 +1,5 @@
+name = "opencrabs"
+url = "https://github.com/opencrabs/opencrabs"
+section = "coding-agents"
+description = "An all-in-one AI agent for the terminal with TUI, CLI, and daemon modes."
+screenshot = "https://raw.githubusercontent.com/opencrabs/opencrabs/main/src/assets/split-panes.png"

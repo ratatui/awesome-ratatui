@@ -1,0 +1,5 @@
+name = "termfarm"
+url = "https://github.com/indium114/termfarm"
+section = "games-and-entertainment"
+description = "A simple idle farming game."
+screenshot = "https://raw.githubusercontent.com/indium114/termfarm/main/assets/preview.png"

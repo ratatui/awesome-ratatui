@@ -1,0 +1,5 @@
+name = "FileView"
+url = "https://github.com/Hiro-Chiba/fileview"
+section = "files-data-and-documents"
+description = "A terminal file browser with image previews, Git status, search, and an MCP server."
+screenshot = "https://raw.githubusercontent.com/Hiro-Chiba/fileview/main/assets/demo.gif"

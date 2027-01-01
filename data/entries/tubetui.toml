@@ -1,0 +1,5 @@
+name = "tubetui"
+url = "https://github.com/polblancoo/tubetui"
+section = "books-video-and-creative-media"
+description = "A YouTube client with tabs, subscriptions, and video embedded in kitty via mpv."
+screenshot = "https://raw.githubusercontent.com/polblancoo/tubetui/main/docs/preview.png"

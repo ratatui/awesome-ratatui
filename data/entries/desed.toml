@@ -1,0 +1,5 @@
+name = "desed"
+url = "https://github.com/SoptikHa2/desed"
+section = "build-packages-and-debugging"
+description = "Debugging tool for sed scripts."
+screenshot = "https://raw.githubusercontent.com/SoptikHa2/desed/master/img/desed.gif"

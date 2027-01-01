@@ -1,0 +1,5 @@
+name = "openapi-tui"
+url = "https://github.com/zaghaghi/openapi-tui"
+section = "api-clients-and-proxies"
+description = "A terminal UI for browsing and calling APIs from OpenAPI specifications."
+screenshot = "https://raw.githubusercontent.com/zaghaghi/openapi-tui/main/static/demo.gif"

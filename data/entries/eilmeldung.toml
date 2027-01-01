@@ -1,0 +1,5 @@
+name = "eilmeldung"
+url = "https://github.com/christo-auer/eilmeldung"
+section = "reading-and-learning"
+description = "A TUI RSS reader based on the news_flash library inspired by Neovim and co."
+screenshot = "https://raw.githubusercontent.com/christo-auer/eilmeldung/main/docs/images/heroshot-drop-shadow.png"

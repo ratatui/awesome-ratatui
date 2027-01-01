@@ -1,0 +1,5 @@
+name = "csvlens"
+url = "https://github.com/YS-L/csvlens"
+section = "files-data-and-documents"
+description = "Command line csv viewer."
+screenshot = "https://raw.githubusercontent.com/YS-L/csvlens/HEAD/.github/demo.gif"

@@ -1,0 +1,5 @@
+name = "gitv"
+url = "https://github.com/jayanaxhf/gitv"
+section = "source-control-and-collaboration"
+description = "A beautiful, feature-rich and performant terminal client for GitHub issues."
+screenshot = "https://vhs.charm.sh/vhs-WEyf76YrrGK3OgECWA3pI.gif"

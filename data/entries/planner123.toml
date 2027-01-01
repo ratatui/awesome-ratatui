@@ -1,0 +1,5 @@
+name = "Planner123"
+url = "https://github.com/blackopsrepl/Planner123"
+section = "tasks-projects-and-calendars"
+description = "A local-first TUI calendar with an AI planning inbox that schedules your to-dos into reviewable proposals, plus Google Calendar sync and .ics import."
+screenshot = "https://raw.githubusercontent.com/blackopsrepl/Planner123/main/assets/screenshot.png"

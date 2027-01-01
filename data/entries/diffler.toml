@@ -1,0 +1,5 @@
+name = "diffler"
+url = "https://github.com/matheusfillipe/diffler"
+section = "source-control-and-collaboration"
+description = "A magit-style git TUI where you stage, review pull requests and CI, and leave comments in the diff for your coding agent to answer."
+screenshot = "https://raw.githubusercontent.com/matheusfillipe/diffler/main/assets/demo.gif"

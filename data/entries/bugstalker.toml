@@ -1,0 +1,5 @@
+name = "BugStalker"
+url = "https://github.com/godzie44/BugStalker"
+section = "build-packages-and-debugging"
+description = "Modern rust debugger for Linux x86-64."
+screenshot = "https://raw.githubusercontent.com/godzie44/BugStalker/master/website/static/gif/overview.gif"

@@ -1,0 +1,5 @@
+name = "SakanaCode"
+url = "https://github.com/SakanaAI/SakanaCode"
+section = "coding-agents"
+description = "An extensible open-source coding agent from Sakana AI."
+screenshot = "https://raw.githubusercontent.com/SakanaAI/SakanaCode/main/assets/cli.png"

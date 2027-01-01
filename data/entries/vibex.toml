@@ -1,0 +1,5 @@
+name = "vibex"
+url = "https://github.com/vibex-ai/vibex"
+section = "coding-agents"
+description = "An agent workspace spanning terminal, desktop, and mobile."
+screenshot = "https://raw.githubusercontent.com/vibex-ai/vibex/main/docs/assets/showcase/cover-en.webp"

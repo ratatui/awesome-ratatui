@@ -1,0 +1,5 @@
+name = "wordl"
+url = "https://github.com/palerdot/wordl-rs"
+section = "games-and-entertainment"
+description = "Terminal-based Wordle game. Web like experience with keyboard hints and guess reveal animations."
+screenshot = "https://raw.githubusercontent.com/palerdot/wordl-rs/master/wordl.gif"

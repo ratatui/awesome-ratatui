@@ -1,0 +1,5 @@
+name = "llmrace"
+url = "https://github.com/dfbustosus/llmrace"
+section = "assistants-chat-and-models"
+description = "Races cloud and local LLMs head-to-head, comparing latency, throughput and cost live, with statistical regression checks for CI."
+screenshot = "https://raw.githubusercontent.com/dfbustosus/llmrace/main/docs/demo-tui.gif"

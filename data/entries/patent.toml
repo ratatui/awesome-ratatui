@@ -1,0 +1,5 @@
+name = "patent"
+url = "https://github.com/r14dd/patent"
+section = "assistants-chat-and-models"
+description = "A prior-art search for developer-tool ideas with an AI-generated verdict."
+screenshot = "https://vhs.charm.sh/vhs-2nc9g3XRuTkvUhFxuk3EJh.gif"

@@ -1,0 +1,5 @@
+name = "yscan"
+url = "https://github.com/yetidevworks/yscan"
+section = "network-operations-and-infrastructure"
+description = "A TUI-first network scanner with ARP, mDNS, and SSDP discovery."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/yscan/main/yscan-screenshot.png"

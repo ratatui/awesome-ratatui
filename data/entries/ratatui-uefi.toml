@@ -1,0 +1,5 @@
+name = "ratatui-uefi"
+url = "https://github.com/reubeno/tui-uefi"
+section = "frameworks"
+description = "A Ratatui backend for drawing terminal UIs in pre-boot UEFI environments."
+screenshot = "https://github.com/user-attachments/assets/29a559ff-f2c3-4059-8725-95602fdcba63"

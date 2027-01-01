@@ -1,0 +1,5 @@
+name = "tui-shader"
+url = "https://crates.io/crates/tui-shader"
+section = "effects-feedback-and-overlays"
+description = "A widget that computes styles at runtime using GPU shaders."
+screenshot = "https://raw.githubusercontent.com/pemattern/tui-shader/main/assets/demo.gif"

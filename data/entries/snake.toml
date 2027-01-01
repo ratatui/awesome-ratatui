@@ -1,0 +1,4 @@
+name = "Snake"
+url = "https://github.com/kriskw1999/ratatui-snake"
+section = "games-and-entertainment"
+description = "Simple terminal based snake game."

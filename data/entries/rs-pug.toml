@@ -1,0 +1,5 @@
+name = "rs-pug"
+url = "https://github.com/JustRoccat/rs-pug"
+section = "players-and-streaming-clients"
+description = "A Neovim-inspired asynchronous music player with a reactive audio visualizer."
+screenshot = "https://raw.githubusercontent.com/JustRoccat/rs-pug/main/screenshots/00-image.png"

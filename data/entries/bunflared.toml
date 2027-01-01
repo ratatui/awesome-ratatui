@@ -1,0 +1,5 @@
+name = "bunflared"
+url = "https://github.com/mirkobozzetto/bunflared"
+section = "remote-access-apis-and-file-transfer"
+description = "Share localhost on a temporary public HTTPS link through a Cloudflare quick tunnel, with a live traffic dashboard."
+screenshot = "https://raw.githubusercontent.com/mirkobozzetto/bunflared/main/docs/demo/dashboard.gif"

@@ -1,0 +1,5 @@
+name = "ratifact"
+url = "https://github.com/adolfousier/ratifact"
+section = "build-packages-and-debugging"
+description = "Track and manage build artifacts from multiple programming languages."
+screenshot = "https://raw.githubusercontent.com/adolfousier/ratifact/main/src/screenshots/ratifact-demo.GIF"

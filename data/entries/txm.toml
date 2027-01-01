@@ -1,0 +1,5 @@
+name = "txm"
+url = "https://github.com/thatmagicalcat/txm"
+section = "science-math-and-exploration"
+description = "Math expression rendering engine."
+screenshot = "https://raw.githubusercontent.com/thatmagicalcat/txm/main/screenshots/0.png"

@@ -1,0 +1,5 @@
+name = "procnetmon"
+url = "https://github.com/DaCatBeam/procnetmon"
+section = "network-operations-and-infrastructure"
+description = "A TUI for monitoring real-time network stats on Linux systems."
+screenshot = "https://raw.githubusercontent.com/DaCatBeam/procnetmon/main/docs/demo.gif"

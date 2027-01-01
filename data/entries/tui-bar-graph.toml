@@ -1,0 +1,5 @@
+name = "tui-bar-graph"
+url = "https://crates.io/crates/tui-bar-graph"
+section = "charts-and-data-display"
+description = "A bar graph widget for Ratatui."
+screenshot = "https://vhs.charm.sh/vhs-1sx9Ht6NzU6e28Cl51jJVv.gif"

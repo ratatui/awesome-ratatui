@@ -1,0 +1,5 @@
+name = "git-time-machine"
+url = "https://github.com/dinakars777/git-time-machine"
+section = "source-control-and-collaboration"
+description = "Visual Git reflog TUI for undoing Git mistakes."
+screenshot = "https://raw.githubusercontent.com/dinakars777/git-time-machine/main/demo.gif"

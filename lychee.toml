@@ -1,0 +1,5 @@
+# Read automatically by lychee in .github/workflows/links.yml.
+
+# The README template's relative links resolve from the repo root once it is rendered into
+# README.md, which lychee already checks.
+exclude_path = ['data/readme-template\.md$']

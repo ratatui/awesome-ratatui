@@ -1,0 +1,5 @@
+name = "LangSpan"
+url = "https://github.com/Langspan/LangSpan.dev"
+section = "agent-sessions-and-orchestration"
+description = "A terminal interface for coordinating Claude Code and Codex agents in one Git checkout."
+screenshot = "https://raw.githubusercontent.com/Langspan/LangSpan.dev/main/docs/assets/recordings/story.gif"

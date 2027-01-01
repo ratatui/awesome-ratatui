@@ -1,0 +1,5 @@
+name = "trex"
+url = "https://github.com/blackopsrepl/trex"
+section = "terminal-workflow"
+description = "A fast tmux session manager with fuzzy finding, per session stats and AI Agent tracking."
+screenshot = "https://raw.githubusercontent.com/blackopsrepl/trex/main/screenshot.png"

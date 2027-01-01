@@ -1,0 +1,5 @@
+name = "deadbranch"
+url = "https://github.com/armgabrielyan/deadbranch"
+section = "source-control-and-collaboration"
+description = "A TUI for cleaning stale Git branches safely."
+screenshot = "https://raw.githubusercontent.com/armgabrielyan/deadbranch/main/demo/interactive.gif"

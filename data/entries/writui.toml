@@ -1,0 +1,4 @@
+name = "writui"
+url = "https://github.com/aakashns/writui"
+section = "notes-and-journaling"
+description = "A Markdown writing app with an encrypted local vault, named versions, and mouse and keyboard controls."

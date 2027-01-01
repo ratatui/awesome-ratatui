@@ -1,0 +1,5 @@
+name = "usbtree"
+url = "https://github.com/gnomeria/usbtree"
+section = "hardware-and-embedded"
+description = "Live USB device tree that needs no root or libusb."
+screenshot = "https://raw.githubusercontent.com/gnomeria/usbtree/main/docs/screenshots/demo.gif"

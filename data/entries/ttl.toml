@@ -1,0 +1,5 @@
+name = "ttl"
+url = "https://github.com/lance0/ttl"
+section = "network-operations-and-infrastructure"
+description = "Traceroute with live per-hop stats and ASN/geo lookup."
+screenshot = "https://raw.githubusercontent.com/lance0/ttl/master/docs/demo.gif"

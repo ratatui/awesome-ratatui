@@ -1,0 +1,5 @@
+name = "glim"
+url = "https://github.com/junkdog/glim"
+section = "source-control-and-collaboration"
+description = "Monitor GitLab continuous integration and delivery pipelines and projects."
+screenshot = "https://raw.githubusercontent.com/junkdog/glim/main/screenshots/gitlab_pipelines.png"

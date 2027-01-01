@@ -1,0 +1,5 @@
+name = "tuigreet"
+url = "https://github.com/tuigreet/tuigreet"
+section = "os-storage-and-package-management"
+description = "Graphical console greeter for greetd."
+screenshot = "https://raw.githubusercontent.com/tuigreet/tuigreet/master/contrib/assets/screenshot.png"

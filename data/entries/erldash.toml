@@ -1,0 +1,5 @@
+name = "erldash"
+url = "https://github.com/sile/erldash"
+section = "monitoring-diagnostics-and-logs"
+description = "A simple, terminal-based Erlang dashboard."
+screenshot = "https://raw.githubusercontent.com/sile/erldash/main/erldash.gif"

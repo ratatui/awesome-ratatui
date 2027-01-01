@@ -1,0 +1,5 @@
+name = "lpl"
+url = "https://github.com/SOF3/lpl"
+section = "science-math-and-exploration"
+description = "Command-line plotting for real-time CSV and JSON streams."
+screenshot = "https://sof3.github.io/lpl/sinusoidal.gif"

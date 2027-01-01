@@ -1,0 +1,5 @@
+name = "nereid"
+url = "https://github.com/bnomei/nereid"
+section = "assistants-chat-and-models"
+description = "Create and explore Mermaid diagrams with AI agents through a terminal UI and Model Context Protocol server."
+screenshot = "https://raw.githubusercontent.com/bnomei/nereid/main/screenshot.png"

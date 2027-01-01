@@ -1,0 +1,5 @@
+name = "Rivet Git"
+url = "https://github.com/ririv/rvgit"
+section = "source-control-and-collaboration"
+description = "A terminal dashboard for multiple Git repositories that lets you search and run the Git actions available for the selected repo."
+screenshot = "https://raw.githubusercontent.com/ririv/rvgit/main/docs/media/dashboard.png"

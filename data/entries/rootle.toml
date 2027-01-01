@@ -1,0 +1,5 @@
+name = "rootle"
+url = "https://github.com/rootledev/rootle"
+section = "source-control-and-collaboration"
+description = "A modal TUI for browsing GitHub and other source-control services with column views and syntax-highlighted previews."
+screenshot = "https://rootle.dev/assets/demo.gif"

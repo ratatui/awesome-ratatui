@@ -1,0 +1,4 @@
+name = "tui-markdown"
+url = "https://github.com/joshka/tui-markdown"
+section = "utilities"
+description = "Converts Markdown into Ratatui text."

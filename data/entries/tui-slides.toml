@@ -1,0 +1,5 @@
+name = "tui-slides"
+url = "https://github.com/Chleba/tui-slides"
+section = "books-video-and-creative-media"
+description = "Terminal presentation program with modern TUI."
+screenshot = "https://raw.githubusercontent.com/Chleba/tui-slides/main/tui-slides.png"

@@ -1,0 +1,5 @@
+name = "tui-globe"
+url = "https://github.com/d10n/tui-globe"
+section = "charts-and-data-display"
+description = "A 3D globe widget rendered in the terminal with Braille characters."
+screenshot = "https://raw.githubusercontent.com/wiki/d10n/tui-globe/img/tui-globe.gif"

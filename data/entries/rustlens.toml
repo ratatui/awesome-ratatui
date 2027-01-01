@@ -1,0 +1,5 @@
+name = "Rustlens"
+url = "https://github.com/yashksaini-coder/Rustlens"
+section = "code-search-editing-and-review"
+description = "A TUI Rust codebase inspector to browse functions, structs, enums, traits, and more."
+screenshot = "https://raw.githubusercontent.com/yashksaini-coder/Rustlens/main/images/image03.png"

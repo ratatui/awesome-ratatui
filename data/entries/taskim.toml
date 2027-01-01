@@ -1,0 +1,5 @@
+name = "taskim"
+url = "https://github.com/RohanAdwankar/taskim"
+section = "tasks-projects-and-calendars"
+description = "Task manager with a monthly calendar view and Vim-style motions."
+screenshot = "https://raw.githubusercontent.com/RohanAdwankar/taskim/main/demo.gif"

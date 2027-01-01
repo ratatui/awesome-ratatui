@@ -1,0 +1,5 @@
+name = "taskwarrior-tui"
+url = "https://github.com/kdheepak/taskwarrior-tui"
+section = "tasks-projects-and-calendars"
+description = "TUI for the Taskwarrior command-line task manager."
+screenshot = "https://github.com/user-attachments/assets/a3c4f79b-3967-4904-b614-8bbd500c54c2"

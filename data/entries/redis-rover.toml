@@ -1,0 +1,5 @@
+name = "redis-rover"
+url = "https://github.com/danik-tro/redis-rover"
+section = "batch-database-and-cluster-operations"
+description = "A keyboard-driven Redis TUI for browsing keys, editing values, and monitoring live server metrics with safety."
+screenshot = "https://raw.githubusercontent.com/danik-tro/redis-rover/master/assets/demo.gif"

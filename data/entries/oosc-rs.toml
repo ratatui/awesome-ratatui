@@ -1,0 +1,5 @@
+name = "oosc-rs"
+url = "https://github.com/karasikq/oosc-rs"
+section = "audio-tools-and-production"
+description = "A terminal synthesizer that builds sounds from layered waveforms."
+screenshot = "https://raw.githubusercontent.com/karasikq/oosc-rs/master/repo/oosc.png"

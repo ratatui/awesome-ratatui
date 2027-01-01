@@ -1,0 +1,5 @@
+name = "raygun"
+url = "https://github.com/yetidevworks/raygun"
+section = "build-packages-and-debugging"
+description = "A terminal-based receiver for Spatie's Ray debugger, compatible with the Ray HTTP protocol used by PHP, Laravel, and Grav."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/raygun/main/docs/raygun-intro.png"

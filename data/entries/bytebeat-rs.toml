@@ -1,0 +1,5 @@
+name = "bytebeat-rs"
+url = "https://github.com/chaosprint/bytebeat-rs"
+section = "audio-tools-and-production"
+description = "A terminal tool for generating music from bytebeat expressions."
+screenshot = "https://github.com/chaosprint/bytebeat-rs/assets/35621141/8a182bad-2fe1-4c9b-943d-44b2d539ea50"

@@ -1,0 +1,5 @@
+name = "wtfi2"
+url = "https://github.com/kanywst/wtfi2"
+section = "network-operations-and-infrastructure"
+description = "Live network-path diagnostic that pinpoints where your Wi-Fi connection breaks (link, gateway, DNS, WAN) and how to fix it."
+screenshot = "https://raw.githubusercontent.com/kanywst/wtfi2/main/docs/demo.gif"

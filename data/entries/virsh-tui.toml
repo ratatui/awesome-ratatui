@@ -1,0 +1,5 @@
+name = "virsh-tui"
+url = "https://github.com/SyscallBrain/virsh-tui"
+section = "containers-and-orchestration"
+description = "Manage libvirt virtual machines with Vim keys and live CPU, memory, disk and network graphs, showing the virsh command behind every action."
+screenshot = "https://raw.githubusercontent.com/SyscallBrain/virsh-tui/main/book/src/images/demo.gif"

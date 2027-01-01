@@ -1,0 +1,5 @@
+name = "tonus"
+url = "https://github.com/lekspa/tonus"
+section = "players-and-streaming-clients"
+description = "Minimal terminal music player for offline playback."
+screenshot = "https://vhs.charm.sh/vhs-3tLiFnxbJjlnyxJmBDrrgv.gif"

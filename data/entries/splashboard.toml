@@ -1,0 +1,5 @@
+name = "splashboard"
+url = "https://github.com/unhappychoice/splashboard"
+section = "terminal-workflow"
+description = "A customizable terminal splash rendered on shell startup or directory updates."
+screenshot = "https://raw.githubusercontent.com/unhappychoice/splashboard/main/docs/screenshots/project_github.png"

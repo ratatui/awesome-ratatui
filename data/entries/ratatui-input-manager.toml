@@ -1,0 +1,4 @@
+name = "ratatui-input-manager"
+url = "https://crates.io/crates/ratatui-input-manager"
+section = "utilities"
+description = "A macro for creating declarative update handlers in Elm style apps, supporting crossterm, termion and termwiz."

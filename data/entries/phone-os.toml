@@ -1,0 +1,5 @@
+name = "Phone-OS"
+url = "https://github.com/Julien-cpsn/Phone-OS"
+section = "hardware-and-embedded"
+description = "A modern Phone OS for ESP32 CYD (Cheap Yellow Display)."
+screenshot = "https://raw.githubusercontent.com/Julien-cpsn/Phone-OS/main/demo/home.png"

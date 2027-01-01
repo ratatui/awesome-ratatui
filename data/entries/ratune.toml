@@ -1,0 +1,5 @@
+name = "ratune"
+url = "https://github.com/acmagn/ratune"
+section = "players-and-streaming-clients"
+description = "A customizable Subsonic music client."
+screenshot = "https://raw.githubusercontent.com/acmagn/ratune/main/docs/screenshots/now_playing.png"

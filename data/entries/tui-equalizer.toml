@@ -1,0 +1,5 @@
+name = "tui-equalizer"
+url = "https://crates.io/crates/tui-equalizer"
+section = "charts-and-data-display"
+description = "An equalizer widget for Ratatui."
+screenshot = "https://vhs.charm.sh/vhs-FiRQkkDAUEnH2BrPbUx5i.gif"

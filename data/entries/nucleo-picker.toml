@@ -1,0 +1,4 @@
+name = "nucleo-picker"
+url = "https://github.com/autobib/nucleo-picker"
+section = "input-navigation-and-layout"
+description = "A performant, Unicode-aware fuzzy picker."

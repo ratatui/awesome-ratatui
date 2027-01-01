@@ -1,0 +1,5 @@
+name = "datui"
+url = "https://github.com/derekwisong/datui"
+section = "files-data-and-documents"
+description = "Browse, query, and analyze Parquet, CSV, and SQLite in your terminal, including partitioned Parquet on S3."
+screenshot = "https://raw.githubusercontent.com/derekwisong/datui/main/demos/teaser.gif"

@@ -1,0 +1,5 @@
+name = "td"
+url = "https://github.com/holly-hacker/td"
+section = "tasks-projects-and-calendars"
+description = "A graph-based TUI to-do app."
+screenshot = "https://github.com/holly-hacker/td/assets/13605369/73a20dd0-6c01-4524-bc5b-edc9dc414e92"

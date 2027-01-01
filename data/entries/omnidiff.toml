@@ -1,0 +1,5 @@
+name = "omnidiff"
+url = "https://github.com/ivankovic/omnidiff"
+section = "code-search-editing-and-review"
+description = "Fast and accurate diffing tool."
+screenshot = "https://raw.githubusercontent.com/ivankovic/omnidiff/main/assets/omnidiff-tour.gif"

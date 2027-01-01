@@ -1,0 +1,5 @@
+name = "Oscilla"
+url = "https://github.com/Noven-Signal/Oscilla"
+section = "players-and-streaming-clients"
+description = "A lightweight TUI music player for local audio playback, featuring smooth 60 FPS visualizations."
+screenshot = "https://raw.githubusercontent.com/Noven-Signal/Oscilla/main/assets/oscilla-demo.gif"

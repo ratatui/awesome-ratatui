@@ -1,0 +1,4 @@
+name = "ratatui-interact"
+url = "https://github.com/Brainwires/ratatui-interact"
+section = "utilities"
+description = "Interactive TUI components for Ratatui with focus management and mouse support."

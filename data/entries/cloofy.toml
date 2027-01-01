@@ -1,0 +1,5 @@
+name = "cloofy"
+url = "https://github.com/parda21/cloofy"
+section = "players-and-streaming-clients"
+description = "Spotify and YouTube Music client that plays on its own, with Home, Spotify's DJ, synced lyrics and real cover art."
+screenshot = "https://raw.githubusercontent.com/parda21/cloofy/assets/hero.webp"

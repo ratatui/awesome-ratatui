@@ -1,0 +1,5 @@
+name = "petiglyph"
+url = "https://github.com/petipoua/petiglyph"
+section = "books-video-and-creative-media"
+description = "Turns images and videos into custom font glyphs."
+screenshot = "https://raw.githubusercontent.com/petipoua/petiglyph/main/readme-assets/petiglyph-demo.gif"

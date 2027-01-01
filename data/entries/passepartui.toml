@@ -1,0 +1,5 @@
+name = "passepartui"
+url = "https://github.com/kardwen/passepartui"
+section = "security-and-identity"
+description = "A TUI for managing the pass password store."
+screenshot = "https://raw.githubusercontent.com/kardwen/passepartui/main/passepartui_screenshot.png"

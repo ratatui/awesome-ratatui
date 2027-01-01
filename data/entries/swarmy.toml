@@ -1,0 +1,5 @@
+name = "swarmy"
+url = "https://github.com/koorchik/swarmy"
+section = "agent-sessions-and-orchestration"
+description = "A live dashboard for Claude Code, Codex and Antigravity agents: every agent and subagent, the ones waiting for input, spend at API prices and weekly limits per project."
+screenshot = "https://raw.githubusercontent.com/koorchik/swarmy/main/docs/img/wall.png"

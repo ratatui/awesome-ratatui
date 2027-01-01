@@ -1,0 +1,5 @@
+name = "rmpc"
+url = "https://github.com/mierak/rmpc"
+section = "players-and-streaming-clients"
+description = "A configurable MPD client with album art via terminal image protocols."
+screenshot = "https://raw.githubusercontent.com/mierak/rmpc/master/assets/preview.png"

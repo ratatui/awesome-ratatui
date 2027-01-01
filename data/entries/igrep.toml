@@ -1,0 +1,5 @@
+name = "igrep"
+url = "https://github.com/konradsz/igrep"
+section = "code-search-editing-and-review"
+description = "Interactive Grep."
+screenshot = "https://raw.githubusercontent.com/konradsz/igrep/main/assets/v1_0_0.gif"

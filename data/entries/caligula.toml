@@ -1,0 +1,5 @@
+name = "caligula"
+url = "https://github.com/ifd3f/caligula"
+section = "os-storage-and-package-management"
+description = "A user-friendly, lightweight TUI for disk imaging."
+screenshot = "https://raw.githubusercontent.com/ifd3f/caligula/main/images/caligula.png"

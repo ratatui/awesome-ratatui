@@ -1,0 +1,5 @@
+name = "tui-overlay"
+url = "https://crates.io/crates/tui-overlay"
+section = "effects-feedback-and-overlays"
+description = "A composable overlay widget with drawers, modals, popovers, and toasts from a single configurable primitive."
+screenshot = "https://raw.githubusercontent.com/jharsono/tui-overlay/main/screenshots/demo.gif"

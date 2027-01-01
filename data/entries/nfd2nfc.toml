@@ -1,0 +1,5 @@
+name = "nfd2nfc"
+url = "https://github.com/elgar328/nfd2nfc"
+section = "files-data-and-documents"
+description = "A macOS background service and TUI that converts NFD filenames to NFC in watched folders."
+screenshot = "https://github.com/elgar328/nfd2nfc/releases/download/assets/home.png"

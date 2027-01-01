@@ -1,0 +1,5 @@
+name = "ratatui-wgpu"
+url = "https://github.com/Jesterhearts/ratatui-wgpu"
+section = "frameworks"
+description = "A wgpu based rendering backend for ratatui."
+screenshot = "https://raw.githubusercontent.com/Jesterhearts/ratatui-wgpu/main/splash.gif"

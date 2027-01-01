@@ -1,0 +1,5 @@
+name = "edtui"
+url = "https://github.com/preiter93/edtui"
+section = "text-images-and-terminals"
+description = "A Vim-inspired terminal editor."
+screenshot = "https://raw.githubusercontent.com/preiter93/edtui/main/resources/app.gif"

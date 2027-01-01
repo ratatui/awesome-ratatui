@@ -1,0 +1,5 @@
+name = "heh"
+url = "https://github.com/ndd7xv/heh"
+section = "files-data-and-documents"
+description = "Hex editor that edits by the nibble."
+screenshot = "https://raw.githubusercontent.com/ndd7xv/heh/main/demo.png"

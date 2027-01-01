@@ -1,0 +1,5 @@
+name = "opaline"
+url = "https://crates.io/crates/opaline"
+section = "utilities"
+description = "Token-based theme engine for Ratatui with gradients, 20 builtin themes, user theme discovery, and a reusable theme selector widget."
+screenshot = "https://raw.githubusercontent.com/hyperb1iss/opaline/main/docs/images/showcase-silkcircuit-neon.png"

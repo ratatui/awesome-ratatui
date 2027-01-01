@@ -1,0 +1,5 @@
+name = "models"
+url = "https://github.com/reyamira/models"
+section = "assistants-chat-and-models"
+description = "A TUI for browsing AI models, benchmarks, and coding agents."
+screenshot = "https://raw.githubusercontent.com/reyamira/models/main/public/assets/models-screenshot.png"

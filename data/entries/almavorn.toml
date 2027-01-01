@@ -1,0 +1,5 @@
+name = "almavorn"
+url = "https://github.com/Molten-Zharr/Almavorn"
+section = "players-and-streaming-clients"
+description = "A customizable music player for both desktop and terminal - choose GUI or TUI version. Streaming services, local files, statistics, lyrics and more."
+screenshot = "https://raw.githubusercontent.com/Molten-Zharr/Almavorn/main/docs/images/almavorn-green-layout-en.png"

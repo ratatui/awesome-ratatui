@@ -1,0 +1,5 @@
+name = "amdtop"
+url = "https://github.com/lhl/amdtop"
+section = "monitoring-diagnostics-and-logs"
+description = "An nvitop-style monitor for AMD GPUs and NPUs."
+screenshot = "https://raw.githubusercontent.com/lhl/amdtop/main/docs/screenshot.png"

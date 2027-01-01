@@ -1,0 +1,5 @@
+name = "tmmpr"
+url = "https://github.com/tanciaku/tmmpr"
+section = "notes-and-journaling"
+description = "(Archived) Terminal mind mapper."
+screenshot = "https://raw.githubusercontent.com/tanciaku/tmmpr/main/images/preview.png"

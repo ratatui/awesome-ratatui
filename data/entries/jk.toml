@@ -1,0 +1,5 @@
+name = "jk"
+url = "https://github.com/joshka/jk"
+section = "source-control-and-collaboration"
+description = "Log-first interface for Jujutsu."
+screenshot = "https://www.joshka.net/jk-screenshots/assets/jk-log-v3.gif"

@@ -1,0 +1,5 @@
+name = "btlescan"
+url = "https://github.com/ztroop/btlescan"
+section = "hardware-and-embedded"
+description = "A terminal UI for scanning Bluetooth Low Energy devices and inspecting their services and characteristics."
+screenshot = "https://raw.githubusercontent.com/ztroop/btlescan/main/assets/demo.png"

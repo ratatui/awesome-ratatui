@@ -1,0 +1,5 @@
+name = "BalatroTUI"
+url = "https://github.com/Passeriform/BalatroTUI"
+section = "games-and-entertainment"
+description = "Clone of the card game Balatro."
+screenshot = "https://raw.githubusercontent.com/Passeriform/BalatroTUI/master/assets/demo.gif"

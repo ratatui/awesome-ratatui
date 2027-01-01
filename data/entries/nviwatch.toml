@@ -1,0 +1,5 @@
+name = "nviwatch"
+url = "https://github.com/msminhas93/nviwatch"
+section = "hardware-and-embedded"
+description = "Interactive TUI for monitoring NVIDIA GPU metrics, processes, and power, with bar and tabbed graph views."
+screenshot = "https://raw.githubusercontent.com/msminhas93/nviwatch/master/assets/default_mode.png"

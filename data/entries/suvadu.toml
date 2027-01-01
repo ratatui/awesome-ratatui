@@ -1,0 +1,5 @@
+name = "suvadu"
+url = "https://github.com/AppachiTech/suvadu"
+section = "terminal-workflow"
+description = "Shell history for Zsh and Bash with a searchable TUI, AI coding agent sessions and an MCP server."
+screenshot = "https://raw.githubusercontent.com/AppachiTech/suvadu/main/demo/hero.gif"

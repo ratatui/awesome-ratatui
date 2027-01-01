@@ -1,0 +1,5 @@
+name = "rustubble"
+url = "https://crates.io/crates/rustubble"
+section = "input-navigation-and-layout"
+description = "A collection of ready-made components."
+screenshot = "https://raw.githubusercontent.com/warpy-ai/rustubble/master/assets/table.png"

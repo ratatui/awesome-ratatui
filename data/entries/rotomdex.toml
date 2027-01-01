@@ -1,0 +1,5 @@
+name = "rotomdex"
+url = "https://github.com/zdragg/rotomdex"
+section = "games-and-entertainment"
+description = "Pokédex with sprites."
+screenshot = "https://raw.githubusercontent.com/zdragg/rotomdex/main/assets/rotom-heat-v0.1.0.gif"

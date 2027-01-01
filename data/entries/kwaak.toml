@@ -1,0 +1,5 @@
+name = "kwaak"
+url = "https://github.com/bosun-ai/kwaak"
+section = "coding-agents"
+description = "Runs teams of AI agents to burn through tech debt."
+screenshot = "https://raw.githubusercontent.com/bosun-ai/kwaak/master/images/demo.gif"

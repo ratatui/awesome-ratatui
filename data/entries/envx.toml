@@ -1,0 +1,5 @@
+name = "envx"
+url = "https://github.com/mikeleppane/envx"
+section = "build-packages-and-debugging"
+description = "Environment variable manager for developers, featuring an intuitive TUI."
+screenshot = "https://img.youtube.com/vi/UzrKuQQURFw/maxresdefault.jpg"

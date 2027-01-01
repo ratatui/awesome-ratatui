@@ -1,0 +1,5 @@
+name = "youtube-chat-rs"
+url = "https://github.com/efekrskl/youtube-chat-rs"
+section = "communications-and-social"
+description = "A terminal UI for viewing YouTube live chat."
+screenshot = "https://raw.githubusercontent.com/efekrskl/youtube-chat-rs/main/assets/preview.png"

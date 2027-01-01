@@ -1,0 +1,5 @@
+name = "ytui-music"
+url = "https://github.com/sudipghimire533/ytui-music"
+section = "players-and-streaming-clients"
+description = "Listen to music from YouTube in the terminal."
+screenshot = "https://raw.githubusercontent.com/sudipghimire533/ytui-music/main/screenshots/playing.png"

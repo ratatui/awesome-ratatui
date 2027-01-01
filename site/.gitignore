@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.astro/
+# Screenshots fetched by scripts/screenshots.mjs.
+.screenshots/

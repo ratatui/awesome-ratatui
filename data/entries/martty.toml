@@ -1,0 +1,5 @@
+name = "Martty"
+url = "https://github.com/openma-ai/Martty"
+section = "coding-agents"
+description = "An extensible Rust/ratatui terminal client for DeepSeek Harness and ACP-compatible coding agents, with plugins, tools, subagents, and durable sessions."
+screenshot = "https://raw.githubusercontent.com/openma-ai/Martty/main/assets/screenshots/harness-switch.png"

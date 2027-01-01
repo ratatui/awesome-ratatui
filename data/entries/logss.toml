@@ -1,0 +1,5 @@
+name = "logss"
+url = "https://github.com/todoesverso/logss"
+section = "monitoring-diagnostics-and-logs"
+description = "A simple cli for logs splitting."
+screenshot = "https://raw.githubusercontent.com/todoesverso/logss/main/assets/gifs/complete.gif"

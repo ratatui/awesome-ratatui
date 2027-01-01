@@ -1,0 +1,5 @@
+name = "vincenzo"
+url = "https://github.com/gabrieldemian/vincenzo"
+section = "remote-access-apis-and-file-transfer"
+description = "A bittorrent client for the terminal with vim-like keybindings."
+screenshot = "https://raw.githubusercontent.com/gabrieldemian/vincenzo/master/tape.gif"

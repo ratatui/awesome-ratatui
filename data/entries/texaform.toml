@@ -1,0 +1,5 @@
+name = "texaform"
+url = "https://github.com/JoshuaPostel/texaform"
+section = "games-and-entertainment"
+description = "Factory game automated by your own code."
+screenshot = "https://raw.githubusercontent.com/JoshuaPostel/texaform/main/assets/demo.gif"

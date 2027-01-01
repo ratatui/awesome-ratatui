@@ -1,0 +1,5 @@
+name = "journalview"
+url = "https://github.com/codervijo/journalview"
+section = "monitoring-diagnostics-and-logs"
+description = "A TUI for browsing and filtering systemd journal logs."
+screenshot = "https://github.com/user-attachments/assets/78a97592-1c5e-4f34-ba42-dc8bf5d8b573"

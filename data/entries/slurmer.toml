@@ -1,0 +1,5 @@
+name = "slurmer"
+url = "https://github.com/wjwei-handsome/Slurmer"
+section = "batch-database-and-cluster-operations"
+description = "A TUI for monitoring and managing SLURM jobs."
+screenshot = "https://raw.githubusercontent.com/wjwei-handsome/Slurmer/main/images/monitor.png"

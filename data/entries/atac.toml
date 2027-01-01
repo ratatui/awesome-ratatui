@@ -1,0 +1,5 @@
+name = "ATAC"
+url = "https://github.com/Julien-cpsn/ATAC"
+section = "api-clients-and-proxies"
+description = "A feature-full TUI API client for your terminal."
+screenshot = "https://raw.githubusercontent.com/Julien-cpsn/ATAC/main/gifs/demo.gif"

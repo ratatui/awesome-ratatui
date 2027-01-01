@@ -1,0 +1,5 @@
+name = "vortix"
+url = "https://github.com/Harry-kp/vortix"
+section = "network-operations-and-infrastructure"
+description = "Terminal UI for WireGuard and OpenVPN with real-time telemetry, leak detection, and kill switch."
+screenshot = "https://raw.githubusercontent.com/Harry-kp/vortix/main/assets/demo.gif"

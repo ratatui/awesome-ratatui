@@ -1,0 +1,5 @@
+name = "kubectl-watch"
+url = "https://github.com/imuxin/kubectl-watch"
+section = "containers-and-orchestration"
+description = "A kubectl plugin to provide a pretty delta change view of being watched Kubernetes resources."
+screenshot = "https://raw.githubusercontent.com/imuxin/kubectl-watch/master/assets/overview.gif"

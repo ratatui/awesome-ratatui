@@ -1,0 +1,4 @@
+name = "rat-salsa"
+url = "https://github.com/thscharler/rat-salsa"
+section = "frameworks"
+description = "An event-queue for ratatui with tasks, timers, application events, focus handling, dialog windows."

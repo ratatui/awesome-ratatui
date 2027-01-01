@@ -1,0 +1,5 @@
+name = "dfdu"
+url = "https://github.com/jordond/dfdu"
+section = "os-storage-and-package-management"
+description = "Disk usage browser with treemap and cleanup."
+screenshot = "https://raw.githubusercontent.com/jordond/dfdu/main/assets/demos/browse.gif"

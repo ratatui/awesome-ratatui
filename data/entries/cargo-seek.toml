@@ -1,0 +1,5 @@
+name = "cargo-seek"
+url = "https://github.com/tareqimbasher/cargo-seek"
+section = "build-packages-and-debugging"
+description = "Searches, adds and installs cargo crates."
+screenshot = "https://raw.githubusercontent.com/tareqimbasher/cargo-seek/main/docs/cargo-seek.png"

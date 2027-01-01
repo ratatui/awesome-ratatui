@@ -1,0 +1,5 @@
+name = "kimün"
+url = "https://github.com/nico2sh/kimun"
+section = "notes-and-journaling"
+description = "A terminal-based Markdown note taking app that combines an interactive TUI with a scriptable CLI for automation."
+screenshot = "https://raw.githubusercontent.com/nico2sh/kimun/main/assets/screenshot.png"

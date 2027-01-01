@@ -1,0 +1,5 @@
+name = "gsim-rs"
+url = "https://github.com/navrajkalsi/gsim-rs"
+section = "science-math-and-exploration"
+description = "G-code simulator with volumetric material cutting and machine state display."
+screenshot = "https://raw.githubusercontent.com/navrajkalsi/gsim-rs/v2/media/demo.gif"

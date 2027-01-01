@@ -1,0 +1,5 @@
+name = "claudash"
+url = "https://github.com/jguajardo/claudash"
+section = "agent-sessions-and-orchestration"
+description = "The control room for Claude Code."
+screenshot = "https://raw.githubusercontent.com/jguajardo/claudash/main/demo/claudash.gif"

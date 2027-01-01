@@ -1,0 +1,5 @@
+name = "omp-manager"
+url = "https://github.com/psmux/omp-manager"
+section = "terminal-workflow"
+description = "Browses themes and configures fonts for Oh My Posh."
+screenshot = "https://raw.githubusercontent.com/psmux/omp-manager/master/screenshot.png"

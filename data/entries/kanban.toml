@@ -1,0 +1,5 @@
+name = "kanban"
+url = "https://github.com/kanban-rs/kanban"
+section = "tasks-projects-and-calendars"
+description = "TUI kanban board for projects management with sprint tracking and task prioritization."
+screenshot = "https://raw.githubusercontent.com/kanban-rs/kanban/master/demo/demo.gif"

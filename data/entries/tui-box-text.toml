@@ -1,0 +1,5 @@
+name = "tui-box-text"
+url = "https://crates.io/crates/tui-box-text"
+section = "text-images-and-terminals"
+description = "Displays text surrounded by a box."
+screenshot = "https://vhs.charm.sh/vhs-6ldj2r9v3mIaSzk8H7Jp8t.gif"

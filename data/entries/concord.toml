@@ -1,0 +1,5 @@
+name = "concord"
+url = "https://github.com/chojs23/concord"
+section = "communications-and-social"
+description = "A TUI client for Discord."
+screenshot = "https://raw.githubusercontent.com/chojs23/concord/main/assets/example.png"

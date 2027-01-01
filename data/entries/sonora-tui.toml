@@ -1,0 +1,5 @@
+name = "sonora-tui"
+url = "https://github.com/ColinTenaguillo/sonora-tui"
+section = "players-and-streaming-clients"
+description = "A terminal music player for TIDAL, Spotify, Apple Music, Deezer, YouTube Music, Subsonic and local files, with hi-res playback, synced lyrics and scrobbling."
+screenshot = "https://raw.githubusercontent.com/ColinTenaguillo/sonora-tui/main/docs/demo.gif"

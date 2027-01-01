@@ -1,0 +1,5 @@
+name = "bottom"
+url = "https://github.com/ClementTsang/bottom"
+section = "monitoring-diagnostics-and-logs"
+description = "Cross-platform graphical process/system monitor."
+screenshot = "https://raw.githubusercontent.com/ClementTsang/bottom/main/demos/demo.gif"

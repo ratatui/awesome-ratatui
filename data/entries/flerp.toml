@@ -1,0 +1,5 @@
+name = "flerp"
+url = "https://github.com/Huseynteymurzade28/flerp"
+section = "files-data-and-documents"
+description = "A TUI for exploring and analyzing text files, PDFs and images."
+screenshot = "https://raw.githubusercontent.com/Huseynteymurzade28/flerp/main/assets/dashboard.png"

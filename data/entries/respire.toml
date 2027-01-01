@@ -1,0 +1,5 @@
+name = "Respire"
+url = "https://github.com/ElevenJune/respire"
+section = "focus-habits-and-time"
+description = "A breathing app to take a break directly from your terminal."
+screenshot = "https://raw.githubusercontent.com/ElevenJune/respire/develop/demo.gif"

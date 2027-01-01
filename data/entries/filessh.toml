@@ -1,0 +1,5 @@
+name = "FileSSH"
+url = "https://github.com/JayanAXHF/filessh"
+section = "files-data-and-documents"
+description = "A TUI-based file explorer for remote servers."
+screenshot = "https://vhs.charm.sh/vhs-3OLXZvjKpqe5qR7hxsftQF.gif"

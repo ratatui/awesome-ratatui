@@ -1,0 +1,5 @@
+name = "ratatui-form"
+url = "https://github.com/DavidLiedle/ratatui-form"
+section = "input-navigation-and-layout"
+description = "A form library."
+screenshot = "https://raw.githubusercontent.com/DavidLiedle/ratatui-form/main/demo.gif"

@@ -1,0 +1,5 @@
+name = "binsider"
+url = "https://github.com/orhun/binsider"
+section = "files-data-and-documents"
+description = "A TUI for analyzing binary files."
+screenshot = "https://raw.githubusercontent.com/orhun/binsider/main/website/src/assets/demo/binsider-general-analysis.gif"

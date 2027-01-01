@@ -1,0 +1,5 @@
+name = "meteo-tui"
+url = "https://github.com/16arpi/meteo-tui"
+section = "science-math-and-exploration"
+description = "French weather app in the command line."
+screenshot = "https://raw.githubusercontent.com/16arpi/meteo-tui/main/assets/screen.png"

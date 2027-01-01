@@ -1,0 +1,5 @@
+name = "sauva"
+url = "https://github.com/lusingander/sauva"
+section = "science-math-and-exploration"
+description = "Terminal Unicode Explorer."
+screenshot = "https://raw.githubusercontent.com/lusingander/sauva/master/img/demo.gif"

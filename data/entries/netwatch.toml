@@ -1,0 +1,5 @@
+name = "netwatch"
+url = "https://github.com/matthart1983/netwatch"
+section = "network-operations-and-infrastructure"
+description = "Network diagnostics for inspecting traffic and connections."
+screenshot = "https://raw.githubusercontent.com/matthart1983/netwatch/main/docs/media/demo-dense-light.gif"

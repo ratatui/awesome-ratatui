@@ -1,0 +1,5 @@
+name = "ratspace"
+url = "https://github.com/orhun/ratspace"
+section = "terminal-workflow"
+description = "Desktop environment that is entirely a terminal."
+screenshot = "https://raw.githubusercontent.com/orhun/ratspace/main/assets/cycle.png"

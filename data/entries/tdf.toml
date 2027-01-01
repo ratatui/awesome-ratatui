@@ -1,0 +1,5 @@
+name = "tdf"
+url = "https://github.com/itsjunetime/tdf"
+section = "files-data-and-documents"
+description = "PDF viewer."
+screenshot = "https://raw.githubusercontent.com/itsjunetime/tdf/main/example_scrt.png"

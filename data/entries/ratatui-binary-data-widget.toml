@@ -1,0 +1,5 @@
+name = "ratatui-binary-data-widget"
+url = "https://github.com/EdJoPaTo/ratatui-binary-data-widget"
+section = "text-images-and-terminals"
+description = "A hex-style binary data viewer."
+screenshot = "https://raw.githubusercontent.com/EdJoPaTo/ratatui-binary-data-widget/main/media/screenshot.png"

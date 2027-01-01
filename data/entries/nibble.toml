@@ -1,0 +1,5 @@
+name = "nibble"
+url = "https://github.com/Vaishnav-Sabari-Girish/nibble"
+section = "terminal-workflow"
+description = "Quick inline TUI components for shell scripts."
+screenshot = "https://vhs.charm.sh/vhs-MBt8IwfQgYwznfq5h72Rm.gif"

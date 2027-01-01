@@ -1,0 +1,5 @@
+name = "rustune"
+url = "https://github.com/dzulfikar08/rustune"
+section = "players-and-streaming-clients"
+description = "A terminal music player with YouTube search, synced lyrics, Internet radio and Winamp skins."
+screenshot = "https://raw.githubusercontent.com/dzulfikar08/rustune/master/assets/screenshots/skin-zelda.webp"

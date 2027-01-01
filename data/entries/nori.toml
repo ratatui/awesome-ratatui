@@ -1,0 +1,5 @@
+name = "nori"
+url = "https://github.com/norifm/nori"
+section = "players-and-streaming-clients"
+description = "A Navidrome, YouTube Music, and SoundCloud player."
+screenshot = "https://raw.githubusercontent.com/norifm/nori/master/docs/screenshots/rainbow-goblins-full-player.png"

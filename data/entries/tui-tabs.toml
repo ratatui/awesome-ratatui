@@ -1,0 +1,5 @@
+name = "tui-tabs"
+url = "https://crates.io/crates/tui-tabs"
+section = "input-navigation-and-layout"
+description = "A tab navigation widget with individually bordered boxes and rounded corners."
+screenshot = "https://raw.githubusercontent.com/jharsono/tui-tabs/main/screenshots/demo.gif"

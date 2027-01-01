@@ -1,0 +1,5 @@
+name = "YADB"
+url = "https://github.com/izya4ka/yadb"
+section = "security-and-identity"
+description = "A TUI for discovering hidden directories and files on web servers."
+screenshot = "https://github.com/user-attachments/assets/45368b2d-0616-40e4-9eec-5fb33ab9d9b6"

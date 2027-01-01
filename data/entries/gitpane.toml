@@ -1,0 +1,5 @@
+name = "gitpane"
+url = "https://github.com/affromero/gitpane"
+section = "source-control-and-collaboration"
+description = "Multi-repo Git dashboard."
+screenshot = "https://raw.githubusercontent.com/affromero/gitpane/main/assets/screenshot-main.png"

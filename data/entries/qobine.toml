@@ -1,0 +1,5 @@
+name = "qobine"
+url = "https://github.com/SofusA/qobine"
+section = "players-and-streaming-clients"
+description = "A Qobuz player with TUI, web, and RFID interfaces."
+screenshot = "https://raw.githubusercontent.com/SofusA/qobine/main/assets/qobine-tui.png"

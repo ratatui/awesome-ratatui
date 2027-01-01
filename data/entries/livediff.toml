@@ -1,0 +1,5 @@
+name = "Livediff"
+url = "https://github.com/SoCkEt7/Livediff"
+section = "source-control-and-collaboration"
+description = "Real-time terminal file diff monitoring TUI."
+screenshot = "https://raw.githubusercontent.com/SoCkEt7/Livediff/main/demo.gif"

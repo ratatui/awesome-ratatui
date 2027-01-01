@@ -1,0 +1,5 @@
+name = "syswatch"
+url = "https://github.com/matthart1983/syswatch"
+section = "monitoring-diagnostics-and-logs"
+description = "System diagnostics for investigating resource use over time."
+screenshot = "https://raw.githubusercontent.com/matthart1983/syswatch/main/demo.gif"

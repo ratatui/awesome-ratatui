@@ -1,0 +1,5 @@
+name = "keybr-tui"
+url = "https://github.com/y0sif/keybr-tui"
+section = "reading-and-learning"
+description = "Adaptive touch-typing practice that finds the keys slowing you down and drills them, a port of the keybr.com algorithm."
+screenshot = "https://raw.githubusercontent.com/y0sif/keybr-tui/main/assets/demo.gif"

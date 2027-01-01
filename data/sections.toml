@@ -1,0 +1,232 @@
+# The README sections, in order. `level` is the heading level: 2, 3 or 4.
+# Entries name a section by `id`.
+
+[[section]]
+id = "libraries"
+level = 2
+title = "📦 Libraries"
+
+[[section]]
+id = "frameworks"
+level = 3
+title = "🏗️ Frameworks"
+
+[[section]]
+id = "widgets"
+level = 3
+title = "🧩 Widgets"
+
+[[section]]
+id = "input-navigation-and-layout"
+level = 4
+title = "Input, Navigation, and Layout"
+
+[[section]]
+id = "charts-and-data-display"
+level = 4
+title = "Charts and Data Display"
+
+[[section]]
+id = "text-images-and-terminals"
+level = 4
+title = "Text, Images, and Terminals"
+
+[[section]]
+id = "effects-feedback-and-overlays"
+level = 4
+title = "Effects, Feedback, and Overlays"
+
+[[section]]
+id = "utilities"
+level = 3
+title = "🔧 Utilities"
+
+[[section]]
+id = "bindings"
+level = 3
+title = "🔗 Bindings"
+
+[[section]]
+id = "apps"
+level = 2
+title = "💻 Apps"
+
+[[section]]
+id = "development-tools"
+level = 3
+title = "⌨️ Development Tools"
+
+[[section]]
+id = "source-control-and-collaboration"
+level = 4
+title = "Source Control and Collaboration"
+
+[[section]]
+id = "code-search-editing-and-review"
+level = 4
+title = "Code Search, Editing, and Review"
+
+[[section]]
+id = "databases"
+level = 4
+title = "Databases"
+
+[[section]]
+id = "api-clients-and-proxies"
+level = 4
+title = "API Clients and Proxies"
+
+[[section]]
+id = "build-packages-and-debugging"
+level = 4
+title = "Build, Packages, and Debugging"
+
+[[section]]
+id = "ai-and-agents"
+level = 3
+title = "🤖 AI and Agents"
+
+[[section]]
+id = "coding-agents"
+level = 4
+title = "Coding Agents"
+
+[[section]]
+id = "agent-sessions-and-orchestration"
+level = 4
+title = "Agent Sessions and Orchestration"
+
+[[section]]
+id = "usage-and-cost-tracking"
+level = 4
+title = "Usage and Cost Tracking"
+
+[[section]]
+id = "assistants-chat-and-models"
+level = 4
+title = "Assistants, Chat, and Models"
+
+[[section]]
+id = "files-data-and-documents"
+level = 3
+title = "📁 Files, Data, and Documents"
+
+[[section]]
+id = "terminal-workflow"
+level = 3
+title = "🧰 Terminal Workflow"
+
+[[section]]
+id = "networking-and-internet"
+level = 3
+title = "🌐 Networking and Internet"
+
+[[section]]
+id = "network-operations-and-infrastructure"
+level = 4
+title = "Network Operations and Infrastructure"
+
+[[section]]
+id = "remote-access-apis-and-file-transfer"
+level = 4
+title = "Remote Access, APIs, and File Transfer"
+
+[[section]]
+id = "communications-and-social"
+level = 4
+title = "Communications and Social"
+
+[[section]]
+id = "system-administration"
+level = 3
+title = "👨‍💻 System Administration"
+
+[[section]]
+id = "monitoring-diagnostics-and-logs"
+level = 4
+title = "Monitoring, Diagnostics, and Logs"
+
+[[section]]
+id = "containers-and-orchestration"
+level = 4
+title = "Containers and Orchestration"
+
+[[section]]
+id = "os-storage-and-package-management"
+level = 4
+title = "OS, Storage, and Package Management"
+
+[[section]]
+id = "batch-database-and-cluster-operations"
+level = 4
+title = "Batch, Database, and Cluster Operations"
+
+[[section]]
+id = "hardware-and-embedded"
+level = 3
+title = "🔌 Hardware and Embedded"
+
+[[section]]
+id = "security-and-identity"
+level = 3
+title = "🔐 Security and Identity"
+
+[[section]]
+id = "productivity-and-planning"
+level = 3
+title = "📝 Productivity and Planning"
+
+[[section]]
+id = "tasks-projects-and-calendars"
+level = 4
+title = "Tasks, Projects, and Calendars"
+
+[[section]]
+id = "notes-and-journaling"
+level = 4
+title = "Notes and Journaling"
+
+[[section]]
+id = "finance-and-markets"
+level = 4
+title = "Finance and Markets"
+
+[[section]]
+id = "focus-habits-and-time"
+level = 4
+title = "Focus, Habits, and Time"
+
+[[section]]
+id = "reading-and-learning"
+level = 3
+title = "📚 Reading and Learning"
+
+[[section]]
+id = "music-and-media"
+level = 3
+title = "🎵 Music and Media"
+
+[[section]]
+id = "players-and-streaming-clients"
+level = 4
+title = "Players and Streaming Clients"
+
+[[section]]
+id = "audio-tools-and-production"
+level = 4
+title = "Audio Tools and Production"
+
+[[section]]
+id = "books-video-and-creative-media"
+level = 4
+title = "Books, Video, and Creative Media"
+
+[[section]]
+id = "games-and-entertainment"
+level = 3
+title = "🎮 Games and Entertainment"
+
+[[section]]
+id = "science-math-and-exploration"
+level = 3
+title = "🔬 Science, Math, and Exploration"

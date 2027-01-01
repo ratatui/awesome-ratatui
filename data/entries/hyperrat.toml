@@ -1,0 +1,5 @@
+name = "hyperrat"
+url = "https://crates.io/crates/hyperrat"
+section = "text-images-and-terminals"
+description = "Clickable terminal links."
+screenshot = "https://vhs.charm.sh/vhs-WEyf76YrrGK3OgECWA3pI.gif"

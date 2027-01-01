@@ -1,0 +1,5 @@
+name = "socktop"
+url = "https://github.com/jasonwitty/socktop"
+section = "monitoring-diagnostics-and-logs"
+description = "Remote system monitor."
+screenshot = "https://raw.githubusercontent.com/jasonwitty/socktop/master/docs/socktop-screenshot.png"

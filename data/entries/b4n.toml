@@ -1,0 +1,5 @@
+name = "b4n"
+url = "https://github.com/fioletoven/b4n"
+section = "containers-and-orchestration"
+description = "A terminal-based tool for browsing Kubernetes resources."
+screenshot = "https://raw.githubusercontent.com/fioletoven/b4n/main/assets/b4n_048.gif"

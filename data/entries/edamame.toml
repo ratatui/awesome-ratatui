@@ -1,0 +1,5 @@
+name = "edamame"
+url = "https://github.com/mijowi/edamame"
+section = "files-data-and-documents"
+description = "A Terminal Markdown editor that stays rendered while you edit."
+screenshot = "https://raw.githubusercontent.com/mijowi/mijowi.com/refs/heads/main/edamame/media/edamame_hero.gif"

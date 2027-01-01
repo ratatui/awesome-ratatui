@@ -1,0 +1,4 @@
+name = "tui-nodes"
+url = "https://crates.io/crates/tui-nodes"
+section = "charts-and-data-display"
+description = "Visualize node graphs."

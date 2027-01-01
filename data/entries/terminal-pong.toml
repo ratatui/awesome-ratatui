@@ -1,0 +1,5 @@
+name = "terminal.pong"
+url = "https://github.com/IshmamR/terminal.pong"
+section = "games-and-entertainment"
+description = "Terminal based ping pong game."
+screenshot = "https://vhs.charm.sh/vhs-6QXgcKWH4C5DJxhDBuVsSq.gif"

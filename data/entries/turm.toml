@@ -1,0 +1,5 @@
+name = "turm"
+url = "https://github.com/karimknaebel/turm"
+section = "batch-database-and-cluster-operations"
+description = "A TUI for the Slurm Workload Manager to view, tail logs, and cancel jobs."
+screenshot = "https://github.com/user-attachments/assets/aeb67881-cb43-4b26-8191-fff1cf585c6c"

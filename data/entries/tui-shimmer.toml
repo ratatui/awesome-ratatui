@@ -1,0 +1,5 @@
+name = "tui-shimmer"
+url = "https://github.com/vinhnx/tui-shimmer"
+section = "effects-feedback-and-overlays"
+description = "A shimmer text effect."
+screenshot = "https://raw.githubusercontent.com/vinhnx/tui-shimmer/main/resources/vtcode.gif"

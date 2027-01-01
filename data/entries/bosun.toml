@@ -1,0 +1,5 @@
+name = "bosun"
+url = "https://github.com/yetidevworks/bosun"
+section = "agent-sessions-and-orchestration"
+description = "A tmux-native TUI for orchestrating AI coding agent sessions (Claude Code, Codex) with live previews and per-session state."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/bosun/main/screenshot.png?3939393"

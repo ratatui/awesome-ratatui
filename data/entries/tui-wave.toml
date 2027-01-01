@@ -1,0 +1,5 @@
+name = "tui-wave"
+url = "https://github.com/biomassa/tui-wave"
+section = "audio-tools-and-production"
+description = "An audio file editor."
+screenshot = "https://raw.githubusercontent.com/biomassa/tui-wave/master/screenshot1.png"

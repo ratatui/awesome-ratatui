@@ -1,0 +1,5 @@
+name = "tui-confirm-dialog"
+url = "https://crates.io/crates/tui_confirm_dialog"
+section = "effects-feedback-and-overlays"
+description = "A confirmation dialog popup with selectable buttons."
+screenshot = "https://raw.githubusercontent.com/sephiroth74/tui-confirm-dialog/main/examples/confirm.gif"

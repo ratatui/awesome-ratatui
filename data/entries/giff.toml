@@ -1,0 +1,5 @@
+name = "giff"
+url = "https://github.com/bahdotsh/giff"
+section = "source-control-and-collaboration"
+description = "A TUI for Git diffs with interactive rebase support."
+screenshot = "https://raw.githubusercontent.com/bahdotsh/giff/main/assets/demo.gif"

@@ -1,0 +1,5 @@
+name = "grok-build"
+url = "https://github.com/xai-org/grok-build"
+section = "coding-agents"
+description = "A full-screen, mouse-interactive coding agent harness."
+screenshot = "https://media.x.ai/v1/website/universe-tui-screenshot-6f7a0837.png"

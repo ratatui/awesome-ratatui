@@ -1,0 +1,5 @@
+name = "glues"
+url = "https://github.com/gluesql/glues"
+section = "notes-and-journaling"
+description = "A sync-enabled TUI note-taking app with Git, CSV, and JSON support."
+screenshot = "https://raw.githubusercontent.com/gluesql/glues/3bf7b4ac60b1b07e5f7d9824c8357faddaa3722d/docs/releases/assets/v0.8.0_workspace.png"

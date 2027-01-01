@@ -1,0 +1,5 @@
+name = "AdGuardian-Term"
+url = "https://github.com/Lissy93/AdGuardian-Term"
+section = "network-operations-and-infrastructure"
+description = "Real-time traffic monitoring and statistics for AdGuard Home."
+screenshot = "https://i.ibb.co/YNYq3xv/adguardian-browser.png"

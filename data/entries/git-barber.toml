@@ -1,0 +1,5 @@
+name = "git-barber"
+url = "https://github.com/rekurt/git-barber"
+section = "source-control-and-collaboration"
+description = "A TUI for cleaning up merged Git branches, including squash and rebase merges."
+screenshot = "https://raw.githubusercontent.com/rekurt/git-barber/master/assets/demo.gif"

@@ -1,0 +1,5 @@
+name = "dotstate"
+url = "https://github.com/serkanyersen/dotstate"
+section = "os-storage-and-package-management"
+description = "Secure dotfile manager."
+screenshot = "https://github.com/user-attachments/assets/c5aa8e6f-98fd-4a1d-afc1-3d6525e047a9"

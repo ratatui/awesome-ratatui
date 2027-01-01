@@ -1,0 +1,5 @@
+name = "hazelnut"
+url = "https://github.com/ricardodantas/hazelnut"
+section = "files-data-and-documents"
+description = "Automated file organizer inspired by Hazel."
+screenshot = "https://raw.githubusercontent.com/ricardodantas/hazelnut/main/screenshots/01-dashboard.png"

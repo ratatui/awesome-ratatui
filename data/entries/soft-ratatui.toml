@@ -1,0 +1,5 @@
+name = "soft_ratatui"
+url = "https://github.com/gold-silver-copper/soft_ratatui"
+section = "frameworks"
+description = "A software rendering backend for ratatui. No GPU required. TUI everywhere."
+screenshot = "https://raw.githubusercontent.com/gold-silver-copper/rotating_terminal/master/rotating_terminal_loop.webp"

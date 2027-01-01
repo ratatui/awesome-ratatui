@@ -1,0 +1,5 @@
+name = "Mnyaoo32"
+url = "https://github.com/intuis/mnyaoo32"
+section = "hardware-and-embedded"
+description = "An IRC client for ESP32 devices with a Ratatui-based interface."
+screenshot = "https://github.com/user-attachments/assets/1fa7db92-522f-4f06-a9c4-6822ce2da81c"

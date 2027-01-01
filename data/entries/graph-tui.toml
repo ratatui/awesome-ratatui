@@ -1,0 +1,5 @@
+name = "graph-tui"
+url = "https://github.com/mixsoulgithub/graph-tui"
+section = "terminal-workflow"
+description = "A terminal graph editor with an infinite canvas, orthogonal edge routing and vim-like keys."
+screenshot = "https://raw.githubusercontent.com/mixsoulgithub/graph-tui/main/assets/gtui-example03.gif"

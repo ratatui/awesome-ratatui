@@ -1,0 +1,5 @@
+name = "crossfyre-toolchain"
+url = "https://github.com/clickswave/crossfyre-toolchain"
+section = "security-and-identity"
+description = "Recon and vulnerability scanning engines with live dashboards for finding subdomains, open ports and hidden web content."
+screenshot = "https://raw.githubusercontent.com/clickswave/crossfyre-toolchain/main/.github/assets/demo.gif"

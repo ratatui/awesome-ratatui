@@ -1,0 +1,5 @@
+name = "hotpath-rs"
+url = "https://github.com/hotpath-rs/hotpath"
+section = "build-packages-and-debugging"
+description = "A Rust profiler for CPU, memory, async, SQL, I/O, and lock contention with a live TUI dashboard."
+screenshot = "https://raw.githubusercontent.com/hotpath-rs/hotpath/main/media/hotpath-tui6.gif"

@@ -1,0 +1,5 @@
+name = "tic-tac-toe"
+url = "https://github.com/thomas-mauran/tic-tac-toe"
+section = "games-and-entertainment"
+description = "Terminal-based tic tac toe game."
+screenshot = "https://raw.githubusercontent.com/thomas-mauran/tic-tac-toe/main/assets/preview.gif"

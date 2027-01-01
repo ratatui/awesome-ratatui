@@ -1,0 +1,5 @@
+name = "Oatmeal"
+url = "https://github.com/dustinblackman/oatmeal"
+section = "assistants-chat-and-models"
+description = "Terminal UI to chat with large language models (LLM) using different model backends, and integrations with your favourite editors!"
+screenshot = "https://github.com/dustinblackman/oatmeal/assets/5246169/9ee5e910-4eff-4deb-8065-aeab8bfe6b00"

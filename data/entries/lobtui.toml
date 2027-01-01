@@ -1,0 +1,5 @@
+name = "lobtui"
+url = "https://github.com/pythops/lobtui"
+section = "communications-and-social"
+description = "TUI for lobste.rs website."
+screenshot = "https://github.com/user-attachments/assets/13584eba-7373-4516-9f42-1b16651cd9e6"

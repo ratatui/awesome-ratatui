@@ -1,0 +1,5 @@
+name = "codemark"
+url = "https://github.com/DanielCardonaRojas/codemark"
+section = "code-search-editing-and-review"
+description = "A semantic code bookmarking system for humans and agents."
+screenshot = "https://raw.githubusercontent.com/DanielCardonaRojas/codemark/main/screenshots/images/codemark_tui_demo.gif"

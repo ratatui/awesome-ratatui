@@ -1,0 +1,5 @@
+name = "tuisky"
+url = "https://github.com/sugyan/tuisky"
+section = "communications-and-social"
+description = "TUI client for Bluesky."
+screenshot = "https://github.com/user-attachments/assets/814291e9-8ed7-4bdf-ab4f-f62799f0c5c6"

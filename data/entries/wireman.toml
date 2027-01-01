@@ -1,0 +1,5 @@
+name = "wireman"
+url = "https://github.com/preiter93/wireman"
+section = "api-clients-and-proxies"
+description = "A terminal client for calling gRPC services."
+screenshot = "https://raw.githubusercontent.com/preiter93/wireman/main/example/tape/demo.gif"

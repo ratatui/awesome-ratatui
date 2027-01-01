@@ -1,0 +1,5 @@
+name = "crates-tui"
+url = "https://github.com/ratatui/crates-tui"
+section = "build-packages-and-debugging"
+description = "Explores crates.io."
+screenshot = "https://github.com/ratatui-org/crates-tui/assets/1813121/62d9234f-59a8-4091-ba50-7cd050d9763a"

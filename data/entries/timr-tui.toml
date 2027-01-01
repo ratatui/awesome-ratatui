@@ -1,0 +1,5 @@
+name = "timr-tui"
+url = "https://github.com/sectore/timr-tui"
+section = "focus-habits-and-time"
+description = "TUI to organize your time: Pomodoro, Countdown, Timer, Event."
+screenshot = "https://raw.githubusercontent.com/sectore/timr-tui/main/demo/timer.gif"

@@ -1,0 +1,5 @@
+name = "pova"
+url = "https://github.com/P0r0ro/pova"
+section = "players-and-streaming-clients"
+description = "YouTube Music in the terminal with a btop-style layout, a cava-based visualizer, synced lyrics and album art."
+screenshot = "https://raw.githubusercontent.com/P0r0ro/pova/main/assets/pova-tour.gif"

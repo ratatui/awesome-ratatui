@@ -1,0 +1,5 @@
+name = "live-ascii"
+url = "https://github.com/Arcelyth/live-ascii"
+section = "books-video-and-creative-media"
+description = "Renders Live2D Cubism models with face tracking."
+screenshot = "https://raw.githubusercontent.com/Arcelyth/live-ascii/master/showcase.gif"

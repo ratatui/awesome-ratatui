@@ -1,0 +1,5 @@
+name = "tui-candlestick-chart"
+url = "https://github.com/codingskynet/tui-candlestick-chart"
+section = "charts-and-data-display"
+description = "A candlestick chart widget."
+screenshot = "https://vhs.charm.sh/vhs-3AE5TagwF38q7kVVNhTZ2T.gif"

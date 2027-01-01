@@ -1,0 +1,5 @@
+name = "quokka"
+url = "https://github.com/dutradotdev/quokka"
+section = "hardware-and-embedded"
+description = "A TUI to inspect and tidy a USB-connected iPhone from macOS: storage, apps, media, syslog viewer."
+screenshot = "https://raw.githubusercontent.com/dutradotdev/quokka/main/docs/demo.gif"

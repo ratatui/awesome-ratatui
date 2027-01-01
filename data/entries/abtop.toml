@@ -1,0 +1,5 @@
+name = "abtop"
+url = "https://github.com/graykode/abtop"
+section = "agent-sessions-and-orchestration"
+description = "An htop-style monitor for Claude Code and Codex CLI sessions, tokens and context."
+screenshot = "https://raw.githubusercontent.com/graykode/abtop/main/assets/demo.gif"

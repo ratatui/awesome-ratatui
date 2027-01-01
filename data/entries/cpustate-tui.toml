@@ -1,0 +1,5 @@
+name = "cpustate-tui"
+url = "https://github.com/mkulke/cpustate-tui"
+section = "monitoring-diagnostics-and-logs"
+description = "A bootable TUI for inspecting x86_64 CPU state."
+screenshot = "https://raw.githubusercontent.com/mkulke/cpustate-tui/main/assets/cpu-debug1.jpg"

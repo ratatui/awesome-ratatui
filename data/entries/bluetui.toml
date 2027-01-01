@@ -1,0 +1,5 @@
+name = "bluetui"
+url = "https://github.com/pythops/bluetui"
+section = "hardware-and-embedded"
+description = "A TUI for managing Bluetooth devices."
+screenshot = "https://github.com/user-attachments/assets/f937535d-5675-4427-b347-8086c8830e23"

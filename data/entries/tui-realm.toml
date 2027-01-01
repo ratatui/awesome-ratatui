@@ -1,0 +1,5 @@
+name = "tui-realm"
+url = "https://crates.io/crates/tuirealm"
+section = "frameworks"
+description = "A ratatui framework inspired by Elm and React."
+screenshot = "https://raw.githubusercontent.com/veeso/tui-realm/main/crates/tuirealm/docs/images/demo.gif"

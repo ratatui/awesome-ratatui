@@ -1,0 +1,5 @@
+name = "VT Code"
+url = "https://github.com/vinhnx/vtcode"
+section = "coding-agents"
+description = "An open-source Rust coding agent for the terminal."
+screenshot = "https://raw.githubusercontent.com/vinhnx/VTCode/main/resources/screenshots/vtcode-cli-tui.gif"

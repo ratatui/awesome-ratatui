@@ -1,0 +1,5 @@
+name = "lrxed"
+url = "https://github.com/LunaPresent/lrxed"
+section = "audio-tools-and-production"
+description = "A TUI application for synchronizing lyrics."
+screenshot = "https://raw.githubusercontent.com/LunaPresent/readme-assets/refs/heads/lrxed/assets/showcase.gif"

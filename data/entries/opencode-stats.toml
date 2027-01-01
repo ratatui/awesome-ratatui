@@ -1,0 +1,5 @@
+name = "opencode stats"
+url = "https://github.com/Cateds/opencode-stats"
+section = "usage-and-cost-tracking"
+description = "A terminal dashboard for OpenCode usage statistics and cost breakdowns."
+screenshot = "https://raw.githubusercontent.com/Cateds/opencode-stats/master/images/overview.png"

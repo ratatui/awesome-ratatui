@@ -1,0 +1,5 @@
+name = "adsb_deku"
+url = "https://github.com/rsadsb/adsb_deku"
+section = "hardware-and-embedded"
+description = "ADS-B decoder with a radar display."
+screenshot = "https://raw.githubusercontent.com/rsadsb/adsb_deku/master/media/2021-10-31-093905_676x659_scrot.png"

@@ -1,0 +1,5 @@
+name = "mullvad-tui"
+url = "https://github.com/d10n/mullvad-tui"
+section = "network-operations-and-infrastructure"
+description = "A TUI for Mullvad VPN."
+screenshot = "https://raw.githubusercontent.com/d10n/mullvad-tui/master/docs/mullvad-tui.gif"

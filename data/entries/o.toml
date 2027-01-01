@@ -1,0 +1,5 @@
+name = "O₂"
+url = "https://github.com/coignard/o2"
+section = "audio-tools-and-production"
+description = "Rust port of the ORCΛ esoteric programming language and terminal livecoding environment."
+screenshot = "https://raw.githubusercontent.com/coignard/o2/main/assets/screenshot.png"

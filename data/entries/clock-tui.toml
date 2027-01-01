@@ -1,0 +1,5 @@
+name = "clock-tui"
+url = "https://github.com/race604/clock-tui"
+section = "focus-habits-and-time"
+description = "Clock with a timer and stopwatch."
+screenshot = "https://raw.githubusercontent.com/race604/clock-tui/master/assets/demo-clock-mode.gif"

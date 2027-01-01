@@ -1,0 +1,5 @@
+name = "readio"
+url = "https://github.com/hrhrng/readio"
+section = "books-video-and-creative-media"
+description = "A terminal ebook reader for EPUB, PDF, Markdown, and plain text with optional local text-to-speech."
+screenshot = "https://raw.githubusercontent.com/hrhrng/readio/main/docs/assets/readio/reading-session.png"

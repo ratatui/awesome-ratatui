@@ -1,0 +1,5 @@
+name = "egui-ratatui"
+url = "https://github.com/gold-silver-copper/egui_ratatui"
+section = "frameworks"
+description = "A ratatui backend that is also an egui widget. Deploy on web with WebAssembly or ship natively with bevy, macroquad, or eframe."
+screenshot = "https://raw.githubusercontent.com/gold-silver-copper/egui_ratatui/update/screenshot.png"

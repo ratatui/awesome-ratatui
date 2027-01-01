@@ -1,0 +1,5 @@
+name = "hnr"
+url = "https://github.com/prasanthj/hnr"
+section = "communications-and-social"
+description = "A terminal UI for Hacker News — browse feeds, read threaded comments, vote, reply, search, and bookmark."
+screenshot = "https://raw.githubusercontent.com/prasanthj/hnr/main/showcase.gif"

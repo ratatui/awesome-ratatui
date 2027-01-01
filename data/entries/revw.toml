@@ -1,0 +1,5 @@
+name = "revw"
+url = "https://github.com/rlelf/revw"
+section = "notes-and-journaling"
+description = "A vim-like TUI for managing notes and resources."
+screenshot = "https://raw.githubusercontent.com/rlelf/revw/main/assets/revw.gif"

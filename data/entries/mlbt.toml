@@ -1,0 +1,5 @@
+name = "mlbt"
+url = "https://github.com/mlb-rs/mlbt"
+section = "games-and-entertainment"
+description = "A tui for the MLB Statcast API. Watch a live game using Gameday, or check scores, standings, and stats."
+screenshot = "https://github.com/user-attachments/assets/1c11e22b-df11-46df-8774-5783b77def84"

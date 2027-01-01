@@ -1,0 +1,5 @@
+name = "Blackjack"
+url = "https://github.com/skharchikov/blackjack"
+section = "games-and-entertainment"
+description = "Multiplayer Blackjack with a WebSocket server and a terminal client."
+screenshot = "https://raw.githubusercontent.com/skharchikov/blackjack/master/assets/demo.gif"

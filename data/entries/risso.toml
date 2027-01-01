@@ -1,0 +1,5 @@
+name = "risso"
+url = "https://github.com/echoVic/risso"
+section = "coding-agents"
+description = "A DeepSeek-native coding agent."
+screenshot = "https://raw.githubusercontent.com/echoVic/risso/main/docs/demo.gif"

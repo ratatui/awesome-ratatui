@@ -1,0 +1,5 @@
+name = "Jirust"
+url = "https://github.com/Code-Militia/jirust"
+section = "tasks-projects-and-calendars"
+description = "A Jira TUI."
+screenshot = "https://user-images.githubusercontent.com/7011993/225179809-b4683ea5-93e5-4c4c-abf5-e6534df0f5a3.gif"

@@ -1,0 +1,5 @@
+name = "jolt"
+url = "https://github.com/jordond/jolt"
+section = "monitoring-diagnostics-and-logs"
+description = "Battery and energy monitor for macOS and Linux."
+screenshot = "https://raw.githubusercontent.com/jordond/jolt/main/docs/demo.gif"

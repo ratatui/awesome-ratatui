@@ -1,0 +1,5 @@
+name = "herdfold"
+url = "https://github.com/azihsoyn/herdfold"
+section = "reading-and-learning"
+description = "A book reader that lays long text out as facing pages, with notes, vertical Japanese, and an AI agent to ask."
+screenshot = "https://raw.githubusercontent.com/azihsoyn/herdfold/main/demo.gif"

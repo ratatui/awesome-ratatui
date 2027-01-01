@@ -1,0 +1,5 @@
+name = "diskwatch"
+url = "https://github.com/matthart1983/diskwatch"
+section = "monitoring-diagnostics-and-logs"
+description = "Single-host, read-only disk diagnostics TUI."
+screenshot = "https://raw.githubusercontent.com/matthart1983/diskwatch/main/demo-dense.gif"

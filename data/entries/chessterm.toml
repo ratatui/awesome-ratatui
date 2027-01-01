@@ -1,0 +1,5 @@
+name = "chessterm"
+url = "https://github.com/ronaldsuwandi/chessterm"
+section = "games-and-entertainment"
+description = "A Rust-powered chess engine in a terminal."
+screenshot = "https://raw.githubusercontent.com/ronaldsuwandi/chessterm/main/screenshots/chessterm-kitty.gif"

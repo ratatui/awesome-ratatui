@@ -1,0 +1,5 @@
+name = "ytunnel"
+url = "https://github.com/yetidevworks/ytunnel"
+section = "network-operations-and-infrastructure"
+description = "A TUI-first CLI for managing Cloudflare Tunnels with custom domains."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/ytunnel/master/ytunnel-screenshot.png"

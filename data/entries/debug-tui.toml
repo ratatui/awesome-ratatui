@@ -1,0 +1,5 @@
+name = "debug-tui"
+url = "https://github.com/dantleech/debug-tui"
+section = "build-packages-and-debugging"
+description = "Interactive PHP step debugger."
+screenshot = "https://github.com/user-attachments/assets/1a8a1d1b-d01b-4d71-9d35-c65e546e8c24"

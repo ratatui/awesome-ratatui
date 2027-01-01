@@ -1,0 +1,4 @@
+name = "iris"
+url = "https://github.com/itzenata/iris-tui"
+section = "agent-sessions-and-orchestration"
+description = "Live supervisor for every active Claude Code session - status, tokens, estimated cost, and one-pane approval of tool calls."

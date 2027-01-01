@@ -1,0 +1,4 @@
+name = "wireguard-tui"
+url = "https://github.com/JamilleJung/wireguard-tui"
+section = "network-operations-and-infrastructure"
+description = "A Linux TUI for managing WireGuard tunnels with live status, configuration editing, QR import, and backups."

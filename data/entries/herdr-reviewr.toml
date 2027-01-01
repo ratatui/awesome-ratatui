@@ -1,0 +1,5 @@
+name = "herdr-reviewr"
+url = "https://github.com/persiyanov/herdr-reviewr"
+section = "agent-sessions-and-orchestration"
+description = "A code-review pane for coding agents."
+screenshot = "https://raw.githubusercontent.com/persiyanov/herdr-reviewr/main/assets/demo.gif"

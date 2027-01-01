@@ -1,0 +1,5 @@
+name = "ygrep"
+url = "https://github.com/yetidevworks/ygrep"
+section = "code-search-editing-and-review"
+description = "A fast, local, indexed code-search tool with a TUI for AI coding assistants."
+screenshot = "https://raw.githubusercontent.com/yetidevworks/ygrep/main/ygrep-screenshot.png"

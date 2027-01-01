@@ -1,0 +1,5 @@
+name = "tui-skeleton"
+url = "https://crates.io/crates/tui-skeleton"
+section = "effects-feedback-and-overlays"
+description = "A library of placeholder widgets that pulse, sweep, or shimmer while your content loads."
+screenshot = "https://raw.githubusercontent.com/jharsono/tui-skeleton/main/screenshots/pantry.gif"

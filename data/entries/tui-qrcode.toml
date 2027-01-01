@@ -1,0 +1,5 @@
+name = "tui-qrcode"
+url = "https://crates.io/crates/tui-qrcode"
+section = "text-images-and-terminals"
+description = "A QR code widget for Ratatui."
+screenshot = "https://vhs.charm.sh/vhs-1sx9Ht6NzU6e28Cl51jJVv.gif"

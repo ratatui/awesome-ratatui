@@ -1,0 +1,4 @@
+name = "detect-terminal"
+url = "https://github.com/joshka/detect-terminal"
+section = "utilities"
+description = "Identify the terminal, multiplexer, and likely color support from environment variables."

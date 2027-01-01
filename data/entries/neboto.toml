@@ -1,0 +1,5 @@
+name = "neboto"
+url = "https://github.com/neboto/neboto-tui"
+section = "monitoring-diagnostics-and-logs"
+description = "A read-only, keyboard-driven browser for AWS resources across services, regions and accounts, with search, jumps between related resources and CloudWatch metrics."
+screenshot = "https://raw.githubusercontent.com/neboto/neboto-tui/main/demo/neboto.gif"

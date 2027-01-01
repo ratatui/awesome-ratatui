@@ -1,0 +1,5 @@
+name = "tachyonfx"
+url = "https://github.com/ratatui/tachyonfx"
+section = "utilities"
+description = "An animation and visual-effects library for Ratatui applications."
+screenshot = "https://raw.githubusercontent.com/ratatui/tachyonfx/development/images/demo-0.6.0.gif"

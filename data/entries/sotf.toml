@@ -1,0 +1,5 @@
+name = "sotf"
+url = "https://github.com/pierreaubert/sotf"
+section = "audio-tools-and-production"
+description = "An audio toolkit that optimizes the sound of headphones and speakers."
+screenshot = "https://raw.githubusercontent.com/pierreaubert/sotf/main/site/public/images/0.5/sotf-tui-v0.5-player.png"

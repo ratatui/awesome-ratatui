@@ -1,0 +1,5 @@
+name = "runyte"
+url = "https://github.com/runyte/runyte"
+section = "code-search-editing-and-review"
+description = "Terminal workspace built around a modal text editor."
+screenshot = "https://runyte.com/images/screenshots/navigator.webp"

@@ -1,0 +1,4 @@
+name = "modder-rs"
+url = "https://github.com/JayanAXHF/modder-rs"
+section = "games-and-entertainment"
+description = "A practical TUI to manage and install mods for Minecraft."

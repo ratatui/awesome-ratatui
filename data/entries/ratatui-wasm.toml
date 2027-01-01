@@ -1,0 +1,5 @@
+name = "ratatui-wasm"
+url = "https://github.com/yunuservices/ratatui-wasm"
+section = "utilities"
+description = "Load Ratatui widgets from WebAssembly plugins at runtime, with host-controlled capabilities and fuel and memory limits."
+screenshot = "https://raw.githubusercontent.com/yunuservices/ratatui-wasm/main/assets/hot-reload.gif"

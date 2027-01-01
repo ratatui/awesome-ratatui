@@ -1,0 +1,5 @@
+name = "MovieBox-TUI"
+url = "https://github.com/mesamirh/MovieBox-Tui"
+section = "books-video-and-creative-media"
+description = "Terminal client for discovering and downloading movies and series, with playback in mpv, VLC, or IINA."
+screenshot = "https://github.com/user-attachments/assets/7554a7e5-6ff5-49ec-9d87-f821ea99950e"

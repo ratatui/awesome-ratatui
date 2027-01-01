@@ -1,0 +1,5 @@
+name = "fzf-make"
+url = "https://github.com/kyu08/fzf-make"
+section = "terminal-workflow"
+description = "A command line tool that executes make target using fuzzy finder with preview window."
+screenshot = "https://raw.githubusercontent.com/kyu08/fzf-make/main/static/demo.gif"

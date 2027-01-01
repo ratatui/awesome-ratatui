@@ -1,0 +1,5 @@
+name = "Mitos"
+url = "https://github.com/mitos-editor/mitos"
+section = "code-search-editing-and-review"
+description = "A selection-first modal text editor with multiple selections, built-in language server support, and Tree-sitter syntax highlighting."
+screenshot = "https://raw.githubusercontent.com/mitos-editor/mitos/main/book/src/screenshots/autocomplete.png"

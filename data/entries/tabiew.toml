@@ -1,0 +1,5 @@
+name = "tabiew"
+url = "https://github.com/shshemi/tabiew"
+section = "files-data-and-documents"
+description = "A lightweight TUI app to view and query CSV files."
+screenshot = "https://raw.githubusercontent.com/wiki/shshemi/tabiew/gifs/demo.gif"

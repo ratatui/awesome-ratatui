@@ -1,0 +1,5 @@
+name = "code2prompt"
+url = "https://github.com/mufeedvh/code2prompt"
+section = "assistants-chat-and-models"
+description = "Turns a codebase into a single LLM prompt with a source tree, templates and token counting, as a CLI and TUI."
+screenshot = "https://raw.githubusercontent.com/mufeedvh/code2prompt/main/.assets/demo.gif"

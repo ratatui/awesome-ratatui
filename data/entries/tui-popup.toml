@@ -1,0 +1,5 @@
+name = "tui-popup"
+url = "https://crates.io/crates/tui-popup"
+section = "effects-feedback-and-overlays"
+description = "A popup component."
+screenshot = "https://vhs.charm.sh/vhs-q5Kz0QP3zmrBlQ6dofjMh.gif"

@@ -1,0 +1,5 @@
+name = "television"
+url = "https://github.com/alexpasmantier/television"
+section = "terminal-workflow"
+description = "A blazingly fast general purpose fuzzy finder for your terminal."
+screenshot = "https://github.com/user-attachments/assets/6255d115-3490-45ee-82cb-b3a84b2e852d"

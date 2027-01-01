@@ -1,0 +1,5 @@
+name = "pikpaktui"
+url = "https://github.com/Bengerthelorf/pikpaktui"
+section = "remote-access-apis-and-file-transfer"
+description = "TUI and CLI client for PikPak cloud storage with multi-column browsing, image previews, and downloads."
+screenshot = "https://raw.githubusercontent.com/Bengerthelorf/pikpaktui/main/assets/main.jpeg"

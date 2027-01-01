@@ -1,0 +1,5 @@
+name = "kftui"
+url = "https://github.com/hcavarsan/kftray/blob/main/README.md#kftui"
+section = "containers-and-orchestration"
+description = "A TUI to manage multiple kubectl port-forward commands, with support for UDP and Kubernetes proxy."
+screenshot = "https://raw.githubusercontent.com/hcavarsan/kftray-blog/main/public/video/kftray-intro-v1-readme.webp"

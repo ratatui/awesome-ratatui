@@ -1,0 +1,4 @@
+name = "gentooplz"
+url = "https://github.com/JustRoccat/gentooplz"
+section = "monitoring-diagnostics-and-logs"
+description = "A live terminal dashboard for Gentoo package builds."

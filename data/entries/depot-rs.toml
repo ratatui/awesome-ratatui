@@ -1,0 +1,5 @@
+name = "depot-rs"
+url = "https://github.com/quietpigeon/depot-rs"
+section = "build-packages-and-debugging"
+description = "A TUI for managing crates."
+screenshot = "https://raw.githubusercontent.com/quietpigeon/depot-rs/main/src/docs/dashboard.png"

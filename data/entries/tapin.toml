@@ -1,0 +1,5 @@
+name = "tapin"
+url = "https://github.com/Thevi99/tapin"
+section = "agent-sessions-and-orchestration"
+description = "An inbox for your AI coding agents (Claude Code, Codex): approve requests, answer questions, and jump to the agent's pane."
+screenshot = "https://raw.githubusercontent.com/Thevi99/tapin/main/demo/tapin.gif"

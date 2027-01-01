@@ -1,0 +1,5 @@
+name = "ff"
+url = "https://github.com/anthonyamaro15/file-finder-rust"
+section = "files-data-and-documents"
+description = "A terminal file finder."
+screenshot = "https://raw.githubusercontent.com/anthonyamaro15/file-finder-rust/main/assets/demo.gif"

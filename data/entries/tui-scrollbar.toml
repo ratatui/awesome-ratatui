@@ -1,0 +1,5 @@
+name = "tui-scrollbar"
+url = "https://crates.io/crates/tui-scrollbar"
+section = "input-navigation-and-layout"
+description = "A scrollbar widget for Ratatui."
+screenshot = "https://vhs.charm.sh/vhs-21HzyozMOar6SYjVDBrpOb.gif"

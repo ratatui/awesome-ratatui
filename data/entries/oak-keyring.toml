@@ -1,0 +1,5 @@
+name = "oak-keyring"
+url = "https://github.com/OpenKeyring/oak-keyring"
+section = "security-and-identity"
+description = "A local-first password manager that keeps vault management interactive, keyboard-driven, and in the terminal."
+screenshot = "https://raw.githubusercontent.com/OpenKeyring/oak-keyring/master/examples/demo.gif"

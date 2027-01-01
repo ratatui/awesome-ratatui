@@ -1,0 +1,5 @@
+name = "serie"
+url = "https://github.com/lusingander/serie"
+section = "source-control-and-collaboration"
+description = "A rich Git commit graph in your terminal."
+screenshot = "https://raw.githubusercontent.com/lusingander/serie/master/img/demo.gif"

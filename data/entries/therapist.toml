@@ -1,0 +1,5 @@
+name = "therapist"
+url = "https://github.com/M-Komorek/therapist"
+section = "build-packages-and-debugging"
+description = "A lightweight TUI log viewer for multi-GB files with vim keys, grep tabs and phrase highlights."
+screenshot = "https://raw.githubusercontent.com/M-Komorek/therapist/main/assets/demo.gif"

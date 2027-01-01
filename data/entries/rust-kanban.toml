@@ -1,0 +1,5 @@
+name = "Rust-Kanban"
+url = "https://github.com/yashs662/rust_kanban"
+section = "tasks-projects-and-calendars"
+description = "A kanban board for the terminal."
+screenshot = "https://user-images.githubusercontent.com/66156000/232308620-3e96d818-81f3-4229-b58e-c09bc0b067e4.png"

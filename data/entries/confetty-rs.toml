@@ -1,0 +1,5 @@
+name = "confetty_rs"
+url = "https://github.com/Handfish/confetty_rs"
+section = "games-and-entertainment"
+description = "Particle system (fireworks, stars) rendered in the terminal."
+screenshot = "https://i.imgur.com/EjpdJXA.gif"

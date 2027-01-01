@@ -1,0 +1,5 @@
+name = "shai"
+url = "https://github.com/ovh/shai"
+section = "coding-agents"
+description = "A coding agent that acts as a pair programming buddy."
+screenshot = "https://raw.githubusercontent.com/ovh/shai/main/docs/assets/shai.png"

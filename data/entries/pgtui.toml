@@ -1,0 +1,5 @@
+name = "pgtui"
+url = "https://codeberg.org/kdwarn/pgtui"
+section = "batch-database-and-cluster-operations"
+description = "A PostgreSQL TUI client that uses your terminal editor for inserts and updates."
+screenshot = "https://kdwarn.net/static/images/pgtui_demo/pgtui-where-clause-filter.png"

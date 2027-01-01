@@ -1,0 +1,4 @@
+name = "voff"
+url = "https://github.com/orhun/voff"
+section = "agent-sessions-and-orchestration"
+description = "A workflow builder for coding agents with coordinated teams, parallel task execution, and live workflow monitoring."

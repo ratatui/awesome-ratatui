@@ -1,0 +1,5 @@
+name = "throbber-widgets-tui"
+url = "https://crates.io/crates/throbber-widgets-tui"
+section = "effects-feedback-and-overlays"
+description = "A widget that displays throbber."
+screenshot = "https://raw.githubusercontent.com/arkbig/throbber-widgets-tui/main/examples/demo.gif"

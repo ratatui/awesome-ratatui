@@ -1,0 +1,5 @@
+name = "talos-pilot"
+url = "https://github.com/Handfish/talos-pilot"
+section = "containers-and-orchestration"
+description = "Talos node monitoring, log streaming, and etcd health."
+screenshot = "https://github.com/user-attachments/assets/4c946c32-1f7e-4ab8-9d88-9937516015d1"

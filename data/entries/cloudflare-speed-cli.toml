@@ -1,0 +1,5 @@
+name = "cloudflare-speed-cli"
+url = "https://github.com/kavehtehrani/cloudflare-speed-cli"
+section = "network-operations-and-infrastructure"
+description = "Internet speed test using Cloudflare."
+screenshot = "https://raw.githubusercontent.com/kavehtehrani/cloudflare-speed-cli/main/images/screenshot-charts.png"

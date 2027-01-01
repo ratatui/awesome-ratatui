@@ -1,0 +1,4 @@
+name = "scm-record"
+url = "https://crates.io/crates/scm-record"
+section = "input-navigation-and-layout"
+description = "A component for interactively selecting changes to include in a commit."

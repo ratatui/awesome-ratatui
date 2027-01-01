@@ -1,0 +1,5 @@
+name = "terminusdm"
+url = "https://github.com/sumoduduk/terminusdm"
+section = "remote-access-apis-and-file-transfer"
+description = "Cross Platform Terminal Download Manager."
+screenshot = "https://raw.githubusercontent.com/sumoduduk/terminusdm/main/assets/terminusdm.webp"

@@ -1,0 +1,4 @@
+name = "lingora-tui"
+url = "https://github.com/nigeleke/lingora"
+section = "code-search-editing-and-review"
+description = "Browse, compare and validate Fluent i18n files."

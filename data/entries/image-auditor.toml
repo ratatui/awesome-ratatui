@@ -1,0 +1,5 @@
+name = "image-auditor"
+url = "https://github.com/0franco/image-auditor"
+section = "code-search-editing-and-review"
+description = "A TUI for finding and fixing website image-performance issues such as layout shifts, lazy loading, WebP, and responsive images."
+screenshot = "https://raw.githubusercontent.com/0franco/image-auditor/main/docs/images/demo.gif"

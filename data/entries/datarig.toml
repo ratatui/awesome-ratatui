@@ -1,0 +1,5 @@
+name = "datarig"
+url = "https://github.com/DokaDev/datarig"
+section = "databases"
+description = "Keyboard-first client and SQL editor for Postgres, MySQL, SQLite and SQL Server."
+screenshot = "https://dokadev.github.io/datarig/demo/hero.gif"

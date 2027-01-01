@@ -1,0 +1,5 @@
+name = "roon-tui"
+url = "https://github.com/TheAppgineer/roon-tui"
+section = "players-and-streaming-clients"
+description = "Roon Remote for the terminal."
+screenshot = "https://raw.githubusercontent.com/TheAppgineer/roon-tui/master/images/screenshot.png"

@@ -1,0 +1,5 @@
+name = "pik"
+url = "https://github.com/jacek-kurlit/pik"
+section = "monitoring-diagnostics-and-logs"
+description = "Interactive process killer."
+screenshot = "https://raw.githubusercontent.com/jacek-kurlit/pik/main/docs/pik.png"

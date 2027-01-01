@@ -1,0 +1,5 @@
+name = "thurbox"
+url = "https://github.com/Thurbeen/thurbox"
+section = "agent-sessions-and-orchestration"
+description = "A TUI orchestrator for running multiple AI coding agents (Claude Code, Codex, and others) in persistent tmux sessions."
+screenshot = "https://github.com/Thurbeen/thurbox/releases/download/media/thurbox-demo.gif"

@@ -1,0 +1,5 @@
+name = "ThreatDeck"
+url = "https://github.com/gripebomb/ThreatDeck"
+section = "security-and-identity"
+description = "Threat intelligence monitoring and alerting."
+screenshot = "https://raw.githubusercontent.com/gripebomb/ThreatDeck/main/demo.gif"

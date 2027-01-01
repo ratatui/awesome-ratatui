@@ -1,0 +1,5 @@
+name = "regexplain"
+url = "https://github.com/kapilpokhrel/regexplain"
+section = "code-search-editing-and-review"
+description = "Explains and visualizes regular expressions."
+screenshot = "https://raw.githubusercontent.com/kapilpokhrel/regexplain/main/regexplain.gif"

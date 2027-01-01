@@ -1,0 +1,5 @@
+name = "rwx"
+url = "https://github.com/vncsmnl/rwx"
+section = "os-storage-and-package-management"
+description = "Interactive Unix file permissions and ownership manager."
+screenshot = "https://raw.githubusercontent.com/vncsmnl/rwx/main/assets/rwx.gif"

@@ -1,0 +1,5 @@
+name = "ProteinView"
+url = "https://github.com/001TMF/ProteinView"
+section = "science-math-and-exploration"
+description = "Interactive 3D protein structure viewer."
+screenshot = "https://raw.githubusercontent.com/001TMF/ProteinView/master/assets/interface-grid.png"

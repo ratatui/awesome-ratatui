@@ -1,0 +1,5 @@
+name = "ploke"
+url = "https://github.com/josephleblanc/ploke"
+section = "coding-agents"
+description = "AI collaboration on code using retrieval-augmented generation."
+screenshot = "https://raw.githubusercontent.com/josephleblanc/ploke/main/assets/ploke_rust_vector_embeddings.png"

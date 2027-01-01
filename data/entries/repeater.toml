@@ -1,0 +1,5 @@
+name = "repeater"
+url = "https://github.com/shaankhosla/repeater"
+section = "reading-and-learning"
+description = "Spaced-repetition flashcards."
+screenshot = "https://raw.githubusercontent.com/shaankhosla/repeater/main/check_example.png"

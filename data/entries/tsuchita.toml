@@ -1,0 +1,4 @@
+name = "tsuchita"
+url = "https://github.com/kamiyaa/tsuchita"
+section = "communications-and-social"
+description = "A client-server notification center for desktop notifications on Linux."

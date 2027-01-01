@@ -1,0 +1,5 @@
+name = "tsql"
+url = "https://github.com/fcoury/tsql"
+section = "databases"
+description = "Vim-style PostgreSQL and MongoDB client with completion, inline editing and a notebook workspace."
+screenshot = "https://raw.githubusercontent.com/fcoury/tsql/master/assets/screenshot.png"

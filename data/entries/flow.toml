@@ -1,0 +1,5 @@
+name = "flow"
+url = "https://github.com/jsubroto/flow"
+section = "tasks-projects-and-calendars"
+description = "Keyboard-first Kanban board with local and Jira-backed boards."
+screenshot = "https://raw.githubusercontent.com/jsubroto/flow/main/demo.gif"

@@ -1,0 +1,5 @@
+name = "hedos"
+url = "https://github.com/theiskaa/hedos"
+section = "assistants-chat-and-models"
+description = "A terminal shelf for the local AI models already on your machine, with a built-in OpenAI-compatible gateway."
+screenshot = "https://raw.githubusercontent.com/theiskaa/hedos/main/assets/ui-chat.png"

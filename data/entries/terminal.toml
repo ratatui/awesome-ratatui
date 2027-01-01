@@ -1,0 +1,5 @@
+name = "terminal"
+url = "https://github.com/browser-use/terminal"
+section = "coding-agents"
+description = "An agent-driven interface for getting browser tasks done."
+screenshot = "https://raw.githubusercontent.com/browser-use/terminal/main/static/terminal-preview.png"

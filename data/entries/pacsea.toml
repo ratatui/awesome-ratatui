@@ -1,0 +1,5 @@
+name = "Pacsea"
+url = "https://github.com/Firstp1ck/Pacsea"
+section = "os-storage-and-package-management"
+description = "Search and install pacman and AUR packages."
+screenshot = "https://raw.githubusercontent.com/Firstp1ck/Pacsea/main/Images/AppView_v0.7.4.png"

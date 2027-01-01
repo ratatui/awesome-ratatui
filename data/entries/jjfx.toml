@@ -1,0 +1,5 @@
+name = "jjfx"
+url = "https://github.com/Jarvvski/jjfx"
+section = "source-control-and-collaboration"
+description = "Jujutsu workspace manager that also drives coding agents."
+screenshot = "https://raw.githubusercontent.com/Jarvvski/jjfx/main/assets/demo.gif"

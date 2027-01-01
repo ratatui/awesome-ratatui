@@ -1,0 +1,5 @@
+name = "christ-cli"
+url = "https://github.com/whoisyurii/christ-cli"
+section = "reading-and-learning"
+description = "Bible reader."
+screenshot = "https://raw.githubusercontent.com/whoisyurii/christ-cli/main/assets/demo.gif"

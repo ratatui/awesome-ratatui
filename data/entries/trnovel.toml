@@ -1,0 +1,5 @@
+name = "TRNovel"
+url = "https://github.com/yexiyue/TRNovel"
+section = "books-video-and-creative-media"
+description = "A terminal novel reader for local and network novels, with AI-assisted book-source generation and TTS playback."
+screenshot = "https://raw.githubusercontent.com/yexiyue/TRNovel/main/docs/src/assets/guides/read.gif"

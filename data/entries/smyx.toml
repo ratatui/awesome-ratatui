@@ -1,0 +1,5 @@
+name = "smyx"
+url = "https://github.com/ayanchavand/Smyx"
+section = "players-and-streaming-clients"
+description = "A sleek, beautiful music player for Navidrome / OpenSubsonic with dynamic themes."
+screenshot = "https://raw.githubusercontent.com/ayanchavand/Smyx/main/assets/preview.png"

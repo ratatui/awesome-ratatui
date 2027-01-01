@@ -1,0 +1,5 @@
+name = "mobicat"
+url = "https://github.com/yamamoto7/mobicat"
+section = "monitoring-diagnostics-and-logs"
+description = "View one app's Android and iOS simulator logs with the same keys and filters, with crashes grouped with their stack traces."
+screenshot = "https://raw.githubusercontent.com/yamamoto7/mobicat/main/docs/assets/demo.gif"

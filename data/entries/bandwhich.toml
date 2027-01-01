@@ -1,0 +1,5 @@
+name = "bandwhich"
+url = "https://github.com/imsnif/bandwhich"
+section = "network-operations-and-infrastructure"
+description = "Displays network utilization by process."
+screenshot = "https://raw.githubusercontent.com/imsnif/bandwhich/main/res/demo.gif"

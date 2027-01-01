@@ -1,0 +1,5 @@
+name = "Grimoire"
+url = "https://github.com/kelsierbot/GrimoireTUI"
+section = "books-video-and-creative-media"
+description = "A cozy writing desk for novels."
+screenshot = "https://raw.githubusercontent.com/kelsierbot/GrimoireTUI/main/assets/readme/demo.webp"

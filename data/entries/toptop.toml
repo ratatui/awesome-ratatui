@@ -1,0 +1,4 @@
+name = "toptop"
+url = "https://github.com/ur-grue/toptop"
+section = "monitoring-diagnostics-and-logs"
+description = "System monitor with a local-inference view: live tokens/sec, GPU compute-vs-bandwidth, VRAM-spill verdicts."

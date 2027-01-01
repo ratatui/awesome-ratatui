@@ -1,0 +1,5 @@
+name = "kanash"
+url = "https://github.com/benoitlx/kanash"
+section = "reading-and-learning"
+description = "Learn Kana in your terminal."
+screenshot = "https://raw.githubusercontent.com/benoitlx/kanash/main/assets/demo.gif"

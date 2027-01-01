@@ -1,0 +1,5 @@
+name = "absorb"
+url = "https://github.com/kloki/absorb"
+section = "terminal-workflow"
+description = "Quickly read a file without moving your eyes."
+screenshot = "https://raw.githubusercontent.com/kloki/absorb/master/example.png"

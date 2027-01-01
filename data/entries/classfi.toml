@@ -1,0 +1,5 @@
+name = "classfi"
+url = "https://github.com/carmiac/classfi"
+section = "players-and-streaming-clients"
+description = "A focused streaming music player for classical music."
+screenshot = "https://raw.githubusercontent.com/carmiac/classfi/main/player.png"

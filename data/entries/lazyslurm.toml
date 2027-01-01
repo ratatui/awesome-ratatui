@@ -1,0 +1,5 @@
+name = "lazyslurm"
+url = "https://github.com/hill/lazyslurm"
+section = "batch-database-and-cluster-operations"
+description = "A lazygit-style terminal UI for Slurm. Monitor jobs, tail logs, and inspect nodes and partitions."
+screenshot = "https://raw.githubusercontent.com/hill/lazyslurm/master/media/demo.gif"

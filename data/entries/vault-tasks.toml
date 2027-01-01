@@ -1,0 +1,5 @@
+name = "vault-tasks"
+url = "https://github.com/louis-thevenet/vault-tasks"
+section = "tasks-projects-and-calendars"
+description = "TUI Markdown Task Manager."
+screenshot = "https://raw.githubusercontent.com/louis-thevenet/vault-tasks/main/examples/demo_explorer.gif"

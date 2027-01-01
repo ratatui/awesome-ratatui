@@ -1,0 +1,5 @@
+name = "ratty"
+url = "https://github.com/orhun/ratty"
+section = "terminal-workflow"
+description = "GPU-rendered terminal emulator with inline 3D graphics."
+screenshot = "https://github.com/user-attachments/assets/17eda86b-d00f-401b-9cf4-38343fa71386"

@@ -1,0 +1,5 @@
+name = "Chat-gRPC"
+url = "https://github.com/Atheer2104/chat-grpc"
+section = "communications-and-social"
+description = "A Real-time Chat Microservice built in Rust using gRPC, including a TUI client."
+screenshot = "https://raw.githubusercontent.com/Atheer2104/chat-grpc/main/video-showcase.gif"

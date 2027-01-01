@@ -1,0 +1,5 @@
+name = "dgxtop"
+url = "https://github.com/DennySORA/dgxtop"
+section = "monitoring-diagnostics-and-logs"
+description = "Monitor for NVIDIA GPUs on Linux and DGX Spark."
+screenshot = "https://raw.githubusercontent.com/DennySORA/dgxtop/main/docs/images/screenshots/workstation-overview.png"

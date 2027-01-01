@@ -1,0 +1,5 @@
+name = "pixtuoid"
+url = "https://github.com/pixtuoid/pixtuoid"
+section = "agent-sessions-and-orchestration"
+description = "Live pixel-art office for AI coding agents."
+screenshot = "https://raw.githubusercontent.com/pixtuoid/pixtuoid/HEAD/docs/images/demo.gif"

@@ -1,0 +1,5 @@
+name = "jcode"
+url = "https://github.com/1jehuang/jcode"
+section = "coding-agents"
+description = "A high-performance coding agent harness built for heavy multi-agent workflows."
+screenshot = "https://jcode.sh/screenshots/thumbs/resume-menu.webp"

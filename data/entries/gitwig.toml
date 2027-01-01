@@ -1,0 +1,5 @@
+name = "gitwig"
+url = "https://github.com/tareqmy/gitwig"
+section = "source-control-and-collaboration"
+description = "Fast, keyboard-driven multi-repo Git client."
+screenshot = "https://raw.githubusercontent.com/tareqmy/gitwig/master/resources/preview.gif"

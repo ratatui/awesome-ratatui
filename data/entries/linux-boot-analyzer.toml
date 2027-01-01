@@ -1,0 +1,5 @@
+name = "linux-boot-analyzer"
+url = "https://github.com/06ergin06/linux_boot_analyzer_tui"
+section = "os-storage-and-package-management"
+description = "A TUI that analyses Linux boot time and manages systemd services, autostart entries, profiles and restore points."
+screenshot = "https://raw.githubusercontent.com/06ergin06/linux_boot_analyzer_tui/master/docs/screenshots/analysis.png"

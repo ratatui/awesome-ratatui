@@ -1,0 +1,5 @@
+name = "focusd"
+url = "https://github.com/bibekbhusal0/focusd"
+section = "focus-habits-and-time"
+description = "A terminal pomodoro timer with daemon, stats, history, streak, and nice interface."
+screenshot = "https://raw.githubusercontent.com/BibekBhusal0/focusd/master/media/timer-demo.gif"

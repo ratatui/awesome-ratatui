@@ -1,0 +1,5 @@
+name = "jOtter"
+url = "https://github.com/samox73/jotter"
+section = "science-math-and-exploration"
+description = "A fast Jupyter notebook TUI with vim keys, inline plots and rendered LaTeX."
+screenshot = "https://raw.githubusercontent.com/samox73/jotter/main/docs/public/media/hero.gif"

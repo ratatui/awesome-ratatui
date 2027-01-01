@@ -1,0 +1,5 @@
+name = "ratatui-explorer"
+url = "https://github.com/tatounee/ratatui-explorer"
+section = "input-navigation-and-layout"
+description = "A simple file-explorer library."
+screenshot = "https://raw.githubusercontent.com/tatounee/ratatui-explorer/master/assets/basic.gif"

@@ -1,0 +1,5 @@
+name = "purple"
+url = "https://github.com/erickochen/purple"
+section = "remote-access-apis-and-file-transfer"
+description = "TUI SSH config manager & launcher with fuzzy search, tags, cloud provider sync, tunnels and command snippets for server management."
+screenshot = "https://raw.githubusercontent.com/erickochen/purple/master/demo.gif"

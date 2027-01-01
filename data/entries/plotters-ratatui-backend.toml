@@ -1,0 +1,5 @@
+name = "plotters-ratatui-backend"
+url = "https://github.com/SOF3/plotters-ratatui-backend"
+section = "charts-and-data-display"
+description = "Draws plotters charts in a Ratatui widget."
+screenshot = "https://raw.githubusercontent.com/SOF3/plotters-ratatui-backend/master/examples/charts.png"

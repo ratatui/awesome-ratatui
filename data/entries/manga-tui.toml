@@ -1,0 +1,5 @@
+name = "manga-tui"
+url = "https://github.com/josueBarretogit/manga-tui"
+section = "books-video-and-creative-media"
+description = "Terminal-based manga reader and downloader with image support."
+screenshot = "https://github.com/user-attachments/assets/2b693bd3-ec30-4d6e-bcc4-6cf457a860b1"

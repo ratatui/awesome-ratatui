@@ -1,0 +1,5 @@
+name = "tgt"
+url = "https://github.com/FedericoBruzzone/tgt"
+section = "communications-and-social"
+description = "A TUI for Telegram written in Rust."
+screenshot = "https://raw.githubusercontent.com/FedericoBruzzone/tgt/main/imgs/example_movie.gif"

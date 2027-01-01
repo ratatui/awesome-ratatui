@@ -1,0 +1,5 @@
+name = "jdtui"
+url = "https://github.com/rylos/jdtui"
+section = "remote-access-apis-and-file-transfer"
+description = "A TUI for JDownloader 2 over the My.JDownloader API: downloads, link grabber, accounts and settings, from anywhere."
+screenshot = "https://raw.githubusercontent.com/rylos/jdtui/main/docs/downloads.png"

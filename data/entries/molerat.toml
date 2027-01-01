@@ -1,0 +1,4 @@
+name = "molerat"
+url = "https://github.com/orhun/molerat"
+section = "utilities"
+description = "An accessibility and agentic layer for Rust UI applications, built on AccessKit."

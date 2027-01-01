@@ -1,0 +1,5 @@
+name = "invoicepilot"
+url = "https://github.com/adolfousier/invoicepilot"
+section = "finance-and-markets"
+description = "A TUI for automating invoice and bank statement fetching from Gmail to Google Drive."
+screenshot = "https://raw.githubusercontent.com/adolfousier/invoicepilot/main/src/assets/demo.png"

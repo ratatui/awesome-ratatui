@@ -1,0 +1,5 @@
+name = "leaf"
+url = "https://github.com/RivoLink/leaf"
+section = "files-data-and-documents"
+description = "Markdown previewer with a GUI-like experience."
+screenshot = "https://raw.githubusercontent.com/RivoLink/leaf/main/images/preview.png"

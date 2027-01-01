@@ -1,0 +1,5 @@
+name = "declutter"
+url = "https://github.com/NikolajMosbaek/declutter-diff"
+section = "code-search-editing-and-review"
+description = "A diff viewer for reviewing AI-written code that hides comments, tests, imports, logging and formatting changes with one key each."
+screenshot = "https://raw.githubusercontent.com/NikolajMosbaek/declutter-diff-assets/main/demo.gif"

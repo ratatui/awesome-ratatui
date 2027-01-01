@@ -1,0 +1,5 @@
+name = "serenIT"
+url = "https://github.com/ElevenJune/serenIT"
+section = "players-and-streaming-clients"
+description = "An ambient sound player directly from your terminal."
+screenshot = "https://raw.githubusercontent.com/ElevenJune/serenIT/main/demo.gif"

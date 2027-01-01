@@ -1,0 +1,5 @@
+name = "strace-tui"
+url = "https://github.com/Rodrigodd/strace-tui"
+section = "build-packages-and-debugging"
+description = "Explores strace output."
+screenshot = "https://github.com/user-attachments/assets/a190090e-1e30-4692-9a20-5b2315cb7634"

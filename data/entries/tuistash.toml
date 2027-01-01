@@ -1,0 +1,5 @@
+name = "tuistash"
+url = "https://github.com/edmocosta/tuistash"
+section = "monitoring-diagnostics-and-logs"
+description = "A TUI for monitoring Logstash."
+screenshot = "https://raw.githubusercontent.com/edmocosta/tuistash/main/docs/img/demo.gif"

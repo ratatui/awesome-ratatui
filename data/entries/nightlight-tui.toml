@@ -1,0 +1,5 @@
+name = "nightlight-tui"
+url = "https://github.com/umutdinceryananer/nightlightd"
+section = "hardware-and-embedded"
+description = "Dashboard for the nightlightd screen colour temperature daemon."
+screenshot = "https://raw.githubusercontent.com/umutdinceryananer/nightlightd/main/docs/screenshots/nightlight-tui.gif"

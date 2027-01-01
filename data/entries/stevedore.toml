@@ -1,0 +1,5 @@
+name = "stevedore"
+url = "https://github.com/takumiymd/stevedore"
+section = "containers-and-orchestration"
+description = "A fast, keyboard-driven terminal UI for managing Docker containers and Compose stacks."
+screenshot = "https://raw.githubusercontent.com/takumiymd/stevedore/main/assets/stevedore.gif"

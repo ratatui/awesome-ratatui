@@ -1,0 +1,5 @@
+name = "plannotator-tui"
+url = "https://github.com/plannotator/plannotator-tui"
+section = "code-search-editing-and-review"
+description = "Annotates Markdown or diffs and sends review feedback."
+screenshot = "https://raw.githubusercontent.com/plannotator/plannotator-tui/main/docs/assets/review.png"

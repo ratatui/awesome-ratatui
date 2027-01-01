@@ -1,0 +1,5 @@
+name = "emux"
+url = "https://github.com/cris-01000011/emux"
+section = "games-and-entertainment"
+description = "Emulator frontend."
+screenshot = "https://vhs.charm.sh/vhs-73i6YTX6Sg7EfOUXsVLjI7.gif"

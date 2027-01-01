@@ -1,0 +1,5 @@
+name = "fsel"
+url = "https://github.com/Mjoyufull/fsel"
+section = "terminal-workflow"
+description = "A TUI app launcher and fuzzy finder for GNU/Linux and BSD."
+screenshot = "https://raw.githubusercontent.com/Mjoyufull/fsel/main/assets/fsel.png"

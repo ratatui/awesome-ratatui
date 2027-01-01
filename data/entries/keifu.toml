@@ -1,0 +1,5 @@
+name = "keifu"
+url = "https://github.com/trasta298/keifu"
+section = "source-control-and-collaboration"
+description = "Git commit graph navigator."
+screenshot = "https://raw.githubusercontent.com/trasta298/keifu/main/docs/screenshots/overview.png"

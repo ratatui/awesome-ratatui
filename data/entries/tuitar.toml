@@ -1,0 +1,5 @@
+name = "Tuitar"
+url = "https://github.com/orhun/tuitar"
+section = "audio-tools-and-production"
+description = "A portable guitar training tool."
+screenshot = "https://raw.githubusercontent.com/orhun/tuitar/main/assets/tuitar-fretboard-live.gif"

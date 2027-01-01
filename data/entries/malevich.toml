@@ -1,0 +1,5 @@
+name = "malevich"
+url = "https://crates.io/crates/malevich"
+section = "charts-and-data-display"
+description = "A plotting widget: line, scatter, bar, histogram, heatmap, box plot, violin, and more, with automatic axes and millions of points."
+screenshot = "https://raw.githubusercontent.com/shergin/malevich/main/examples/suprematist-composition.png"

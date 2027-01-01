@@ -1,0 +1,5 @@
+name = "termide"
+url = "https://github.com/termide/termide"
+section = "code-search-editing-and-review"
+description = "Terminal workspace with an LSP-aware editor and file manager."
+screenshot = "https://termide.github.io/assets/screenshots/tour.gif"

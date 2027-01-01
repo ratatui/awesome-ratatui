@@ -1,0 +1,5 @@
+name = "bpftop"
+url = "https://github.com/jfernandez/bpftop"
+section = "monitoring-diagnostics-and-logs"
+description = "A real-time monitor for Linux eBPF programs, showing runtime, event rate, and CPU usage."
+screenshot = "https://raw.githubusercontent.com/jfernandez/bpftop/main/bpftop.gif"

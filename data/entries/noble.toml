@@ -1,0 +1,4 @@
+name = "noble"
+url = "https://github.com/MertSoylu/noble"
+section = "terminal-workflow"
+description = "A HUD terminal workspace with tabs and splits, git projects, system sensors and AI coding quota in one screen."

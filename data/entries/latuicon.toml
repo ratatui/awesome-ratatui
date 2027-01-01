@@ -1,0 +1,4 @@
+name = "latuicon"
+url = "https://github.com/coko7/latuicon"
+section = "terminal-workflow"
+description = "Icon picker for emojis, kaomojis, Unicode and Nerd Font glyphs."

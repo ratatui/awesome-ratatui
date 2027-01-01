@@ -1,0 +1,5 @@
+name = "wrkflw"
+url = "https://github.com/bahdotsh/wrkflw"
+section = "source-control-and-collaboration"
+description = "A TUI for validating and executing GitHub Actions workflows locally."
+screenshot = "https://raw.githubusercontent.com/bahdotsh/wrkflw/main/demo.gif"

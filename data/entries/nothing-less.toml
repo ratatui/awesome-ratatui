@@ -1,0 +1,5 @@
+name = "nothing-less"
+url = "https://github.com/mpryor/nothing-less"
+section = "files-data-and-documents"
+description = "Pager with advanced tabular data support."
+screenshot = "https://raw.githubusercontent.com/mpryor/nothing-less/main/docs/assets/demo.webp"

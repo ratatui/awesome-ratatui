@@ -1,0 +1,5 @@
+name = "ThinkTerm"
+url = "https://github.com/RoversX/ThinkTerm"
+section = "terminal-workflow"
+description = "Terminal with a built-in multiplexer that keeps sessions running."
+screenshot = "https://raw.githubusercontent.com/RoversX/ThinkTerm/main/assets/screenshots/lazygit.png"

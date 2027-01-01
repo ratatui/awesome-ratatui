@@ -1,0 +1,5 @@
+name = "boxmaid"
+url = "https://crates.io/crates/boxmaid"
+section = "text-images-and-terminals"
+description = "Renders Mermaid diagrams as Unicode or ASCII text with themed, scrollable Ratatui widgets."
+screenshot = "https://raw.githubusercontent.com/rickthegreatest/boxmaid/main/docs/assets/runbook.gif"

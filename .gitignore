@@ -1,0 +1,4 @@
+/target/
+
+# Written by `cargo run --bin stats`; published on the `stats` branch, not main.
+/data/stats.json

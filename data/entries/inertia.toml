@@ -1,0 +1,5 @@
+name = "Inertia"
+url = "https://github.com/aclfe/inertia"
+section = "games-and-entertainment"
+description = "A 3D physics simulator in your terminal."
+screenshot = "https://raw.githubusercontent.com/aclfe/inertia/main/assets/demo.gif"

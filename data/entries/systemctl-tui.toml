@@ -1,0 +1,5 @@
+name = "systemctl-tui"
+url = "https://github.com/rgwood/systemctl-tui"
+section = "os-storage-and-package-management"
+description = "A fast, simple TUI for interacting with systemd services and their logs."
+screenshot = "https://github.com/user-attachments/assets/924d3cf2-cac6-474b-9127-756520fede6d"

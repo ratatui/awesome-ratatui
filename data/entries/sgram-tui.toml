@@ -1,0 +1,5 @@
+name = "sgram-tui"
+url = "https://github.com/arian-shamaei/sgram-tui"
+section = "audio-tools-and-production"
+description = "A calibrated spectrogram analyzer for live mic or audio files, with labeled PNG figure export and a headless render mode."
+screenshot = "https://raw.githubusercontent.com/arian-shamaei/sgram-tui/main/docs/assets/hero.gif"

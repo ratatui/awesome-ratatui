@@ -1,0 +1,4 @@
+name = "dela"
+url = "https://github.com/aleyan/dela"
+section = "terminal-workflow"
+description = "Task runner that delegates work to other tools."

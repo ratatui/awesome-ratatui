@@ -1,0 +1,5 @@
+name = "joshuto"
+url = "https://github.com/kamiyaa/joshuto"
+section = "files-data-and-documents"
+description = "Ranger-like terminal file manager written in Rust."
+screenshot = "https://raw.githubusercontent.com/kamiyaa/joshuto/main/screenshot.png?raw=true"

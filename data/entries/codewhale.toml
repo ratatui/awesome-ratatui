@@ -1,0 +1,5 @@
+name = "Codewhale"
+url = "https://github.com/codewhale-hq/Codewhale"
+section = "coding-agents"
+description = "A Rust coding agent for the terminal, web, and desktop with multi-agent fleets."
+screenshot = "https://raw.githubusercontent.com/codewhale-hq/Codewhale/main/web/public/codewhale-tui-latest.png"

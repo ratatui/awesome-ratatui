@@ -1,0 +1,5 @@
+name = "dead-ringer"
+url = "https://github.com/ztroop/dead-ringer"
+section = "files-data-and-documents"
+description = "A binary diff tool for comparing files in hexadecimal and ASCII."
+screenshot = "https://raw.githubusercontent.com/ztroop/dead-ringer/main/assets/demo.png"

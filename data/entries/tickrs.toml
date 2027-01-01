@@ -1,0 +1,5 @@
+name = "tickrs"
+url = "https://github.com/tarkah/tickrs"
+section = "finance-and-markets"
+description = "Stock market ticker in the terminal."
+screenshot = "https://raw.githubusercontent.com/tarkah/tickrs/master/assets/demo.gif"

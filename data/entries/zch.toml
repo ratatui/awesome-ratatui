@@ -1,0 +1,5 @@
+name = "zch"
+url = "https://github.com/prsweet/zch"
+section = "build-packages-and-debugging"
+description = "A competitive programming dashboard that runs Codeforces samples with diffs and submits from the terminal."
+screenshot = "https://raw.githubusercontent.com/prsweet/zch/main/docs/demo.gif"

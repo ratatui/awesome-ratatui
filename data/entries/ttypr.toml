@@ -1,0 +1,5 @@
+name = "ttypr"
+url = "https://github.com/tanciaku/ttypr"
+section = "reading-and-learning"
+description = "(Archived) Terminal typing practice."
+screenshot = "https://raw.githubusercontent.com/tanciaku/ttypr/main/images/preview.gif"

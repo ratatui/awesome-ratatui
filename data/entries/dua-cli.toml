@@ -1,0 +1,4 @@
+name = "dua-cli"
+url = "https://github.com/Byron/dua-cli"
+section = "os-storage-and-package-management"
+description = "View disk space usage and delete unwanted data, fast."

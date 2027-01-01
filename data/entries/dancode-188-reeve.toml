@@ -1,0 +1,5 @@
+name = "Reeve"
+url = "https://github.com/Dancode-188/reeve"
+section = "agent-sessions-and-orchestration"
+description = "A terminal cockpit for AI agents: watch a run live, score it, and step in when it goes sideways."
+screenshot = "https://raw.githubusercontent.com/Dancode-188/reeve/main/docs/assets/demo.gif"

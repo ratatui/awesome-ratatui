@@ -1,0 +1,5 @@
+name = "columbus"
+url = "https://github.com/sivaprakashkrp/columbus"
+section = "files-data-and-documents"
+description = "A GUI-like TUI file explorer."
+screenshot = "https://raw.githubusercontent.com/sivaprakashkrp/columbus/main/images/columbus-sample.png"

@@ -1,0 +1,5 @@
+name = "token-monitor"
+url = "https://github.com/xzy9565/token-monitor"
+section = "usage-and-cost-tracking"
+description = "Terminal dashboard and rate-limit scheduler for AI coding subscriptions and token ledgers."
+screenshot = "https://raw.githubusercontent.com/xzy9565/token-monitor/main/assets/demo.gif"

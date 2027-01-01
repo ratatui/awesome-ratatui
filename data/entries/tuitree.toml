@@ -1,0 +1,5 @@
+name = "tuitree"
+url = "https://github.com/8thlyr/tuitree"
+section = "source-control-and-collaboration"
+description = "A dashboard for Git worktrees and their GitHub PRs, built for running several coding agents in parallel."
+screenshot = "https://raw.githubusercontent.com/8thlyr/tuitree/main/docs/demo.gif"

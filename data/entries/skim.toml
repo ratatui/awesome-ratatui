@@ -1,0 +1,4 @@
+name = "skim"
+url = "https://github.com/skim-rs/skim"
+section = "terminal-workflow"
+description = "Fuzzy finder written in Rust."

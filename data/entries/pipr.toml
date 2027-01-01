@@ -1,0 +1,5 @@
+name = "pipr"
+url = "https://github.com/elkowar/pipr"
+section = "terminal-workflow"
+description = "Writes shell pipelines interactively."
+screenshot = "https://raw.githubusercontent.com/elkowar/pipr/master/showcase.gif"

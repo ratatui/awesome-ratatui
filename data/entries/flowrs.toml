@@ -1,0 +1,5 @@
+name = "flowrs"
+url = "https://github.com/jvanbuel/flowrs"
+section = "batch-database-and-cluster-operations"
+description = "A k9s-style TUI for monitoring and managing Apache Airflow DAGs, runs, tasks and logs."
+screenshot = "https://media.githubusercontent.com/media/jvanbuel/flowrs/main/vhs/flowrs.gif"

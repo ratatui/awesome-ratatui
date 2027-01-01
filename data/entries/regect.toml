@@ -1,0 +1,5 @@
+name = "regect"
+url = "https://github.com/kloki/regect"
+section = "code-search-editing-and-review"
+description = "A regex101 like tool for the cli."
+screenshot = "https://raw.githubusercontent.com/kloki/regect/master/example.png"

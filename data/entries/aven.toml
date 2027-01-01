@@ -1,0 +1,5 @@
+name = "aven"
+url = "https://github.com/raine/aven"
+section = "tasks-projects-and-calendars"
+description = "A local-first task manager for power users and agents, with a keyboard-driven TUI and agent-first CLI."
+screenshot = "https://raw.githubusercontent.com/raine/aven/main/meta/tui.webp"

@@ -1,0 +1,5 @@
+name = "Proqi"
+url = "https://github.com/oborchers/proqi"
+section = "assistants-chat-and-models"
+description = "A terminal-native prompt composer for developers working with coding agents."
+screenshot = "https://raw.githubusercontent.com/oborchers/proqi/main/assets/proqi-demo.gif"

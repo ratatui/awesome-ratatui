@@ -1,0 +1,5 @@
+name = "agenttrace"
+url = "https://github.com/luoyuctl/agenttrace"
+section = "usage-and-cost-tracking"
+description = "Audits AI coding agent sessions for cost, tokens, latency, and failures."
+screenshot = "https://raw.githubusercontent.com/luoyuctl/agenttrace/master/assets/readme-real-overview.png"

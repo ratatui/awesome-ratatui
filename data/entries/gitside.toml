@@ -1,0 +1,5 @@
+name = "Gitside"
+url = "https://github.com/dev-bhaskar8/gitside"
+section = "source-control-and-collaboration"
+description = "A responsive, mouse-friendly Git source-control TUI for full terminals and narrow tmux panes."
+screenshot = "https://raw.githubusercontent.com/dev-bhaskar8/gitside/main/site/assets/gitside-showcase-1600.webp"

@@ -1,0 +1,5 @@
+name = "comhad"
+url = "https://github.com/Eoin-McMahon/Comhad"
+section = "files-data-and-documents"
+description = "A ranger-style terminal browser for S3, with previews, background transfers, and non-destructive sync."
+screenshot = "https://raw.githubusercontent.com/Eoin-McMahon/comhad/master/assets/demo.gif"

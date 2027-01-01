@@ -1,0 +1,5 @@
+name = "gitui"
+url = "https://github.com/gitui-org/gitui"
+section = "source-control-and-collaboration"
+description = "Terminal UI for Git."
+screenshot = "https://raw.githubusercontent.com/gitui-org/gitui/master/demo.gif"

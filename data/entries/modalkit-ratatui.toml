@@ -1,0 +1,4 @@
+name = "modalkit-ratatui"
+url = "https://crates.io/crates/modalkit-ratatui"
+section = "frameworks"
+description = "Vim-style modal editing widgets for building editors and apps such as iamb."

@@ -1,0 +1,5 @@
+name = "ratatui-stacked-bar"
+url = "https://github.com/zeqianli/ratatui-stacked-bar"
+section = "charts-and-data-display"
+description = "A stacked area chart."
+screenshot = "https://raw.githubusercontent.com/zeqianli/ratatui-stacked-bar/main/examples/example.png"

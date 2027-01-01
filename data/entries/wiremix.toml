@@ -1,0 +1,5 @@
+name = "wiremix"
+url = "https://github.com/tsowell/wiremix"
+section = "audio-tools-and-production"
+description = "A simple audio mixer for PipeWire."
+screenshot = "https://github.com/user-attachments/assets/26823e34-3a6f-4a3a-bdb2-cde7f3d4cbe5"

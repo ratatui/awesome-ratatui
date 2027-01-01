@@ -1,0 +1,5 @@
+name = "brew-explorer"
+url = "https://github.com/cosmincatalin/brew-explorer"
+section = "os-storage-and-package-management"
+description = "A TUI for exploring and managing your Homebrew packages with ease."
+screenshot = "https://raw.githubusercontent.com/cosmincatalin/brew-explorer/HEAD/.resources/main_screen.png"

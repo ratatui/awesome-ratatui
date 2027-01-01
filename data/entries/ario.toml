@@ -1,0 +1,5 @@
+name = "Ario"
+url = "https://github.com/peymanAzad/ario"
+section = "remote-access-apis-and-file-transfer"
+description = "A terminal download manager powered by aria2, with scheduled queues, daemon, batch clipboard imports, and BitTorrent support."
+screenshot = "https://raw.githubusercontent.com/peymanAzad/ario/master/docs/assets/ario-demo.gif"

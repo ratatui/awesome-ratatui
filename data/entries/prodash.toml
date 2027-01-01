@@ -1,0 +1,4 @@
+name = "prodash"
+url = "https://crates.io/crates/prodash"
+section = "utilities"
+description = "A progress and dashboard library for concurrent applications."

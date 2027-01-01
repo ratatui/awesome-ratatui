@@ -1,0 +1,5 @@
+name = "gtm"
+url = "https://github.com/craftty-org/gtm"
+section = "players-and-streaming-clients"
+description = "Feature rich audio player built for terminal enthusiasts."
+screenshot = "https://raw.githubusercontent.com/craftty-org/gtm/main/screenshots/1.png"

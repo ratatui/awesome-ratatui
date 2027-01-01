@@ -1,0 +1,5 @@
+name = "slumber"
+url = "https://github.com/LucasPickering/slumber"
+section = "remote-access-apis-and-file-transfer"
+description = "Terminal-based HTTP/REST client."
+screenshot = "https://raw.githubusercontent.com/LucasPickering/slumber/master/docs/src/images/demo.gif"

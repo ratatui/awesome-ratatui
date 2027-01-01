@@ -1,0 +1,4 @@
+name = "ratatui_ruby"
+url = "https://sr.ht/~kerrick/ratatui_ruby/"
+section = "bindings"
+description = "Ruby bindings for ratatui."

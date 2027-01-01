@@ -1,0 +1,5 @@
+name = "parui"
+url = "https://github.com/Vonr/parui"
+section = "os-storage-and-package-management"
+description = "A TUI frontend for Arch User Repository helpers such as paru and yay."
+screenshot = "https://user-images.githubusercontent.com/24369412/218350990-96a0f294-9612-4103-b43c-98b7ecfa2428.png"

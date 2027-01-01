@@ -1,0 +1,5 @@
+name = "blip"
+url = "https://github.com/picogeeks/blip"
+section = "network-operations-and-infrastructure"
+description = "Lightweight internet speed test."
+screenshot = "https://raw.githubusercontent.com/picogeeks/blip/main/assets/demo-tui.gif"

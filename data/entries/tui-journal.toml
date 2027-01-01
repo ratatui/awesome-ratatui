@@ -1,0 +1,5 @@
+name = "tui-journal"
+url = "https://github.com/AmmarAbouZor/tui-journal"
+section = "notes-and-journaling"
+description = "Journaling/Notes-taking terminal-based app."
+screenshot = "https://raw.githubusercontent.com/AmmarAbouZor/tui-journal/main/assets/demo.gif"

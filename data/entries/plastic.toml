@@ -1,0 +1,5 @@
+name = "plastic"
+url = "https://github.com/Amjad50/plastic"
+section = "games-and-entertainment"
+description = "NES emulator with extra ui implemented in ratatui."
+screenshot = "https://raw.githubusercontent.com/Amjad50/plastic/master/images/tui_demo.gif"

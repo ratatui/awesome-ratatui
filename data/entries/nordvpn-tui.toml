@@ -1,0 +1,5 @@
+name = "nordvpn-tui"
+url = "https://github.com/Degra02/nordvpn-tui"
+section = "network-operations-and-infrastructure"
+description = "A TUI for NordVPN."
+screenshot = "https://raw.githubusercontent.com/Degra02/nordvpn-tui/master/screenshot.jpg"

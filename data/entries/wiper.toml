@@ -1,0 +1,4 @@
+name = "wiper"
+url = "https://github.com/ikebastuz/wiper"
+section = "files-data-and-documents"
+description = "Disk space analyzer and cleanup tool."

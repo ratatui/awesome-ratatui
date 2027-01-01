@@ -1,0 +1,5 @@
+name = "heatsync-tui"
+url = "https://github.com/mellen9999/heatsync-tui"
+section = "communications-and-social"
+description = "Twitch, Kick and YouTube live chat in the terminal, with real emotes and vim keys."
+screenshot = "https://raw.githubusercontent.com/mellen9999/heatsync-tui/main/docs/hero.webp"

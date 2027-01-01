@@ -1,0 +1,5 @@
+name = "ytsub"
+url = "https://github.com/sarowish/ytsub"
+section = "books-video-and-creative-media"
+description = "A subscriptions only TUI YouTube client."
+screenshot = "https://github.com/user-attachments/assets/64c17027-8a6d-4f46-8c55-742a6ad9c5c8"

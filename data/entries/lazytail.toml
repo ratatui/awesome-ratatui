@@ -1,0 +1,5 @@
+name = "lazytail"
+url = "https://github.com/raaymax/lazytail"
+section = "monitoring-diagnostics-and-logs"
+description = "Log viewer for application development."
+screenshot = "https://raw.githubusercontent.com/raaymax/lazytail/master/screenshot.png"

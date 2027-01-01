@@ -1,0 +1,5 @@
+name = "tui-additions"
+url = "https://crates.io/crates/tui-additions"
+section = "input-navigation-and-layout"
+description = "Additions to the rust tui crate."
+screenshot = "https://raw.githubusercontent.com/Siriusmart/tui-additions/master/assets/framework.gif"

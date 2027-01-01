@@ -1,0 +1,5 @@
+name = "SEE"
+url = "https://github.com/NustyFrozen/SEE"
+section = "monitoring-diagnostics-and-logs"
+description = "Look up service logs and events."
+screenshot = "https://raw.githubusercontent.com/NustyFrozen/SEE/main/media/demo.gif"

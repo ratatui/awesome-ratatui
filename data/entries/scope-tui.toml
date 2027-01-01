@@ -1,0 +1,5 @@
+name = "scope-tui"
+url = "https://github.com/alemidev/scope-tui"
+section = "audio-tools-and-production"
+description = "A terminal audio scope with waveform, vector, and frequency views."
+screenshot = "https://cdn.alemi.dev/scope-tui-wide.png"

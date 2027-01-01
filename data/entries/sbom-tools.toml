@@ -1,0 +1,4 @@
+name = "sbom-tools"
+url = "https://github.com/sbom-tool/sbom-tools"
+section = "security-and-identity"
+description = "Diff and score SBOMs with an interactive viewer."

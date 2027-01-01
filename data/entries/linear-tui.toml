@@ -1,0 +1,5 @@
+name = "linear-tui"
+url = "https://github.com/solcreek/linear-tui"
+section = "tasks-projects-and-calendars"
+description = "A Linear client that gets all its data from linearctl's JSON interface."
+screenshot = "https://raw.githubusercontent.com/solcreek/linear-tui/main/docs/images/detail.png"

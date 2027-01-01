@@ -1,0 +1,5 @@
+name = "HexPatch"
+url = "https://github.com/Etto48/HexPatch"
+section = "build-packages-and-debugging"
+description = "Binary patcher and hex editor."
+screenshot = "https://raw.githubusercontent.com/Etto48/HexPatch/master/docs/assets/screenshots/fullscreen_hex.png"

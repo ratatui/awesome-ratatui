@@ -1,0 +1,5 @@
+name = "adsb_deku/radar"
+url = "https://github.com/wcampbell0x2a/adsb_deku#radar-tui"
+section = "network-operations-and-infrastructure"
+description = "A terminal radar for displaying aircraft positions from Automatic Dependent Surveillance–Broadcast (ADS-B) data."
+screenshot = "https://raw.githubusercontent.com/rsadsb/adsb_deku/master/media/peek_2022_08_19.gif"

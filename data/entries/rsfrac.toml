@@ -1,0 +1,5 @@
+name = "rsfrac"
+url = "https://github.com/SkwalExe/rsfrac"
+section = "science-math-and-exploration"
+description = "Terminal based fractal explorer, including Mandelbrot, Burning Ship, and Julia."
+screenshot = "https://raw.githubusercontent.com/SkwalExe/rsfrac/main/docs/src/assets/captures/mandelbrot/mandelbrot_3.jpg"

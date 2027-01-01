@@ -1,0 +1,5 @@
+name = "eye-declare"
+url = "https://github.com/atuinsh/eye-declare"
+section = "frameworks"
+description = "Declarative inline TUI rendering with Elm-style update and view, markdown, spinners, and streaming async tasks."
+screenshot = "https://raw.githubusercontent.com/atuinsh/eye-declare/main/assets/demo.gif"

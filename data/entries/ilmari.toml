@@ -1,0 +1,5 @@
+name = "ilmari"
+url = "https://github.com/bnomei/ilmari"
+section = "agent-sessions-and-orchestration"
+description = "A tmux popup dashboard for monitoring AI coding agents."
+screenshot = "https://raw.githubusercontent.com/bnomei/ilmari/main/screenshot.png"

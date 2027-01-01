@@ -1,0 +1,5 @@
+name = "wiretui"
+url = "https://github.com/robin-thoene/wiretui"
+section = "network-operations-and-infrastructure"
+description = "A minimal keyboard-driven TUI to manage WireGuard VPN connections."
+screenshot = "https://raw.githubusercontent.com/robin-thoene/wiretui/main/assets/demo.gif"

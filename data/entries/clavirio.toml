@@ -1,0 +1,5 @@
+name = "clavirio"
+url = "https://github.com/alexylon/clavirio"
+section = "reading-and-learning"
+description = "A touch-typing tutor with lessons for QWERTY, Dvorak and Colemak, an on-screen keyboard with finger hints, and drills of your weakest keys."
+screenshot = "https://raw.githubusercontent.com/alexylon/clavirio/main/assets/images/demo.gif"

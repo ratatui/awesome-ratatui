@@ -1,0 +1,5 @@
+name = "hopchat"
+url = "https://github.com/bahdotsh/hopchat"
+section = "communications-and-social"
+description = "Offline, end-to-end encrypted chat for your local network, with no server, internet or accounts."
+screenshot = "https://raw.githubusercontent.com/bahdotsh/hopchat/main/demo/hopchat.gif"

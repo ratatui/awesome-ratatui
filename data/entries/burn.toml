@@ -1,0 +1,4 @@
+name = "burn"
+url = "https://github.com/tracel-ai/burn"
+section = "frameworks"
+description = "Comprehensive Deep Learning framework in Rust."

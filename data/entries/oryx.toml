@@ -1,0 +1,5 @@
+name = "oryx"
+url = "https://github.com/pythops/oryx"
+section = "network-operations-and-infrastructure"
+description = "A TUI for sniffing network traffic using eBPF."
+screenshot = "https://github.com/user-attachments/assets/23ab699d-82b3-4b9e-af10-62fbc5d74efd"

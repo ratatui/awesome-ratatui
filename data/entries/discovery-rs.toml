@@ -1,0 +1,5 @@
+name = "discovery-rs"
+url = "https://github.com/JustPretender/discovery-rs"
+section = "network-operations-and-infrastructure"
+description = "A TUI for discovering services on your local network."
+screenshot = "https://raw.githubusercontent.com/JustPretender/discovery-rs/main/static/mdns.gif"

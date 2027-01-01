@@ -1,0 +1,5 @@
+name = "oha"
+url = "https://github.com/hatoo/oha"
+section = "api-clients-and-proxies"
+description = "An HTTP load generator with a real-time terminal UI."
+screenshot = "https://raw.githubusercontent.com/hatoo/oha/master/demo.gif"

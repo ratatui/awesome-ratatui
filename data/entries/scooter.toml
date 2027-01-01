@@ -1,0 +1,5 @@
+name = "scooter"
+url = "https://github.com/thomasschafer/scooter"
+section = "code-search-editing-and-review"
+description = "Interactive find and replace in the terminal."
+screenshot = "https://raw.githubusercontent.com/thomasschafer/scooter/main/media/preview.gif"

@@ -1,0 +1,5 @@
+name = "emeraldian"
+url = "https://github.com/iamrohithrnair/emeraldian"
+section = "notes-and-journaling"
+description = "Obsidian vault client with live-preview notes and backlinks."
+screenshot = "https://raw.githubusercontent.com/iamrohithrnair/emeraldian/main/docs/demo.gif"

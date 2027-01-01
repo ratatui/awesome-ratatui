@@ -1,0 +1,5 @@
+name = "flyline"
+url = "https://github.com/HalFrgrd/flyline"
+section = "terminal-workflow"
+description = "A Bash plugin TUI for an enhanced command line writing experience."
+screenshot = "https://github.com/HalFrgrd/flyline/releases/download/assets/demo_overview.gif"

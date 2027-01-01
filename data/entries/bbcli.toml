@@ -1,0 +1,5 @@
+name = "bbcli"
+url = "https://github.com/hako/bbcli"
+section = "reading-and-learning"
+description = "A terminal-based BBC News reader featuring a compact, numbered list interface with vim-like navigation."
+screenshot = "https://raw.githubusercontent.com/hako/bbcli/refs/heads/master/bbcli.gif"

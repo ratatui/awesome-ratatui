@@ -1,0 +1,5 @@
+name = "ratcn"
+url = "https://crates.io/crates/ratcn"
+section = "input-navigation-and-layout"
+description = "Copyable, themeable tables, dialogs, and form controls with keyboard and mouse input."
+screenshot = "https://github.com/user-attachments/assets/bc3e4b4d-b27e-47ee-8e0e-f0393962920c"

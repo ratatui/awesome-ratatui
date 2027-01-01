@@ -1,0 +1,5 @@
+name = "qmassa!"
+url = "https://github.com/ulissesf/qmassa"
+section = "hardware-and-embedded"
+description = "Displays GPU devices usage stats on Linux."
+screenshot = "https://raw.githubusercontent.com/ulissesf/qmassa/assets/assets/qmassa.gif"

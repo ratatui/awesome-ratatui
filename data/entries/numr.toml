@@ -1,0 +1,5 @@
+name = "numr"
+url = "https://github.com/nasedkinpv/numr"
+section = "science-math-and-exploration"
+description = "A natural language calculator with unit/currency conversions and vim-style keybindings."
+screenshot = "https://raw.githubusercontent.com/nasedkinpv/numr/master/screenshots/finances.png"

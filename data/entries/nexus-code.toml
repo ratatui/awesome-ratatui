@@ -1,0 +1,5 @@
+name = "Nexus Code"
+url = "https://github.com/mikeholownych/nexus-code"
+section = "coding-agents"
+description = "An AI coding agent that lets you review individual edits and steer the agent as it works."
+screenshot = "https://raw.githubusercontent.com/mikeholownych/nexus-code/main/docs/assets/nexus-review.gif"

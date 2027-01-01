@@ -1,0 +1,5 @@
+name = "get_blessed_rs"
+url = "https://github.com/josueBarretogit/get_blessed_rs"
+section = "build-packages-and-debugging"
+description = "Get the best crates for your rust projects, curated by blessed.rs."
+screenshot = "https://raw.githubusercontent.com/josueBarretogit/get_blessed_rs/main/public/showcase.gif"

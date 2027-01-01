@@ -1,0 +1,5 @@
+name = "dot-agent-deck"
+url = "https://github.com/vfarcic/dot-agent-deck"
+section = "agent-sessions-and-orchestration"
+description = "Runs Claude Code, Codex, and OpenCode agents in parallel."
+screenshot = "https://raw.githubusercontent.com/vfarcic/dot-agent-deck/main/site/static/img/orchestration-tui-home.png"

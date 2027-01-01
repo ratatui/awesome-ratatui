@@ -1,0 +1,5 @@
+name = "iamb"
+url = "https://github.com/ulyssa/iamb"
+section = "communications-and-social"
+description = "A matrix chat client with vim keybindings."
+screenshot = "https://iamb.chat/static/images/iamb-demo.gif"

@@ -1,0 +1,5 @@
+name = "russ"
+url = "https://github.com/ckampfe/russ"
+section = "reading-and-learning"
+description = "RSS reader with vim-like controls."
+screenshot = "https://raw.githubusercontent.com/ckampfe/russ/master/entries.png"

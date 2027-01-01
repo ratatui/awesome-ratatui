@@ -1,0 +1,5 @@
+name = "Raijin"
+url = "https://github.com/MasonStooksbury/Raijin"
+section = "science-math-and-exploration"
+description = "A free, simple weather TUI that pulls data without the need for an API key, account, or subscription."
+screenshot = "https://raw.githubusercontent.com/MasonStooksbury/Raijin/main/screenshots/global-mode.png"

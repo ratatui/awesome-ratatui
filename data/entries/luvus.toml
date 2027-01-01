@@ -1,0 +1,4 @@
+name = "luvus"
+url = "https://github.com/RizRiyz/luvus"
+section = "agent-sessions-and-orchestration"
+description = "A mission control dashboard for AI agents."

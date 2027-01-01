@@ -1,0 +1,5 @@
+name = "ducker"
+url = "https://github.com/robertpsoane/ducker"
+section = "containers-and-orchestration"
+description = "A terminal app for managing Docker containers, inspired by K9s."
+screenshot = "https://raw.githubusercontent.com/robertpsoane/ducker/master/assets/demo.gif"

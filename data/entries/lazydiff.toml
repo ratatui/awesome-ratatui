@@ -1,0 +1,5 @@
+name = "lazydiff"
+url = "https://github.com/Ataraxy-Labs/lazydiff"
+section = "source-control-and-collaboration"
+description = "Git diff reviewer with annotations for coding agents."
+screenshot = "https://github.com/user-attachments/assets/b703b205-0554-4aa1-a2f7-9b4a29eee6da"

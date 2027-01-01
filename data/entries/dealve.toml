@@ -1,0 +1,5 @@
+name = "Dealve"
+url = "https://github.com/kurama/dealve-tui"
+section = "games-and-entertainment"
+description = "Browse game deals across Steam, GOG, Humble Bundle, Epic Games, and more from your terminal."
+screenshot = "https://raw.githubusercontent.com/kurama/dealve-tui/main/.github/assets/demo.gif"

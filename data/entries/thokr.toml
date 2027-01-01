@@ -1,0 +1,5 @@
+name = "thokr"
+url = "https://github.com/jrnxf/thokr"
+section = "reading-and-learning"
+description = "Typing test with visualized results and history."
+screenshot = "https://github.com/jrnxf/assets/raw/main/thokr/demo.gif"

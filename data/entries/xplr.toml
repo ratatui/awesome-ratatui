@@ -1,0 +1,4 @@
+name = "xplr"
+url = "https://github.com/sayanarijit/xplr"
+section = "files-data-and-documents"
+description = "Hackable, minimal, and fast TUI file explorer."

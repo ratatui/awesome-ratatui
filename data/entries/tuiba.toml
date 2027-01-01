@@ -1,0 +1,5 @@
+name = "tuiba"
+url = "https://github.com/Huseynteymurzade28/tuiba"
+section = "games-and-entertainment"
+description = "Game Boy Advance emulator with Kitty/Sixel/iTerm2 graphics and a half-block fallback."
+screenshot = "https://raw.githubusercontent.com/Huseynteymurzade28/tuiba/master/docs/demo.gif"

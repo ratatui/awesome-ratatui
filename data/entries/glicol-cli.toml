@@ -1,0 +1,4 @@
+name = "glicol-cli"
+url = "https://github.com/glicol/glicol-cli"
+section = "audio-tools-and-production"
+description = "Cross-platform music live coding in terminal."

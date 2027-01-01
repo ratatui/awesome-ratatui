@@ -1,0 +1,5 @@
+name = "feedr"
+url = "https://github.com/bahdotsh/feedr"
+section = "reading-and-learning"
+description = "A terminal-based RSS/Atom feed reader with a TUI."
+screenshot = "https://raw.githubusercontent.com/bahdotsh/feedr/main/assets/images/feedr.png"

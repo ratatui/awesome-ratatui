@@ -1,0 +1,5 @@
+name = "claude-code-rust"
+url = "https://github.com/srothgan/claude-code-rust"
+section = "coding-agents"
+description = "A native terminal interface for Claude Code that renders inline into the terminal's scrollback."
+screenshot = "https://raw.githubusercontent.com/srothgan/claude-code-rust/main/assets/demo.gif"

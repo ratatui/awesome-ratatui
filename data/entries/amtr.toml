@@ -1,0 +1,5 @@
+name = "amtr"
+url = "https://github.com/arian-shamaei/anthropometer"
+section = "agent-sessions-and-orchestration"
+description = "A btop-style TUI that renders a Claude Code session's live context window as a memory map, with tool and file traffic, cache economics, and a compiled PDF report."
+screenshot = "https://raw.githubusercontent.com/arian-shamaei/anthropometer/main/docs/assets/tui-overview.png"

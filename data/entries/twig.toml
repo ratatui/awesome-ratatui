@@ -1,0 +1,5 @@
+name = "twig"
+url = "https://github.com/workdone0/twig"
+section = "files-data-and-documents"
+description = "JSON and YAML viewer for large files."
+screenshot = "https://raw.githubusercontent.com/workdone0/twig/master/asset/demo.gif"

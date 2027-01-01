@@ -1,0 +1,5 @@
+name = "synd"
+url = "https://github.com/ymgyt/syndicationd"
+section = "reading-and-learning"
+description = "A TUI feed viewer."
+screenshot = "https://raw.githubusercontent.com/ymgyt/syndicationd/main/etc/demo/readme.png"

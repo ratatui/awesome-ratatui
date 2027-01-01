@@ -1,0 +1,5 @@
+name = "tray-tui"
+url = "https://github.com/Levizor/tray-tui"
+section = "os-storage-and-package-management"
+description = "System tray for the terminal."
+screenshot = "https://raw.githubusercontent.com/Levizor/tray-tui/main/images/1.png"

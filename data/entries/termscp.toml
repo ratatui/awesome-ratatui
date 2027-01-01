@@ -1,0 +1,5 @@
+name = "termscp"
+url = "https://github.com/veeso/termscp"
+section = "remote-access-apis-and-file-transfer"
+description = "A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB."
+screenshot = "https://raw.githubusercontent.com/veeso/termscp/main/assets/images/explorer.gif"

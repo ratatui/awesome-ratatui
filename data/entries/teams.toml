@@ -1,0 +1,4 @@
+name = "teams"
+url = "https://github.com/BiteFoundry/teams"
+section = "communications-and-social"
+description = "A terminal UI, CLI, local HTTP API, and MCP server for Microsoft Teams with inline terminal images and SQLite FTS5 search."

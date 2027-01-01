@@ -1,0 +1,5 @@
+name = "drift"
+url = "https://github.com/tothalex/drift"
+section = "code-search-editing-and-review"
+description = "Reviews your working changes like a pull request."
+screenshot = "https://raw.githubusercontent.com/tothalex/drift/main/assets/launch.gif"

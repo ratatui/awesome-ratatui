@@ -1,0 +1,5 @@
+name = "rainfrog"
+url = "https://github.com/achristmascarl/rainfrog"
+section = "databases"
+description = "A database management TUI for Postgres."
+screenshot = "https://raw.githubusercontent.com/achristmascarl/rainfrog/main/vhs/demo.gif"

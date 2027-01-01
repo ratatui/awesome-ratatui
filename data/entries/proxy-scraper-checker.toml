@@ -1,0 +1,5 @@
+name = "proxy-scraper-checker"
+url = "https://github.com/monosans/proxy-scraper-checker"
+section = "network-operations-and-infrastructure"
+description = "Scrapes HTTP, SOCKS4 and SOCKS5 proxies from public sources and checks which ones work, with a live TUI of the progress and the fastest proxies."
+screenshot = "https://raw.githubusercontent.com/monosans/proxy-scraper-checker/main/assets/tui.png"
