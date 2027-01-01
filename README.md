@@ -444,7 +444,6 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [patent](https://github.com/r14dd/patent) - A prior-art search for developer-tool ideas with an AI-generated verdict.
 - [Proqi](https://github.com/oborchers/proqi) - A terminal-native prompt composer for developers working with coding agents.
 - [raymon](https://github.com/bnomei/raymon) - A terminal UI and Model Context Protocol (MCP) server for receiving and searching Ray-style debug logs.
-- [sbx-rust-tui](https://github.com/CamielYang/sbx-rust-tui) - A TUI for easily managing Docker Sandboxes and sandbox secrets.
 - [tenere](https://github.com/pythops/tenere) - A terminal chat interface for large language models, written in Rust.
 - [Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory) - A local-first memory system for AI agents with SQLite full-text search, auditing, forgetting, consolidation, and a Ratatui operator console.
 
