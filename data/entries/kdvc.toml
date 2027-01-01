@@ -1,0 +1,5 @@
+name = "kdvc"
+url = "https://github.com/sylvainmetayer/kdrive-version-cleaner"
+section = "files-data-and-documents"
+description = "Shows the space used by old file versions on Infomaniak kDrive, then deletes them by rule after a preview (interface in French)."
+screenshot = "https://raw.githubusercontent.com/sylvainmetayer/kdrive-version-cleaner/main/docs/kdvc.gif"
