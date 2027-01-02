@@ -475,6 +475,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [heh](https://github.com/ndd7xv/heh) - Hex editor that edits by the nibble.
 - [hexhog](https://github.com/DVDTSB/hexhog) - TUI Hex Editor/Viewer.
 - [joshuto](https://github.com/kamiyaa/joshuto) - Ranger-like terminal file manager written in Rust.
+- [kdvc](https://github.com/sylvainmetayer/kdrive-version-cleaner) - Shows the space used by old file versions on Infomaniak kDrive, then deletes them by rule after a preview (interface in French).
 - [leaf](https://github.com/RivoLink/leaf) - Markdown previewer with a GUI-like experience.
 - [leaves](https://github.com/patonw/leaves) - Disk usage visualizer.
 - [lstr](https://github.com/bgreenwell/lstr) - Fast, minimalist directory tree viewer.
