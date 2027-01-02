@@ -1,0 +1,5 @@
+name = "Orchbee"
+url = "https://github.com/i-need-token/orchbee"
+section = "agent-sessions-and-orchestration"
+description = "Runs many coding agents in one persistent session and shows which one is waiting for you, in the terminal or in a desktop window."
+screenshot = "https://raw.githubusercontent.com/i-need-token/orchbee/main/resources/readme/back.webp"

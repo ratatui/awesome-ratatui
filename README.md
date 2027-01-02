@@ -406,6 +406,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 - [LangSpan](https://github.com/Langspan/LangSpan.dev) - A terminal interface for coordinating Claude Code and Codex agents in one Git checkout.
 - [luvus](https://github.com/RizRiyz/luvus) - A mission control dashboard for AI agents.
 - [maka](https://github.com/apache/maka) - An agent workspace that keeps a complete record of agent sessions.
+- [Orchbee](https://github.com/i-need-token/orchbee) - Runs many coding agents in one persistent session and shows which one is waiting for you, in the terminal or in a desktop window.
 - [partly-claudy](https://github.com/taho-inc/partly-claudy) - Terminal view of Claude status page (status.claude.com).
 - [pixtuoid](https://github.com/pixtuoid/pixtuoid) - Live pixel-art office for AI coding agents.
 - [Reeve](https://github.com/Dancode-188/reeve) - A terminal cockpit for AI agents: watch a run live, score it, and step in when it goes sideways.
