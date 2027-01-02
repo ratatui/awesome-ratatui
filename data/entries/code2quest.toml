@@ -1,0 +1,5 @@
+name = "Code2Quest"
+url = "https://github.com/lucky-straight/code2quest"
+section = "games-and-entertainment"
+description = "A turn-based fantasy RPG with pixel art, drawn in the browser with panels and text laid out by Ratatui."
+screenshot = "https://raw.githubusercontent.com/lucky-straight/code2quest/main/docs/images/village.png"
