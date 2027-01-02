@@ -1,0 +1,5 @@
+name = "sbx-rust-tui"
+url = "https://github.com/CamielYang/sbx-rust-tui"
+section = "assistants-chat-and-models"
+description = "A TUI for easily managing Docker Sandboxes and sandbox secrets."
+screenshot = "https://raw.githubusercontent.com/CamielYang/sbx-rust-tui/master/docs/demo.gif"
