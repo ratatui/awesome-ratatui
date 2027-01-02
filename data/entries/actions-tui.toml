@@ -1,0 +1,5 @@
+name = "actions-tui"
+url = "https://github.com/MacHatter1/actions-tui"
+section = "source-control-and-collaboration"
+description = "A pure-Rust TUI for GitHub Actions with automatic first-error jumping, a live Gantt waterfall, foldable log groups, and draggable panels."
+screenshot = "https://raw.githubusercontent.com/MacHatter1/actions-tui/main/assets/screenshot-triage.png"

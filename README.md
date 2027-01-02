@@ -221,6 +221,7 @@ Aside from those listed here, many other apps and libraries can be easily be fou
 
 #### Source Control and Collaboration
 
+- [actions-tui](https://github.com/MacHatter1/actions-tui) - A pure-Rust TUI for GitHub Actions with automatic first-error jumping, a live Gantt waterfall, foldable log groups, and draggable panels.
 - [blippy](https://github.com/AksharP5/blippy) - A keyboard-first TUI for GitHub issues and pull requests.
 - [clove](https://github.com/pierre-borckmans/clove) - Copy-on-write Git worktrees with dependencies preinstalled.
 - [ComfyGit](https://github.com/comfy-home/ComfyGit) - All-In-One: Centralised multi-project management, Changelog generator, Version bumper & CLI tool introducing a new ComfyGitFlow.
