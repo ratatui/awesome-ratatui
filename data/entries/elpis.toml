@@ -1,0 +1,5 @@
+name = "Elpis"
+url = "https://github.com/MasihMoafi/Elpis"
+section = "coding-agents"
+description = "A Linux coding agent based on Codex that lets you inspect and exclude individual instruction files before sending a prompt."
+screenshot = "https://raw.githubusercontent.com/MasihMoafi/Elpis/v0.5.5/website/assets/technical/context-ledger.webp"
